@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // Set 是一个无序、可变、不允许数据重复的容器集合
+        // 创建Set  使用new Set()
+        // let set1 = new Set()  //创建了一个Set集合  
+        // set1.add(1)
+        // set1.add(2)
+        // set1.add(3)
+        // console.log(set1);
+        // console.log(set1.size);  //size 表示Set集合中有几条数据
+
+
+        // has()  看Set集合中是否有某条数据  返回值是布尔值 
+        // console.log(set1.has(2));
+
+        // delete(要删除的数据)  删除Set集合中的某条数据
+        // set1.delete(1)
+        // console.log(set1);
+
+        // clear() 清空Set集合所有数据
+        // set1.clear()
+        // console.log(set1);
+
+
+        // 去重 去除重复的元素  利用Set中数据不能重复的特性
+        // let arr = [1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 3]
+
+        // let s = new Set(arr)
+        // console.log(s);
+
+
+        // console.log(Array.isArray(s));  //判断一个数据是否是真数组
+
+        // // 将伪数组 转为数组
+        // let arr1 = Array.from(s)  //将Set转为真数组 不会改变原数据 会得到转换以后的新数组
+        // console.log(arr1);
+
+
+        // 循环提示用户输入，
+        // 如果输入值在v1中存在，则追加到v2中，如果v1中不存在，则添加到v1中。（如果输入N或n则停止循环）
+        let v1 = new Set()
+        let v2 = []
+
+        while (true) {
+            let str = prompt('输')
+
+            if (str == 'n') {
+                break
+            }
+
+            if (v1.has(str)) {
+                v2.push(str)
+            } else {
+                v1.add(str)
+            }
+
+        }
+        console.log(v1);
+        console.log(v2);
+
+
+    </script>
+</body>
+
+</html>

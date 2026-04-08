@@ -1,0 +1,15 @@
+<script>
+    let p = new Promise((resolve, reject) => {
+        reject('失败')
+    })
+    p.then(res => {
+        console.log(res);
+    })
+
+
+    p.then(res => {
+        console.log(res);
+    }, err => {
+        console.log(err);
+    })
+</script>

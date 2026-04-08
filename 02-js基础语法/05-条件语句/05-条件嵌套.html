@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /*
+        模拟10086客服，输入1，输出话费相关，输入2，业务办理，输入3，人工服务。输入其它提示输入错误。
+    
+    如果第1次选择了1，就是话费相关的，再输入1，提示查询话费，输入2，提示交话费，输入其它就提示输入错误。
+        */
+
+        let num = prompt('请输入业务代码')
+
+        if (num == '1') {
+            console.log('花费相关');
+            let num1 = prompt('请再次输入相关业务代码')
+            if (num1 == '1') {
+                console.log('话费余额是100');
+            } else if (num1 == '2') {
+                console.log('话费充值');
+            } else {
+                console.log('输入错误');
+            }
+        } else if (num == '2') {
+            console.log('业务办理');
+        } else if (num == '3') {
+            console.log('人工服务');
+        } else {
+            console.log('输入错误');
+        }
+    </script>
+</body>
+
+</html>

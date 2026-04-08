@@ -1,0 +1,287 @@
+<!-- <script>
+     function fn(){
+    console.log(this);
+   }
+   fn()
+   window.fn()
+</script> -->
+
+<!-- <script>
+    let obj = {
+        name: "wangcai",
+        age: 100,
+        run: function () {
+            console.log(this)
+            console.log("run....")
+        }
+    }
+    obj.run() 
+</script> -->
+
+<!-- <script>
+    // 立即执行函数相当于函数的独立调用 this是window
+    ; (function () {
+        console.log(this);
+    })()
+</script> -->
+
+<!-- <button>点我</button>
+<script>
+    let btn = document.querySelector('button')
+    function fn() {
+        console.log(this);
+    }
+    btn.onclick = fn(); 
+
+    btn.onclick = fn
+</script> -->
+
+<!-- <script>
+    let wc = {
+        name: "wangcai",
+        age: 100,
+        eat: function () {
+            console.log("eat...")
+            console.log(this);
+        }
+    }
+    let xxx = wc.eat;
+    xxx()
+</script> -->
+
+<!-- <script>
+    var num = 10;  //
+    let obj = {
+        num: 20
+    }
+    obj.fn = (function (num) {  // 
+        this.num = num * 3;   //
+        num++
+        console.log(num); //
+        return function (n) {  //
+            this.num += n;
+            num++;
+            console.log(num)  //
+        }
+    })(obj.num);
+
+    let fn = obj.fn;
+    fn(5)
+    console.log(window.num);   //
+</script> -->
+
+
+<!-- <script>
+    (function () {
+        var a = 1;  // 2  
+        var obj = {
+            a: 10,
+            f: function () {
+                console.log(this);  //
+                a *= 2;
+            }
+        }
+        obj.f()
+        alert(obj.a + a);  //
+    })()
+</script> -->
+
+
+<!-- <script>
+    var name = "window";
+    var Wangcai = {
+        name: "Wangcai",
+        show: function () {
+            console.log(this.name);  // 
+        },
+        f: function () {
+            var fun = this.show;  //
+            fun(); //
+        }
+    }
+    Wangcai.f();
+</script> -->
+
+<!-- <script>
+    let fullname = "language";
+    let obj = {
+        fullname: "javascript",
+        props: {
+            getFullName: function () {
+                return this.fullname;
+            }
+        }
+    }
+
+
+    console.log(obj.props.getFullName());  //
+</script> -->
+
+<!-- <script>
+    let fullname = "language";
+    let obj = {
+        fullname: "javascript",
+        props: {
+            fullname: "hello",
+            getFullName: function () {
+                return this.fullname;
+            }
+        }
+    }
+    console.log(obj.props.getFullName());
+</script> -->
+
+<!-- <script>
+    var fullname = "language";
+    var obj = {
+        fullname: "javascript",
+        props: {
+            fullname: "hello",
+            getFullName: function () {
+                return this.fullname;
+            }
+        }
+    }
+    let qq = obj.props.getFullName;
+
+    console.log(qq());
+</script> -->
+
+
+<!-- <script>
+    let obj = {
+        fn: (function () {
+            console.log(this);  // window
+            return function () {
+                console.log(this); //obj
+            }
+        })()
+    }
+    obj.fn();  //
+</script> -->
+
+
+<!-- <script>
+    let obj = {
+        name: 'wc',
+        fn: function () {
+            console.log(this);  // obj
+
+            return function () {
+                console.log(this); // window
+            }
+        }
+    }
+
+   
+    obj.fn()()
+</script> -->
+
+<!-- <script>
+    let obj = {
+        name: 'wc',
+        fn: function () {
+            console.log(this);  //obj
+
+            return () => {
+                console.log(this);  //obj
+            }
+        }
+    }
+    obj.fn()()
+</script> -->
+
+
+<!-- <script>
+    var o = {
+        name: "blue",
+        a: {
+            fn: function () {
+                console.log(this.name);
+            }
+        },
+        fn1: function () {
+            console.log(this.name);//
+        }
+    }
+    o.fn1(); // 
+    o.a.fn();  //
+</script> -->
+
+<!-- <script>
+    function Fn() {
+        this.user = "李某";
+        console.log(this);
+    }
+    var a = new Fn();
+    console.log(a.user)
+</script> -->
+
+
+<!-- <script>
+    var a = {
+        user: "李某",
+        fn: function () {
+            console.log(this.user);
+        }
+    }
+    var b = a.fn;
+    b.call(a)   //
+
+    b()  //
+</script> -->
+
+<!-- <script>
+    var a = {
+        user: "李某",
+        fn: function () {
+            console.log(this.user); //
+        }
+    }
+    var b = a.fn;
+    var c = b.bind(a);  //
+    c();
+</script> -->
+
+<script>
+    /*
+    1.默认绑定 函数独立调用 ECG的this   window
+    2.隐式绑定 看函数点前面是谁this就是谁
+    3.显示绑定 call apply bind 看传递的第一个实参 this就是这个实参
+    4.new绑定 this绑定给创建出来的新对象
+    5.箭头函数没有this 去父级找this 看箭头函数在哪一个EC中 看声明位置
+    */
+</script>
+
+
+<!-- <script>
+    function Pet(name) {
+        this.name = name;
+        this.getName = () => this.name;
+    }
+
+    const cat = new Pet('wc');  //
+
+    const cat1 = new Pet('xq')
+
+    // console.log(cat.getName());  //
+
+    // const getNmae1 = cat.getName  //
+    // console.log(getNmae1());  //
+
+    cat.getName = cat1.getName
+    console.log(cat.getName());
+</script> -->
+
+<!-- <script>
+    let obj = {
+        fn: (function () {
+            return function () {
+                console.log(this);
+            }
+        })()
+    };
+    obj.fn(); //obj
+    let fn = obj.fn;
+    fn();  //window
+</script> -->

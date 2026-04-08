@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 过渡是指 样式的属性值 由某个值变为新值 */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        div {
+            width: 300px;
+            height: 300px;
+            border: 2px solid #c5c4c4;
+            margin: 100px auto;
+
+            /* 使用 transition 实现过渡效果*/
+            /* all表示所有变化都要过渡   .2s 表示过渡动画时间为0.2秒  linear表示过渡曲线(理解为过渡动画执行时的速率) */
+            /* 过渡曲线有很多可以在控制面板点击  transition 速度曲线属性值旁边的小图标来查看不同效果 便于复制*/
+            transition: all 1.5s linear;
+            background-color: blue;
+
+            /* 透明度 0-1 值越低越透明 但盒子完全透明时依然会占用原位置 */
+            opacity: 1;
+        }
+
+        div:hover {
+            border-radius: 50%;
+            background-color: red;
+            opacity: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+
+    </div>
+</body>
+
+</html>

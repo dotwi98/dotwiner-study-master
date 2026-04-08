@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+        }
+    </style>
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+    <div></div>
+    <button class="up">上滑</button>
+    <button class="down">下滑</button>
+    <button class="toggle">切换</button>
+
+    <script>
+        //    slideUp
+        $('.up').click(function () {
+            $('div').slideUp(1000, function () {
+                console.log('上滑');
+            })
+        })
+
+        $('.down').click(function () {
+            $('div').slideDown(1000, function () {
+                console.log('下滑');
+            })
+        })
+
+        $('.toggle').click(function () {
+            $('div').slideToggle(1000, function () {
+                console.log('换着滑');
+            })
+        })
+    </script>
+</body>
+
+</html>

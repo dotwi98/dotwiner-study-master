@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+    <input type="text">
+    <script>
+        $('input').focus(function () {
+            // console.log($(this).val());
+
+            // 直接给val传参就是修改输入框内容
+            $(this).val('666')
+        }).blur(function () {
+            // 不传参就返回输入框内容
+            // val函数返回的是输入框内容 
+            // 不是我们的jq节点 就不能再继续链式调用了
+            console.log($(this).val());
+
+        })
+    </script>
+</body>
+
+</html>

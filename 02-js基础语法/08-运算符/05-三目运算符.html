@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // 三目运算符  三元表达式  表达式?a:b
+        // 当表达式的结果转为布尔值为true是 其整体值就是a 反之为b
+
+        // let a = 1*0 ? 2 : 3
+        // console.log(a);
+
+
+        // console.log(true?'对':'不对');
+
+        // 利用三元表达式 判断一个数是否是偶数
+        // let a = 5
+        // console.log(a % 2 ? '奇数' : '偶数');
+        // a % 2 ? console.log('奇数') : console.log('偶数');
+
+        //   let a = 2
+        //   let b = 3
+        //   let c= a>b?a:b
+        //   console.log(c);
+
+        // 让用户输入两个数 弹出较大的数
+        // let a = +prompt('shu')
+        // let b = +prompt('shu')
+
+        // a大于b吗？大于：小于
+        // a>b?alert(a):alert(b)
+
+        // 用户输入3个值 弹出最大的
+        let a = +prompt('shu')
+        let b = +prompt('shu')
+        let c = +prompt('shu')
+
+        a > b && a > c ? alert(a) : (b > c ? alert(b) : alert(c))
+
+    </script>
+</body>
+
+</html>

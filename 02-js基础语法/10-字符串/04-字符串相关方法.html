@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // let str = '上班真开心,我爱上班'
+
+        //字符串.startsWith(xxx)  判断字符串是否以xxx开头
+        // 结果是布尔值:是true   不是false
+        // console.log(str.startsWith('上班真开心'));
+
+
+        // 让用户输入一片字符串  要求 如果字符串以学习开头就打印 好孩子   反之坏孩子
+        // let str1 = prompt('学习吗?')
+        // if(str1.startsWith('学习')){
+        //     console.log('好孩子');
+        // } else{
+        //     console.log('坏孩子');
+        // }
+
+        // ---------------------------------------
+        // 字符串.endsWith(xxx)  判断字符串是否以xxx结尾
+        // let str = '上班真开心,我爱上班'
+        // console.log(str.endsWith('上班'));
+
+        // --------------------------------------
+        // 字符串.trim()  去除字符串前后空格
+        // let str = prompt('注册用户名')
+        // console.log(str);
+        // console.log(str.trim());  //去空格
+
+        // 去除中间的空格
+        // let str = '  上班    下班    '
+        // let str1 = str.trimStart()
+        // console.log(str1);
+
+        // let str2 = str1.trimEnd()
+        // console.log(str2);
+
+        // let str3 = str2.split('    ')
+        // console.log(str3.join(''));
+
+
+        // 让用户输入4位验证码 判断是否正确
+        // fzj1   '   fzj1   '
+
+        // ----------------------------------------------
+        // 字符串.toUpperCase()  将字母变为大写
+        // let str = 'abc'
+        // console.log(str.toUpperCase());
+
+        // 字符串.toLowerCase()  将字母变为小写
+        // let str1 = 'ABC'
+        // console.log(str1.toLowerCase());
+
+        // --------------------------------------------
+        // 字符串替换  字符串.replace(要被替换的内容,新内容)
+        // 只能替换第一个匹配到的字段
+        // let str = '我爱上班,上班爱我'
+        // let str1 = str.replace('上班', '打游戏')
+        // console.log(str1);
+
+        // 能替换匹配到的所有字段   字符串.replaceAll(要被替换的内容,新内容)
+        // console.log(str.replaceAll('上班', '打游戏'));
+
+        // 让用户开喷  如果用户说 操  傻逼  ---> *  **
+        // let pl = prompt('开喷')
+        // let pl1 = pl.replaceAll('操', '*')
+        // let pl2 = pl1.replaceAll('傻逼','**')
+        // console.log(pl2);
+
+
+        // --------------------------------
+        // 将字符串变为数组  字符串.split('分隔符')
+        // let str = 'admin|root|123'   //--->['admin','root','123']
+        // let strArr = str.split('|')
+        // console.log(strArr);
+
+
+        //    敏感词替换，用户输入一段文本，敏感词存储到数组中，如果文本中出现敏感词，就替换成***
+        // let mgc = ['美利坚', '小ri本', '棒子']    //**
+
+        // let str = '美利坚伙同小ri本和高丽棒子欺负缅甸'
+
+    
+        // let str_copy = str   //将原本的字符串复制一份 目的是不去改变原来的字符串
+
+        // for (let i = 0; i < mgc.length; i++) {
+        //     str_copy = str_copy.replaceAll(mgc[i], '**')
+        // }
+        // console.log(str_copy);
+
+        // 
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

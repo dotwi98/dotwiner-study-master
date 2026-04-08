@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .box {
+        color: red;
+        font-size: 24px;
+        font-weight: bold;
+       }
+
+       /* 当给父盒子设置属性时，会被子元素继承 */
+
+
+       /* 如果子盒子有自己的属性会优先使用自己的 */
+       .son {
+        color: blue;
+        font-size: 16px;
+        font-weight: normal;
+       }
+
+
+       
+    </style>
+</head>
+<body>
+    <div class="box">
+        我是父盒子
+        <div class="son">
+              我是子盒子
+        </div>
+    </div>
+</body>
+</html>

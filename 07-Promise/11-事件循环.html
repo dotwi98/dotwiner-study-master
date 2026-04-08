@@ -1,0 +1,149 @@
+<!-- <script>
+    // js是单线程的
+    // 定时器线程  ajax线程
+
+    /*
+    代码分为:同步代码
+            异步代码：宏任务  微任务
+    */
+
+    // 定时器 ajax 宏任务
+    // then     微任务
+
+    console.log(123);
+    Promise.resolve('666').then(res => {
+        console.log(res);
+    })
+    console.log(456);
+
+
+    // js代码的执行顺序：先走同步 将执行过程中产生的宏任务压入宏任务队列
+    //                                     产生的文认为压入微任务队列
+    // 当同步代码走完了 先去清空微任务队列 再清空微任务的过程中也会将新产生的宏任务和微任务压入对应的队列
+    // 当微任务都走完了 开始执行宏任务 在执行宏任务的过程中也会将新产生的宏任务和微任务压入对应的队列
+    // 先同步  微任务 宏任务
+
+</script> -->
+
+<!-- <script>
+    console.log(1)   //第一个
+    setTimeout(() => {
+        console.log(2)   //第三个
+        Promise.resolve().then(() => {
+            console.log(3)   //第四个
+        })
+
+    })
+    setTimeout(() => {
+        console.log(4)  //第五个
+        Promise.resolve().then(() => {
+            console.log(5)  //第六个
+        })
+    })
+    Promise.resolve().then(() => {
+        console.log(6)   //第二个
+    })
+</script> -->
+
+
+
+<!-- <script>
+    console.log('script start'); //第一个
+    setTimeout(function () {
+        console.log('setTimeout');  //第五个
+    }, 0);
+    Promise.resolve()
+        .then(function () {
+            console.log('promise1');  //第三个
+        })
+        .then(function () {
+            console.log('promise2');  // 第四个
+        });
+
+    console.log('script end');   //第二个
+</script> -->
+
+
+<!-- <script>
+    setTimeout(function () {
+        console.log("setTimeout1");  //第五个
+        new Promise(function (resolve) {
+            resolve();
+        }).then(function () {
+            new Promise(function (resolve) {
+                resolve();
+            }).then(function () {
+                console.log("then4");  //第七个
+            });
+            console.log("then2");  //第六个
+        });
+    });
+
+    new Promise(function (resolve) {
+        console.log("promise1");  // 第一个
+        resolve();
+    }).then(function () {
+        console.log("then1"); //第三个
+    });
+
+    setTimeout(function () {
+        console.log("setTimeout2");  //第八个
+    });
+
+    console.log(2);  //第二个
+
+    new Promise(function (resolve) {
+        resolve();
+    }).then(function () {
+        console.log("then3");  //第四个
+    });
+</script> -->
+
+<!-- <script>
+    async function bar() {
+        console.log("22222")  //第二个
+        return new Promise((resolve) => {
+            resolve()
+        })
+    }
+
+    async function foo() {
+        console.log("111111")  //第一个
+
+        await bar()
+
+        console.log("33333")  //第四个
+    }
+
+    foo()
+    console.log("444444")  //第三个
+</script> -->
+
+<!-- <script>
+    async function async1() {
+        console.log('async1 start')  //第二个
+        await async2();
+        console.log('async1 end')  //第六个
+    }
+
+    async function async2() {
+        console.log('async2')  //第三个
+    }
+
+    console.log('script start')   //第一个
+
+    setTimeout(function () {
+        console.log('setTimeout')  //第八个
+    }, 0)
+
+    async1();
+
+    new Promise(function (resolve) {
+        console.log('promise1')   //第四个
+        resolve();
+    }).then(function () {
+        console.log('promise2')   //第七个
+    })
+
+    console.log('script end')   //第五个
+</script> -->

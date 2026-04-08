@@ -1,0 +1,36 @@
+<script>
+    let obj = {
+        name: 'wc',
+        age: 18,
+        address: 'bj'
+    }
+
+    // objProxy 代理对象  和我们传入的obj一模一样
+    // 再以后对obj的操作都要使用代理对象来进行操作
+    let objProxy = new Proxy(obj, {
+        // get访问器 当我们访问源对象中的属性(在代码中体现：访问代理对象中的属性)
+        // target源对象obj    key你要访问的属性名键名
+        get(target, key) {
+            return target[key]
+        },
+        // set修改器 当我们修改源对象中的属性(在代码中体现：修改代理对象中的属性)
+        set(target, key, val) {
+            console.log('修改了' + key + '为' + val);
+            target[key] = val
+        },
+        // 监听删除操作....
+        deleteProperty(target, key) {
+            console.log(key, '被删了');
+            console.log(target);
+            delete target[key]
+        }
+    })
+
+    // console.log(objProxy.address);
+
+    // objProxy.name = 'xq'
+
+    // console.log(objProxy.name);
+
+    delete objProxy.name
+</script>

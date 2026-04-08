@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 
+        兄弟选择器:
+          +选中某个元素后面进挨着的那个兄弟 必须是后面紧挨着
+          ~选中某个元素后面所有的兄弟 必须是后面 不包含自己
+        */
+
+        /* .item1+li {
+            color: tomato;
+        } */
+        /* 下面的写法与上面效果一致 */
+        /* .item1+.item2 {
+            color: tomato;
+        } */
+        /* .item1+#li1 {
+            color: tomato;
+        } */
+
+        .item1~li {
+            color: tomato;
+        }
+    </style>
+</head>
+
+<body>
+    <ul>
+        <li class="item1">我是一个li标签1</li>
+        <li class="item2" id="li1">我是一个li标签2</li>
+        <li>我是一个li标签3</li>
+        <li>我是一个li标签4</li>
+    </ul>
+</body>
+
+</html>

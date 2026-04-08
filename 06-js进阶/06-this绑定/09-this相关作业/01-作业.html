@@ -1,0 +1,98 @@
+<script>
+    // 1.总结this绑定方案（谈谈你对this的理解？）
+
+    // 2.今天课堂中做过的题，再做一遍
+
+    // 三. new做了什么？使用原生JS模拟new的实现？
+</script>
+
+<script>
+    // 编写函数fn实现如下效果
+    // function fn(a,b){
+    //     return function(c){
+    //          return a+b+c
+    //     }
+    // }
+
+
+    // let res = fn(1, 2)(3);
+    // console.log(res); //=>6 1+2+3
+
+    // 如果调用一个函数 这个函数的形参不固定（不知道这个函数到底需要几个形参）
+    // ...变量名  ...args  ...params   rest参数
+    // 如果函数的形参使用了rest参数 那么我们传递的实参 会被接收成一个数组的形式
+
+    // function fn(...args) {
+    //     return function (...params) {
+    //         // concat 拼接数组
+    //         let arr = args.concat(params)
+
+    //         // reduce 通常用来数组求和  需要传递第二个实参 作为求和的起始值
+    //         let sum = arr.reduce(function (start, item, index) {
+    //             return start + item
+    //         }, 0)
+    //        return sum
+    //     }
+    // }
+
+
+
+    // fn(1)(2,3)
+
+    // fn(1)
+    // fn(1, 12, 23, 4789)(1, 2, 34)
+    // fn(1,2,3)(1,2,3)
+</script>
+
+<!-- <script>
+    // 输出下⾯代码运⾏的结果
+    window.val = 1;  //2  4
+    var json = {
+        val: 10,  //20
+        dbl: function () {
+            this.val *= 2;
+        }
+    }
+    json.dbl();
+    var dbl = json.dbl;
+    dbl();
+    json.dbl.call(window);
+    alert(window.val + json.val);
+</script> -->
+
+<!-- <script>
+    // 输出下⾯代码运⾏的结果
+    let obj = {
+        fn: (function () {
+            return function () {
+                console.log(this);
+            }
+        })()
+    };
+    obj.fn();
+    let fn = obj.fn;
+    fn();
+</script> -->
+<!-- <script>
+    // 输出下⾯代码运⾏的结果
+    (function () {
+        var val = 1;  //
+        var json = {
+            val: 10,
+            dbl: function () {
+                val *= 2;
+            }
+        };
+        json.dbl();
+        alert(json.val + val);
+    })();
+</script> -->
+
+<script>
+    // 创建对象都有哪些方案，都有哪些缺点？
+
+    // 遍历对象都有哪些方案？遍历数组都有哪些方案？
+  
+
+    // 预习明天的原型和原型链内容
+</script>

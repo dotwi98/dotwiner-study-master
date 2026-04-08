@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            width: 100px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+            border: 1px solid red;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        请开始点名
+    </div>
+    <button>开始</button>
+    <button>结束</button>
+
+    <script>
+        let arr = ['张三', '李四', '王五', '赵六', '李阳', '李华', '张伟']
+
+        // Math.floor(Math.random()*arr.length)
+        let div = document.querySelector('div')
+        let btns = document.querySelectorAll('button')
+
+        let tiemr = null
+        btns[0].onclick = function () {
+            tiemr = setInterval(function () {
+                //           随机获取数组中的一个索引
+                let index = Math.floor(Math.random() * arr.length)
+                div.textContent = arr[index]
+            }, 100)
+        }
+
+        btns[1].onclick = function () {
+            clearInterval(tiemr)
+        }
+    </script>
+</body>
+
+</html>

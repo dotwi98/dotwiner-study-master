@@ -1,0 +1,42 @@
+<script>
+    let p = new Promise(function (resolve, reject) {
+        // resolve([1, 2, 3, 4, 5, 6])
+
+        // 1.调用了reject
+        // reject('no')
+
+        // 2.resolve 传递一个失败的pormise对象或失败的thenable对象
+        resolve({
+            then: function (resolve, reject) {
+                reject('no')
+            }
+        })
+    })
+
+    // 如果上一个then没有处理 就会被下一个then接收处理
+    // p.then(function (res) {
+    //     console.log(res);
+    // }).then(function (res1) {
+
+    // }, function (err1) {
+    //     console.log(err1);
+    // })
+
+
+    // 如果结果已经被上面的then处理了 下面的then就不会再去处理的
+    // 下面的then成功还是失败取决于上面then处理后的返回值
+    p.then(function (res) {
+        console.log(res);
+    }, function (err) {
+        console.log(err);
+        return {
+            then: function (resolve, reject) {
+                reject('no')
+            }
+        }
+    }).then(function (res1) {
+        console.log(res1);
+    }, function (err1) {
+        console.log(err1);
+    })
+</script>

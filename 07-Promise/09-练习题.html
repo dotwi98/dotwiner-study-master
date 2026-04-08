@@ -1,0 +1,67 @@
+<!-- <script>
+    let p1 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            reject("没钱")
+        }, 2000)
+    })
+
+    p1.then(value => {
+        console.log(value);
+    }, reason => {
+        console.log(reason);  //没钱
+        return "hello";
+    }).then(value => {
+        console.log(value);  //hello
+    }, reason => {
+        console.log(reason);
+    })
+</script> -->
+
+<!-- <script>
+    let p1 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve("包包")
+        }, 2000)
+    })
+
+    p1.then(value => {
+        console.log(value);//包包
+        throw Error("error:这是一个错误")  //跑一个错误也会导致下一个then失败
+        return 6666;
+    }, reason => {
+        console.log(reason);
+        return "hello";
+    }).then(value => {
+        console.log(value);
+    }, reason => {
+        console.log(reason);
+    })
+</script> -->
+
+<!-- <script>
+    new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve(10)
+        }, 2000)
+    }).then(value => {
+        console.log(value) //10
+        return value * n;  //10*n
+    }, reason => {
+        console.log(reason)
+        return Promise.reject(666);
+    }).then(value => {
+        console.log(value)
+    }, reason => {
+        console.log(reason);  //n is not define
+        return reason * 10;  //NaN
+    }).then(value => {
+        console.log(value)  //NaN
+        return Promise.reject(value * 100)
+    }, reason => {
+        console.log(reason)
+    }).then(value => {
+
+    }, reason => {
+        console.log(reason)  //NaN
+    })
+</script> -->

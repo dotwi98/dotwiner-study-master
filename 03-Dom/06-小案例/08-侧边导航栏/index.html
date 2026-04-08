@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        ul {
+            position: fixed;
+            right: 0;
+            top: 50%;
+            list-style: none;
+
+        }
+
+        ul li {
+            width: 40px;
+            height: 40px;
+            background: #999;
+            margin-bottom: 3px;
+            position: relative;
+        }
+
+        ul li div {
+            position: absolute;
+            width: 0px;
+            height: 40px;
+            background-color: red;
+            right: 40px;
+            top: 0;
+            line-height: 40px;
+            text-align: center;
+            overflow: hidden;
+            transition: all .2s linear;
+            color: #fff;
+        }
+
+        ul .icon {
+            display: block;
+            background-image: url('./images/3f0daa01eb2e1527c1b7ef238def1ae.png');
+            width: 40px;
+            height: 40px;
+
+        }
+
+        .icon1 {
+            background-position: -48px 0;
+        }
+
+        .icon2 {
+            background-position: -48px -50px;
+        }
+
+        .icon3 {
+            background-position: -48px -100px;
+        }
+
+        .icon4 {
+            background-position: -48px -150px;
+        }
+    </style>
+</head>
+
+<body>
+    <ul>
+        <li>
+            <span class="icon icon1"></span>
+            <div>购物车</div>
+        </li>
+        <li>
+            <span class="icon icon2"></span>
+            <div>购物车</div>
+        </li>
+        <li>
+            <span class="icon icon3"></span>
+            <div>购物车</div>
+        </li>
+        <li>
+            <span class="icon icon4"></span>
+            <div>购物车</div>
+        </li>
+    </ul>
+
+    <script>
+        let lis = document.querySelectorAll('li')
+
+        lis.forEach(function (item) {
+            item.onmouseover = function () {
+                lis.forEach(function (item1) {
+                    item1.style.background = ''
+                    item1.lastElementChild.style.width = ''
+                })
+                item.style.background = 'red'
+                item.lastElementChild.style.width = '120px'
+            }
+
+            item.onmouseout = function () {
+                item.style.background = ''
+                item.lastElementChild.style.width = ''
+            }
+        })
+    </script>
+</body>
+
+</html>

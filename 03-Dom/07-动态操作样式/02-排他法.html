@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 50px;
+            height: 50px;
+            background-color: red;
+            border-radius: 50%;
+        }
+
+        .active {
+            background-color: aqua;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <script>
+        // 通过querySelectorAll 获取到的伪数组可以使用forEach遍历
+        let boxs = document.querySelectorAll('.box')
+
+
+        // 排他法：想将全部的怎么样(变一样)  再让我们自己怎么样(变不一样)
+        // 每一个div都可以被点击
+        boxs.forEach(function (item) {
+            item.onclick = function () {
+                // 先将每一个元素的active 都删除
+                // 再将我们点击的这一个加上active
+                for (let i = 0; i < boxs.length; i++) {
+                    boxs[i].classList.remove('active')
+                }
+                item.classList.add('active')
+            }
+        })
+
+
+        // 利用排他法 实现轮播下面的小圆圈
+    </script>
+</body>
+
+</html>

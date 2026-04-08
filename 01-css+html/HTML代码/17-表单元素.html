@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 表单元素：form  只写一个form是没有任何效果的 -->
+    <!-- action 属性 属性值是我们表单元素提交的位置 -->
+    <form action="https://www.baidu.com">
+        <!-- input 是一个表单控件 是一个行内块-->
+        <!-- type属性是用来指定input表单控件的类型 -->
+        <!-- placeholder 用于展示提示信息的 用来展示默认文本的 -->
+        用户名： <input type="text" placeholder="请输入请用户~"> <br>
+
+        密码：<input type="password"> <br>
+
+        <!-- checked 在单选框和复选框中使用表示默认选中 不影响我们选择别的 -->
+        <!-- 单选框实现单选需要共同的name属性 并别属性值也要一样 -->
+        性别：女<input type="radio" name="sex" checked>
+        男<input type="radio" name="sex"> 沃尔玛购物袋<input type="radio" name="sex"><br>
+        <!-- value 表示这个复选框的值 被选中时 选的是什么由value来决定 -->
+        爱好：篮球<input type="checkbox" value="lanqiu" checked> 足球<input type="checkbox"> 沃尔玛<input type="checkbox"><br>
+
+        <!-- type为button时 就是一个普通的按钮 -->
+        <input type="button" value="登录">
+
+        <!-- 在form 中button按钮默认是提交功能 写成input的格式可以避免提交 -->
+        <button>登录</button>
+
+        <!-- submit 提交 会跳转... -->
+        <input type="submit">
+
+        <!-- reset 重置 会将表单输入好的内容清空 -->
+        <input type="reset"><br>
+
+        <!-- file 上传文件 -->
+        <input type="file">
+    </form>
+
+</body>
+
+</html>

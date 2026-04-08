@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // 逻辑运算符
+        //   &&  逻辑且
+        // 逻辑且 两边的表达式 会将结果转为布尔值 
+        // 两侧为真才是真  一侧有假则假
+
+
+        // let a = 10
+
+        //    if( a>5 && a<20){
+        //     console.log('确实对');
+        //    }
+
+
+        //   一侧有假则为假
+        //    if( a<5 && a<20){
+        //     console.log('确实对');
+        //    }
+
+
+
+        // 逻辑中断  ---->逻辑运算符的结果 
+        // 逻辑中断：逻辑且 遇见false时后面的就终止执行了...
+        // 逻辑且：当一侧值转为布尔值为false 那么这个值就是其整体值
+        // let b = 0 && 1
+        // console.log(b);
+        // if(0 && 1){
+        //     console.log('....');
+        // }
+
+        // let str = '666' && ''
+        // console.log(str);
+
+        // if('666' && ''){
+        //     console.log('123');
+        // }
+
+        // let b = null && NaN
+
+        // 逻辑且：当两侧转为布尔值都为true 那么以后侧为准
+        // let flag = 10 && 20
+        // console.log(flag);
+
+        // if(10 && 20){
+        //     console.log('duiduidui');
+        // }
+
+        // ----------------------------------------------------------
+        // 逻辑或  || 
+        // 逻辑或：一侧为真则是真 两侧为假才是假
+        // let a = 10
+        // if (a > 20 || a < 50) {
+        //      console.log('....');
+        // } 
+
+        // 逻辑中断：逻辑或 ||  遇见true就不再往后走
+        // 当一侧值转为布尔值为treu 其整体值就是这个值
+        // 两侧都是false 以后面的值为准
+
+        //   let a = 10
+        // if (a < 20 || a < 50) {
+        //      console.log('....');
+        // } 
+
+        // let b = 10 ||20 
+        // console.log(b);
+
+        // let c = null || 5
+        // console.log(c);
+
+
+        // let d = null || NaN
+        // console.log(d);
+
+        // ----------------------------------------
+        //   ! 取反  将后面的值转布尔值后取反
+        //   其结果只能是布尔值 经常用作判断中
+        // console.log(!true);
+        // console.log(!0);
+
+        // let a = 10
+        // if(!(a % 2) ){
+        //     console.log('偶数');
+        // }
+
+
+        let a = 1
+        // 5 && (a += a)
+        // console.log(a);
+
+        // 1 || (a += 3)
+        // console.log(a);
+
+
+        // 逻辑运算符的优先级  !>&&>||
+
+    </script>
+</body>
+
+</html>

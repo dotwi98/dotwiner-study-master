@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        div {
+            width: 100px;
+            height: 100px;
+            background: red;
+
+            /*   margin: 0px auto; 使盒子水平居中2 */
+            /* 当margin属性值为负值时会朝相反的反向走 */
+            margin: 0px auto;
+        }
+
+        span {
+            background-color: aqua;
+            /* 对于行内元素margin上下不生效 */
+            margin: 20px 30px;
+
+            /* padding 可以正常使用 */
+            padding: 20px 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+
+    </div>
+
+    <span>123456</span>
+</body>
+
+</html>

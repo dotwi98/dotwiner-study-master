@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            /* 块级元素的宽默认值占满一行 属性值auto */
+            /* 对于元素的高默认由内容撑开  */
+            /* 如果设置的有宽高就以设置的为准 内容会溢出 不会改变盒子大小 */
+            background-color: aqua;
+            width: 200px;
+            height: 200px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        我是一个div 我是一个div 我是一个div 我是一个div 我是一个div 我是一个div
+       是一个div 我是一个div 我是一个div 我是一个div 我是一个div
+    </div>
+    <hr>
+
+    <!-- 对于行内元素 宽高是由内容撑开的 -->
+    <span>我是一个span</span>
+    <span>我是一个span</span>
+    <span>我是一个span</span>
+</body>
+
+</html>

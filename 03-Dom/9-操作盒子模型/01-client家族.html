@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            width: 200px;
+            height: 200px;
+            padding: 10px 5px;
+            margin: 10px;
+            border-left: 5px solid red;
+            border-top: 10px solid red;
+            background: rgb(58, 57, 57);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+
+    </div>
+    <script>
+        var box = document.querySelector('.box')
+
+        // clientWidth 获取盒子宽度 + 左右padding
+        console.log(box.clientWidth);
+
+        // clientHeight  获取盒子高度 + 上下padding
+        console.log(box.clientHeight);
+
+        // clientTop 获取盒子上边框粗度
+        console.log(box.clientTop);
+
+        // clientLeft 获取盒子左边框粗度
+        console.log(box.clientLeft);
+
+        //获取一屏的宽度和高度
+        console.log(document.documentElement.clientWidth);
+        console.log(document.documentElement.clientHeight);
+
+    </script>
+</body>
+
+</html>

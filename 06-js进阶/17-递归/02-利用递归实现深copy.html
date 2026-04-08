@@ -1,0 +1,55 @@
+<!-- <script>
+    let obj = {
+        name: "wc",
+        firends: {
+            f1: 'xq',
+            f2: 'fg',
+            f3: 'zs'
+        }
+    }
+
+    let obj1 = obj
+
+
+    // ...扩展运算符 可以用来做浅拷贝
+    let obj2 = {
+        ...obj
+        /* 
+        name:'wc',
+        firends:0x123....
+        */
+    }
+
+
+    // 利用序列化再反序列化 实现深copy
+    let obj3 = JSON.parse(JSON.stringify(obj))
+</script> -->
+
+<script>
+    let obj = {
+        name: "wc",
+        firends: {
+            f1: 'xq',
+            f2: 'fg',
+            f3: 'zs'
+        }
+    }
+    // 手写一个深copy 不能使用json
+    function deepClone(obj) {
+        // console.log(obj.constructor);
+        let newObj = new obj.constructor()
+        for (let key in obj) {
+            // 如果是一个普通数据类型 就直接放进新对象里
+            if (typeof obj[key] !== 'object' && obj[key] !== null) {
+                newObj[key] = obj[key]
+            } else {
+                // 如果是一个复杂数据类型 使用递归再掉newObj这个函数
+                newObj[key] = deepClone(obj[key])
+            }
+        }
+
+        return newObj
+    }
+
+    deepClone(obj)
+</script>

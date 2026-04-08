@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /*
+        js中我们已经学习过的数据类型：
+              基本数据类型：number  string boolean und null
+              引用数据类型：object array function
+        为什么要对数据进行分类呢？
+        为了最大化的利用内存空间 要根据不同的数据类型去分配不同的内存空间
+
+        基本数据类型空间会小一些 存储在栈区     引用数据类型空间会大一些 存储在堆区
+        栈区的大小是固定                     堆区大小是不固定
+        堆区中的数据会在栈区存储相应的地址  方便我们的变量通过地址找到对应的堆区中某个数据
+        */
+
+        let a = 10
+        let obj = {
+            name: "wc",
+            age: 18,
+            address: 'zz'
+        }
+
+
+        // 将obj对应的地址 赋值给了obj1
+        let obj1 = obj
+
+        // obj.name = 'xq'
+        // console.log(obj1.name);
+
+        obj = {}  //让obj指向了新的堆 给obj赋值了一个新的地址
+
+        obj1.name = 'xq'
+        // console.log(obj1);
+        // console.log(obj.name);  //und
+
+        obj1 = 10
+        // 当堆区中的数据没有任何一个变量去引用时 就会在合适的时机被浏览器的回收机制回到掉
+
+    </script>
+</body>
+
+</html>

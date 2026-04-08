@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text">
+    <script>
+        let inpEle = document.querySelector('input')
+
+        // keydown 键盘按下      event事件对象  通常简写为e 写在事件驱动程序的第一个形参
+        // 一直按下的话会重复触发
+        // inpEle.onkeydown = function (e) {
+
+        //     // 通过事件对象 我们可以看到按下的键盘的键名
+        //     // 通过判断可以执行我们相应的逻辑...
+        //     if (e.key == 'Enter') {
+        //         console.log(inpEle.value);
+        //     }
+        // }
+
+        // inpEle.onkeyup = function (e) {
+        //     console.log(e);
+        // }
+
+        // keypress  长按键盘 按下不松手 功能和keydown类似
+        inpEle.onkeypress = function () {
+            console.log('123');
+        }
+        // 对于一些功能性的按钮触发不了
+    </script>
+</body>
+
+</html>

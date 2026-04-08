@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+           /* 如果父盒子中的 子盒子都浮动了 那么当子盒脱离标准文档流 就没有内容去撑开父盒子 */
+           /* 解决方法：给父盒子写上高度 */
+            background-color: red;
+
+            /* 解决方法2： overflow: hidden; */
+            /* overflow: hidden; */
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <!-- 使用浮动会导致元素脱离标准文档流 不再占有位置了 其它的元素会挤过去 -->
+        <div style="width: 100px;height: 100px; background-color: yellow;float: left;"></div>
+
+        <div style="width: 200px;height: 200px; background-color: blue; float: left;">123456783</div>
+      
+        <div style="width: 300px;height: 300px; background-color: aqua;float: left;"></div>
+
+        <!-- 解决方法3：clear: both; 在父盒子最后添加一个盒子 写上 style="clear: both;" -->
+        <div style="clear: both;"></div>
+        
+       
+    </div>
+</body>
+
+</html>

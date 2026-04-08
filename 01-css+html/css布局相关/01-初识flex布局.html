@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .father {
+            width: 500px;
+            height: 500px;
+            border: 3px solid red;
+
+            /* 使用display：flex 设置容器为弹性盒子   */
+            /* 如果不换行的话 容器内所有的元素会在一行显示 超出时会压缩 */
+            display: flex;
+            text-align: center;
+            color: red;
+
+            /* 改变主轴方向 */
+            /* row-reverse 横向排列 从右往左 */
+
+            /* column 将y轴设为主轴 从上到下 */
+            /* column-reverse 将y轴设为主轴 从下到上 */
+            flex-direction:column-reverse ;
+
+        }
+
+        .father div {
+            width: 80px;
+            height: 80px;
+            background: blue;
+            border-radius: 50%;
+            line-height: 80px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="father">
+        <div>son1</div>
+        <div>son2</div>
+        <div>son3</div>
+
+    </div>
+</body>
+
+</html>

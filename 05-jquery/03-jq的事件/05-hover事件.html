@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            width: 200px;
+            height: 200px;
+            background-color: blueviolet;
+        }
+    </style>
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+    <div></div>
+    <script>
+        // hover 事件 相对于鼠标移入+鼠标移出
+        $('div').hover(function () {
+            console.log('移入了..');
+        }, function () {
+            console.log('移出了..');
+        })
+    </script>
+</body>
+
+</html>

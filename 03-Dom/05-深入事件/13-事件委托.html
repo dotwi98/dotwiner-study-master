@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- 
+        点击按钮 会在ul中新增一个li标签 
+         内容依次+1
+
+         点击每一个li会打印里面的文本
+    -->
+    <ul>
+        <li>1</li>
+        <li>2</li>
+    </ul>
+
+    <!-- 有三个button按钮功能不一样 -->
+    <div>
+        <button>新增li</button>
+        <button>删除li</button>
+        <button>随便</button>
+    </div>
+
+    <script>
+        let btn = document.querySelector('button')
+        let ul = document.querySelector('ul')
+        let lis = document.querySelectorAll('li')
+        let num = lis.length
+        // btn.onclick = function () {
+        //     let li = document.createElement('li')
+        //     li.textContent = ++num
+        //     ul.append(li)
+        // }
+
+
+        // 我们之前获取的li只有两个 新创建的没有获取到 不能触发点击事件
+        // 解决方法:1.每次创建完li重新获取所有的li 重新赋事件
+        //          2. 利用事件委托  原理就是利用了事件冒泡
+        // lis.forEach(function (item) {
+        //     item.onclick = function () {
+        //         console.log(item.textContent);
+        //     }
+        // })
+
+
+        // 事件委托:将事件赋给父级  父级通过e.target找到真正触发事件的元素 做我们想做的事情
+        // ul.onclick = function (e) {
+        //     // console.log(666);
+        //     console.log(e.target.textContent);
+        // }
+
+
+        // --------------------------------------------
+        // 利用事件委托实现三个按钮的不同功能
+        let div = document.querySelector('div')
+        div.addEventListener('click', function (e) {
+            // console.log(e.target);
+            if (e.target.textContent == '新增li') {
+                let li = document.createElement('li')
+                li.textContent = ++num
+                ul.append(li)
+            } else if (e.target.textContent == '删除li') {
+                ul.lastElementChild.remove()
+            } else {
+                console.log('随便....');
+            }
+        })
+
+    </script>
+</body>
+
+</html>

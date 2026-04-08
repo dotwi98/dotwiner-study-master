@@ -1,0 +1,46 @@
+<!-- <script>
+    let i = 20;
+    function fn() {
+        i -= 2;
+        console.log(i);
+        var i = 10;
+        return function (n) {
+            console.log((++i) - n);
+        }
+    }
+    let f = fn();
+    f(1);
+    f(2);
+    fn()(3);
+
+    console.log(i); 
+</script> -->
+
+<!-- <script>
+    let a = 0;  //全局a  ECG
+    b = 0;    //全局b   但是在ECG的GO中
+    function A(a) {  //全局函数A
+        A = function (b) {
+            alert(a + b++);
+        }
+        alert(a++)
+    }
+    A(1);  //
+    A(2);  //
+</script> -->
+
+<!-- <script>
+    var n = 0;
+    function a() {
+        var n = 10;
+        function b() {
+            n++;
+            console.log(n); //
+        }
+        b();
+        return b;
+    }
+    var c = a(); // 
+    c(); //
+    console.log(n);  // 
+</script> -->

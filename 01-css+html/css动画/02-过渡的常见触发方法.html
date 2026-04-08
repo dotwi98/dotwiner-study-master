@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* :hover 伪类选择器 在鼠标悬停时触发 */
+
+
+        /* :focus 伪类选择器 在获取到焦点时触发 */
+        .text {
+            width: 100px;
+            transition: all 0.2s linear;
+        }
+
+        .text:focus {
+            width: 200px;
+            height: 40px;
+        }
+
+
+        input.checkbox {
+            /* 修改复选框样式需要使用appearance属性 none将其自带样式全部清空 */
+            /* appearance 不清空有些样式无法生效 */
+            appearance: none;
+            width: 10px;
+            height: 10px;
+            border: 1px solid rgb(163, 163, 163);
+            border-radius: 50%;
+            transition: all 0.2s linear;
+            
+        }
+
+        /* :checked 伪类选择器 表示被选中后触发*/
+        .checkbox:checked {
+            background-color: rgb(81, 233, 147);
+            border:none;
+        }
+
+        .checkbox:checked+.checkbox_div {
+            background-color: green;
+        }
+
+        .checkbox_div {
+            background-color: red;
+            width: 100px;
+            height: 100px;
+            transition: all 0.2s linear;
+        }
+    </style>
+</head>
+
+<body>
+
+    <input type="text" class="text"><br>
+
+
+    <input type="checkbox" class="checkbox" >
+    <div class="checkbox_div"></div>
+</body>
+
+</html>

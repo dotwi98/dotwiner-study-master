@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* 过渡是由某个属性值到另一个属性值的过程 */
+        /* 如果过渡没生效：没有设置初识的属性值 */
+        .text {
+            width: 200px;
+            height: 20px;
+            transition: all 1s linear;
+        }
+
+        /*:focus 伪类选择器 获取焦点时触发 */
+        .text:focus {
+            width: 500px;
+            height: 40px;
+        }
+
+        /* 复选框的样式除了宽高 都是不能重新设置 */
+        .checkbox{
+            /*   appearance:none; 表示当前元素就是一个普普通通的元素了*/
+            appearance:none;
+            width: 20px;
+            height: 20px;
+            border: 1px solid black;
+            border-radius: 50%;
+            transition: all 0.1s linear;
+
+        }
+
+        /* :checked 伪类选择器 被选中时触发 */
+        .checkbox:checked {
+            background: green;
+        }
+    </style>
+</head>
+
+<body>
+    <input type="text" class="text"><br>
+
+    <input type="checkbox" class="checkbox">
+</body>
+
+</html>

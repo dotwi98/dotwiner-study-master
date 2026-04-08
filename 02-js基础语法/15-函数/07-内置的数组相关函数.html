@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //   查
+        // 数组.indexOf(某个元素)  查看某个元素在数组中的索引 只会返回第一个查找到的索引
+        // 元素存在返回对应索引   元素不存在返回-1
+        // let arr = [1, 2, 3, 4, 5, 6]
+
+        // 数组.includes(某个元素) 看数组中是否存在某个元素 
+        // 元素存在 true  不存在false
+
+        // find 用于查找符合条件的元素 只会返回第一个符合条件的元素
+        // 将条件表达式直接写在return后面即可
+ 
+
+        let a = arr.find(function (item, index) {
+            return item % 3 == 0
+        })
+        // console.log(a);
+
+
+        // findIndex 用于查找符合条件元素的索引 只会返回第一个符合条件元素的索引
+        // let i = arr.findIndex(function (item, index) {
+        //     return item % 2 == 0
+        // })
+
+        // console.log(i);
+
+
+        /*
+        indexOf()  查找某一个元素的索引   找不到返回-1
+        includes()  看数组中是否存在某一个元素 返回布尔值
+        find()   根据条件来查找第一个符合条件的元素 找不到und
+        findIndex()  根据条件来查找第一个符合条件的元素的索引 找不到und
+        */
+
+
+        // -----------------------------------------------------
+        // forEach 遍历数组 没有返回值 
+        // let s = arr.forEach(function (item, index) {
+        //     console.log(item, '---', index);
+        // })
+
+        // ----------------------------------------------
+        // let arr = [1, 2, 3, 4, 1, 2, 3, 4, 1, 2, 3]
+        // let newArr = []
+        // arr.forEach(function (item, index) {
+        //     // if (!newArr.includes(item)) {
+        //     //     newArr.push(item)
+        //     // }
+
+        //     if (newArr.indexOf(item) == -1) {
+        //         newArr.push(item)
+        //     }
+        // })
+
+        // console.log(newArr);
+
+
+
+    </script>
+</body>
+
+</html>

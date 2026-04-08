@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .right {
+            width: 200px;
+            height: 600px;
+            position: fixed;
+            right: 0;
+            top: 200px;
+            background-color: aqua;
+        }
+
+        .left {
+            width: 200px;
+            height: 600px;
+            position: fixed;
+            left: 0;
+            top: 200px;
+            background-color: aqua;
+        }
+    </style>
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+    <div class="right">
+        <span>x</span>
+    </div>
+    <div class="left">
+        <span>x</span>
+    </div>
+
+    <script>
+        $('.right span').click(function () {
+            $(".right").hide(2000)
+        })
+
+        $('.left span').click(function () {
+            $(".left").hide(2000)
+        })
+    </script>
+</body>
+
+</html>

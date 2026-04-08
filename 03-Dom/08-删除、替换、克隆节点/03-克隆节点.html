@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="father">
+        <div class="son">
+            son
+        </div>
+    </div>
+
+
+    <script>
+        let fatherEle = document.querySelector('.father')
+        console.log(fatherEle);
+        let sonEle = document.querySelector('.son')
+
+        // 浅克隆 只能克隆元素本身 不克隆里面的内容
+        let newFather = fatherEle.cloneNode()
+        console.log(newFather);
+
+        // 深克隆 传递实参true 就可以克隆里面内容
+        let newFather1 = fatherEle.cloneNode(true)
+        console.log(newFather1);
+    </script>
+</body>
+
+</html>

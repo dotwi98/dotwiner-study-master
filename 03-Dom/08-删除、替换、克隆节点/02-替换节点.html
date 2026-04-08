@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="father">
+        <div class="son">
+            son
+        </div>
+    </div>
+
+    <!-- 创建一个p元素 放到father中 使son移除 -->
+    <script>
+        let fatherEle = document.querySelector('.father')
+        let sonEle = document.querySelector('.son')
+
+        let pEle = document.createElement('p')
+        pEle.textContent = '我是p标签'
+
+        // 父节点.replaceChild(新节点,旧节点)
+        fatherEle.replaceChild(pEle, sonEle)
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 类选择器 由.开头 */
+        /* 选中所有类名为header_box的元素 无论你是什么标签 嵌套多深都可以选中*/
+       .header_box {
+        color: blue;
+       }
+
+       .box {
+        background-color: brown;
+       }
+    </style>
+</head>
+
+<body>
+    <!-- 一个class可以有多个类名 使用空格分隔 -->
+    <div class="header_box box">我是一个div</div>
+    <div>我是一个div</div>
+    <div class="header_box">我是一个div</div>
+    <div>我是一个div</div>
+
+    <p class="header_box">放pppppppppppp</p>
+</body>
+
+</html>

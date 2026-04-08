@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        //方式一： Number(想转换的值)
+        // true 是1   false是0
+        // console.log(Number(undefined));  //NaN
+        // console.log(Number(null));  //0
+        // console.log(Number(''));  //0
+        // console.log(Number('123'));
+        // console.log(Number('123s'));
+
+        // ---------------------------------
+        // 方式二： 利用+进行隐式转换 确保+号只有右侧有值时会发生隐式转换 转为数字类型
+        // console.log('1'+'1');
+        // console.log(+'1');
+        // - * / % 也会隐式转换为数字 但是没有+好用
+        // console.log(-'123');
+        // console.log(+'123');
+        // console.log('123'*1);
+
+        // -----------------------------------
+        // 方式三：parseInt(想要转换或取整的值)取整 并将结果转为数字类型
+        // 转换方式：从第一个字符串开始转换 能转则转 遇见第一个不是数字类型的字符串就停止转换
+        //     let str = '123gege'
+        //     console.log(+str);
+        //     console.log(parseInt(str));
+
+        //     let num = '1.23456'
+        //     console.log(parseInt(num));
+
+        //     console.log(parseInt(1.23));  //也可以用于数字类型取整 省略小数点后面的值
+
+        //     // 方式四:parseFloat(想要转换的值) 会保留小数位 能赚则转 认识小数点
+        //    console.log(parseFloat(1.23));
+        //    console.log(parseFloat('1.23wc'));
+
+
+    </script>
+</body>
+
+</html>

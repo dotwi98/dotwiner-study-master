@@ -1,0 +1,170 @@
+<!-- <script>
+    function Fn() {
+
+    }
+
+    console.dir(Fn)
+
+    let obj = new Fn()
+    console.log(obj);
+
+    // 我们通过一个构造器去new了一个对象
+    // 那么这个对象的__proto__ 会指向这个函数的显示原型 prototype
+    console.log(obj.__proto__ == Fn.prototype);
+
+
+    /* 
+    一个构造函数就会一个prototype  叫函数的原型对象
+    当我们通过这个函数去new一个对象时 这个对象的__proto__就会指向这个函数的prototype
+
+    这个函数的原型对象上有一个属性constructor 又指回去 指向了这个函数本身
+    */
+</script> -->
+
+<!-- <script>
+    let arr = new Array('wc', 'xq')
+    // console.log(arr.__proto__ == Array.prototype); //true
+
+
+    Array.prototype.a = 10
+    console.log(arr.a);
+</script> -->
+
+<!-- <script>
+    function Fn(name, age, address, height) {
+        this.name = name
+        this.age = age
+        this.address = address
+        this.height = height
+
+    }
+
+    // 将公有的属性放置构造函数的显示原型对象prototype身上
+    // 这样可以节省内存空间 还能确保每一个new出来的对象都可以使用
+    Fn.prototype.eat = function () {
+        console.log('eat....');
+    }
+
+    let obj = new Fn()
+    let obj1 = new Fn()
+    let obj2 = new Fn()
+    let obj3 = new Fn()
+    let obj4 = new Fn()
+    let obj5 = new Fn()
+    obj.eat()
+</script> -->
+
+<!-- <script>
+    function Person(name, age) {
+        this.name = name
+        this.age = age
+    }
+
+    Person.prototype.fn = function () {
+        console.log(this.name);
+    }
+
+    let obj = new Person('xq', 18)
+
+    obj.fn()
+</script> -->
+
+<!-- <script>
+    // 重写数组的filter功能
+    Array.prototype.myFilter = function (fn) {
+        let arr = []
+        for (let i = 0; i < this.length; i++) {
+            if (fn(this[i], i)) {
+                arr.push(this[i])
+            }
+        }
+
+        return arr
+    }
+
+ new Array(1,2,3)
+    let arr = [1, 2, 3]
+    let a = arr.myFilter(function (item, index) {
+        return item > 2
+    })
+
+    let arr1 = [1, 2, 3, 4, 5, 6, 7, 8, 9]
+    let b = arr1.myFilter(function (item, index) {
+        return item % 2 == 0
+    })
+    console.log(a);
+    console.log(b);
+</script> -->
+
+<!-- <script>
+    function Person(name, age) {
+        this.name = name
+        this.age = 18
+    }
+
+    Person.prototype.eating = function () {
+        console.log('eating...');
+    }
+
+    let obj = new Person()
+    obj.eating()
+</script> -->
+
+<!-- <script>
+    // 有一个构造器Function 所有的函数都可以看作是通过它new出来
+    // 函数 也是对象   但是也是函数
+    // 函数是对象 就会有 __proto__  去构造器Function prototype里面找东西
+
+    Function.prototype.a = 10
+    function fn() {
+
+    }
+
+    console.log(fn.a);
+</script> -->
+
+
+<!-- <script>
+    Function.prototype.nb = function () {
+        console.log('nb');
+    }
+    Object.prototype.b = 222
+    function Person() {
+        this.a = 100
+    }
+    console.dir(Person)
+
+    let dandan1 = new Person()
+    console.log(dandan1.b);
+    console.log(dandan1.c);
+
+
+
+    Person.nb()
+
+</script> -->
+
+<!-- <script>
+    function fn() {
+        this.a = 10
+    }
+
+    let obj = new fn()
+
+    // 
+    obj.constructor()
+</script> -->
+
+<script>
+    function Person(name, age) {
+        this.name = name
+        this.age = 18
+    }
+
+    Person.prototype.eating = function () {
+        console.log('eating...');
+    }
+
+    let obj = new Person()
+    obj.eating()
+</script>

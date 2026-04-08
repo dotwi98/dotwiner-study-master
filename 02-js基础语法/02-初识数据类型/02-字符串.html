@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        console.log(123);
+
+        //String  使用''  "" 包裹的值就是字符串类型
+        console.log('123');
+
+        console.log('今天学习js很简单');
+
+        // 字符传不会参与数学运算
+        console.log('1+1');
+        console.log('2**4');
+
+
+        // 这里的+是拼接效果 不再是加法运算 
+        // 只要+的两侧都有值，有一侧是字符串类型 那么激素拼接
+        console.log(3+'3');
+        console.log(3+3);
+
+        // 拼接
+        console.log('3'+'3');
+
+        // * / 可以将只有一侧是字符串类型的式子当作数学计算
+        // 隐式转换 这里字符串的3 被隐式转换为了数字类型的的3
+        console.log('3' * 3);
+
+        // 使用数字类型的3 * 字符串'nb'  这里的nb并不能转换为某一个具体的数值
+        // NaN  不是一个数字 not a number  也是一个数字类型 number
+        // NaN 当一个值无法确切转换为数字类型时就会得到NaN
+        console.log(5*'nb');
+    </script>
+</body>
+</html>

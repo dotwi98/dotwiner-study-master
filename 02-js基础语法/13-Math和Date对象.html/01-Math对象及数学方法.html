@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // Math 是一个内置好的对象 里面有很多数学方面的属性
+        // console.log(Math);
+        // console.log(Math.PI)  //圆周率
+
+        // 对数字向下取整  floor(数)  直接省略小数位
+        // console.log(Math.floor(3.9));
+
+
+        // 向上取整 ceil(数)  小数位直接进一
+        // console.log(Math.ceil(3.1));
+
+        // 四舍五入 对小数位四舍五入  round(数)
+        // console.log(Math.round(3.4));
+        // console.log(Math.round(3.5));
+
+        // 随机数  随机得到一个0-1之间的小数 包含0 不包含1
+        // console.log(Math.random());
+
+        // 随机拿到数组中某一个元素  实际随机的索引
+        // let arr = [1, 2, 3, 'a', 'b', 'c']
+
+        // 随机索引     Math.floor(Math.random() * 数组长度)
+        // let index = Math.floor(Math.random() * arr.length)
+        // console.log(arr[index]);
+
+        /* 
+        随机点名 每次刷新 换一个人名展示在页面上
+        */
+
+
+        // max 求最大值    min 求最小值
+        // console.log(Math.max(-5,1,2,3));
+
+        // console.log(Math.min(-5,1,2,3));
+
+        // ...arr 展开运算符 将数组变为以逗号分隔的形式
+        let arr = [10,41,741,84651,12]  
+        console.log(Math.max(...arr));
+
+    </script>
+</body>
+
+</html>

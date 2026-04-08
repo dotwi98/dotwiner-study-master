@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button>按钮</button>
+    <script>
+        // 怎么样获取事件对象?  event     e
+        // 在事件驱动程序 触发事件要执行的函数中写入第一个形参 这个形参就是事件对象
+        /*
+        key  属性 按下的键盘键名
+        stopPropagation  函数 阻止事件冒泡
+        preventDefault   函数  阻止默认事件
+        target  获取真正触发当前事件的元素
+        
+        */
+
+        let btn = document.querySelector('button')
+
+        btn.onclick = function(e){
+            console.log(e.target);
+        }
+    </script>
+</body>
+
+</html>

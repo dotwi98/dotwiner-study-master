@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+    <style>
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div></div>
+
+    <script>
+        // 链式调用 对于某个元素的操作可以一直打点写下去 不需要重新从头写
+        $('div').click(function () {
+            console.log('被点击了');
+        }).mousemove(function () {
+            console.log('鼠标在盒子中移动');
+        }).mouseout(function () {
+            console.log('鼠标移出盒子');
+        })
+    </script>
+</body>
+
+</html>

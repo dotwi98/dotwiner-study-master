@@ -1,0 +1,76 @@
+<script>
+    // indexof()
+    // includes()
+    // 2**3
+</script>
+
+<script>
+    let obj = {
+        name: 'wc',
+        age: 18,
+        address: 'zz'
+    }
+
+    // Object.keys(obj) 会将对象的所有键名组成一个数组返回
+    // console.log(Object.keys(obj));
+
+
+    // Object.values(obj)会将对象的所有属性值组成一个数组返回
+    // console.log(Object.values(obj));
+</script>
+
+
+<script>
+    let str = 'zz'
+    // padStart  将一个字符串的长度补齐到xx 往前补
+    // 将str不足7位使用*补足
+    console.log(str.padStart(7, '*'));
+
+    // padEnd  往后补
+</script>
+
+
+<!-- <script>
+    // BigInt 类型的数值只能和BigInt进行运算
+
+    let max = Number.MAX_SAFE_INTEGER
+    let max1 = 9007199254740991n
+    console.log(max1 + 2n);
+</script> -->
+
+<!-- <script>
+    // ??  空值合并运算符 但是它只认识 null和und
+    // 像 ||
+
+    let info = ''
+    info = info ?? '123'
+    console.log(info);
+</script> -->
+
+<!-- <script>
+    // 当对象中的方法 和属性名一致是可以简写
+    // 当属性名和同一个作用域中某一个变量名一样而且值也一样，也可以简写
+    let a = 10
+    let b = 20
+    let obj1 = {
+        fn() {
+            console.log(123);
+        },
+        a,
+        b
+    }
+
+    obj1.fn()
+    console.log(obj1.a);
+</script> -->
+
+<!-- <script>
+    // 可以更加安全的访问对象中的属性
+    let obj1 = {
+        name: 'xq'
+    }
+
+    // 当不确定对象中是否存在某个属性时可以使用?.
+    // 确保访问不到也不会报错
+    obj1?.age?.address
+</script> -->

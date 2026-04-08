@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="father">
+        <h1>我是标题</h1>
+        <p>我是段落</p>
+    </div>
+    <script>
+        let fatherEle = document.querySelector('.father')
+        // 获取自己及自己内部的所有内容 可以识别标签
+        console.log(fatherEle.outerHTML);
+
+        // 赋值的话会将自己也给一起覆盖掉
+        fatherEle.outerHTML = `<ul><li>666</li></ul>`
+    </script>
+</body>
+
+</html>

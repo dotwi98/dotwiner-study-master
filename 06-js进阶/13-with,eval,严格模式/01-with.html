@@ -1,0 +1,23 @@
+<script>
+    // 作用域链：数据（变量） 的查找机制
+    // with： 扩展一个语句的作用域
+    // 会破坏作用域链 使查找变量时去去另一个地方找 如果找不到 才会回到原来的作用域链
+
+    let address = 'bj'
+
+    let obj = {
+        uname: 'wc'
+    }
+
+    let uname = 'xq'
+
+    console.log(address);
+    console.log(obj.uname);
+    // console.log(uname);
+
+    // 正常找：先找自己的 没有了去父级的 EC找
+    // with：先找自己  没有 直接去with后面小括号中的值里面去找
+    with (obj) {
+        console.log(uname);
+    }
+</script>

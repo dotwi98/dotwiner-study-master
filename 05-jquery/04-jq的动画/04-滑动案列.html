@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            width: 100%;
+
+        }
+
+        .box div {
+            width: 100%;
+            height: 200px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .box div p {
+            background-color: red;
+            width: 200px;
+            height: 200px;
+        }
+    </style>
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+    <div class="box">
+        <div>
+            <p>小米</p>
+            <p>华为</p>
+            <p>魅族</p>
+            <p>iqoo</p>
+            <p>realme</p>
+            <p>oppo</p>
+        </div>
+        <button>展示或隐藏商品</button>
+    </div>
+
+    <script>
+        $('button').click(function () {
+            $('.box div').slideToggle(1000)
+        })
+    </script>
+</body>
+
+</html>

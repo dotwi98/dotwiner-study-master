@@ -1,0 +1,15 @@
+<script>
+    let p = new Promise(function (resolve, reject) {
+        resolve("成功了")
+    })
+
+    p.then(res => {
+        console.log(res);
+    }).catch(err => {
+
+    }).finally(() => {
+        // finally 不会对结果进行处理 拿不到任何结果
+        // 
+        console.log('不管成功还是失败最后都要走finally');
+    })
+</script>

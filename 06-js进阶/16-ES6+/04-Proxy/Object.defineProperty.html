@@ -1,0 +1,40 @@
+<script>
+    let obj = {
+        name: 'xq',
+        // a:{age:18}
+    }
+
+
+    let a = obj.name
+    // obj对象中的name属性进行精细化操作
+    // 
+    Object.defineProperty(obj, 'name', {
+        // 访问器 当你访问name是就触发get
+        // 属性值就是get的返回值
+        get() {
+            console.log('访问了name属性');
+            return a
+        },
+        // 设置器 修改器  修改name时触发set
+        // 修改的新值会传递给val
+        set(val) {
+            console.log(val);
+            a = val
+        }
+    })
+
+
+    console.log(obj.name);
+
+    obj.name = '123456789'
+    console.log(obj.name);
+</script>
+
+<script>
+    //  Object.defineProperty() 是用来精细化操作对象中的某个属性的 并不是用来对对象进行监听的
+    // 如果你要监听的对象很复杂，他只能监听第一层 如果想深度监听的话需要递归
+    // 需要对内嵌的引用数据类型进行遍历 在按个监听每一个属性...
+    // 对于新增属性  删除属性 是无法监听的
+
+    // ES6中提出了Proxy 专门用来监听对象的
+</script>

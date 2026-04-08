@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button>打开</button>
+    <button>关闭</button>
+    <!-- 视角一：全局对象 在浏览器中 -->
+    <!-- 视角二：浏览器窗口对象 -->
+
+    <script>
+        // js的运行环境：浏览器  全局对象是window
+        //              node    全局对象是global
+        // globalThis 统一的全局对象
+        // console.log(window);
+        // console.log(globalThis == window);
+
+        let btns = document.querySelectorAll('button')
+
+        let win = null //暂时用不到
+
+        btns[0].onclick = function () {
+            // window.open('地址')  打开新的窗口地址指向传入的实参
+            win = window.open('https://www.baidu.com')
+        }
+
+        btns[1].onclick = function () {
+            // 用于关闭对应open打开的窗口
+            win.close()
+        }
+    </script>
+</body>
+
+</html>

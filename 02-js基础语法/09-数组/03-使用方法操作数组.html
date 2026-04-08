@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // 使用push 在数组的末尾添加元素
+        let arr = [1, 2, 3]
+        // arr.push(666)  //固定用法   数组名.push(新增的元素)
+        // arr.push(777,123,456,789)  //可以新增多个 使用逗号分隔
+        // console.log(arr);
+
+        // 使用pop在数组的末尾删除一个元素
+        // pop的返回值是被删除的那一个元素
+        // let a = arr.pop()   //固定用法   数组名.pop() 
+        // console.log(a);  //3
+        // console.log(arr);
+
+
+        // 使用shift删除数组的第一个元素 
+        // 返回值是被删除的元素
+        // console.log(arr.shift());  ////固定用法   数组名.shift() 
+        // console.log(arr);
+
+        // unshift 在数组的最前面新增一个元素
+        // 返回新增过元素以后的数组lenght
+        // arr.unshift(123)
+        // console.log(arr);
+
+        // splice(索引,从索引开始删除几个元素,作为新元素放到被删除元素的位置...)  如果新元素有多个 就从第一个位置依次往后排
+        // arr.splice(0,2)  //从索引0开始 删除2个元素
+        // console.log(arr);
+
+        // arr.splice(1,1,666,777,888)
+        // console.log(arr);
+
+        // 我们新增的元素将索引0的给覆盖了 结果不是我们想要的
+        // arr.splice(0,0,123,456)  // 如果你单纯的想新增元素 使用push 或 unshift
+        // console.log(arr);
+
+        // 从索引1开始删除两个 再其位置上新增两个
+        // arr.splice(1, 2, 1, 2)
+        // console.log(arr);
+
+        // splice(负值....)   负值就就是从后往前数 从-1开始
+        // arr.splice(-1,1)
+        // console.log(arr);
+    </script>
+</body>
+
+</html>

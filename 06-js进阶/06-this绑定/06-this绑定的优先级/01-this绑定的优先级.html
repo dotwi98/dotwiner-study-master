@@ -1,0 +1,55 @@
+<!-- <script>
+    let obj = {
+        name:'xq',
+        fn:function(){
+            console.log(this);
+        }
+    }
+    obj.fn()
+</script> -->
+
+<!-- <script>
+    // 显示绑定高于隐式绑定
+    function fn() {
+        console.log(this);
+        
+    }
+
+    let obj = {
+        name: 'xq',
+        fn: fn.bind({ name: 'wc' })
+    }
+
+    // 隐式绑定   obj
+    // 显示绑定 {wc}
+    obj.fn()
+
+    // call 和 apply会让函数立即执行 
+</script> -->
+
+<!-- <script>
+    // new绑定 优先级高于隐式绑定
+    let obj = {
+        name: "qj",
+        fn: function () {
+            this.name = 'xq'
+            console.log(this);
+        }
+    }
+
+    new obj.fn()
+</script> -->
+
+<script>
+    // new 的优先级高于显示绑定
+    function fn() {
+        this.name = 'wc'
+        console.log(this);
+    }
+    let obj = {
+        name: "qj",
+        fn: fn.bind({ name: 'xq' })
+    }
+
+    new obj.fn()
+</script>

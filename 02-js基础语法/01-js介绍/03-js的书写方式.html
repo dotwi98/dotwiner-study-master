@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+
+
+
+</head>
+
+<body>
+
+    <button>按钮1</button>
+
+    <!-- 将js代码写在标签上 行内 -->
+    <button onclick="alert('我被点击了2222..')">按钮2</button>
+    <button  class="btn3">按钮3</button>
+
+
+
+    <!-- js代码如果要写在script标签中 通常将标签放在body标签的最下面 -->
+    <!-- 目的是确保我们页面加载完毕以后才会来执行我们的js代码 -->
+    <script>
+        let btn = document.querySelector('button')
+
+        btn.onclick = function () {
+            alert('我被点击了1111..')
+        }
+    </script>
+
+    <!-- 外引式 引入一个js文件 -->
+    <!-- ./ 表示和当前文件同级的文件目录    ../当前文件上一级的文件目录 -->
+    <script src="./03-js.js"></script>
+</body>
+
+</html>

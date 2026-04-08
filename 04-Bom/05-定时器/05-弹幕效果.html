@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <input type="text"><button>发射</button>
+
+    <script>
+        let inp = document.querySelector('input')
+        let btn = document.querySelector('button')
+
+        btn.onclick = function () {
+            let span = document.createElement('span')
+            span.textContent = inp.value
+            span.style.position = 'absolute'
+            span.style.top = Math.floor(Math.random() * document.documentElement.clientHeight) + 'px'
+            span.style.left = document.documentElement.clientWidth + 'px'
+            document.body.prepend(span)
+
+            let timer = setInterval(function () {
+                span.style.left = parseInt(span.style.left) - 1 + 'px'
+
+                if (parseInt(span.style.left) < -span.clientWidth) {
+                    clearInterval(timer)
+                    span.remove()
+                }
+            }, 1)
+
+        }
+    </script>
+</body>
+
+</html>

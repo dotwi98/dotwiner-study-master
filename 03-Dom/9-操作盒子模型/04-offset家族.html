@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .father {
+            width: 300px;
+            height: 300px;
+            background-color: aquamarine;
+            position: relative;
+            margin: 100px auto;
+        }
+
+        .son {
+            width: 150px;
+            height: 150px;
+            background-color: bisque;
+            position: absolute;
+            top: 20px;
+            left: 30px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="father">
+        <div class="son"></div>
+    </div>
+
+    <script>
+        var father = document.querySelector('.father')
+        var son = document.querySelector('.son')
+
+        // offsetTop  相对于最近的一个带有定位元素的偏移量
+        console.log(son.offsetTop);  //20
+
+        // offsetLeft  相对父级左侧的偏移量
+        console.log(son.offsetLeft);  //30
+
+
+        // 对于offset来说 margin 也算 
+        // 如果父盒子有定位 子绝父相 就以相对父盒子偏移量为准
+        // 父盒子没有定位以body为准
+        console.log(father.offsetLeft);
+        console.log(father.offsetTop);
+
+        // 获取盒子定位的参考点  例如子绝父相  父盒子就算子盒子定位的参考点
+        // offsetParent
+        console.log(son.offsetParent);
+
+        // 如果一直找不到 最终会找到body
+    </script>
+</body>
+
+</html>

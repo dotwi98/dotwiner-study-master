@@ -1,0 +1,24 @@
+<script>
+    // 继承：儿子可以使用爹的东西
+    /* 
+    如果没有继承的话 每一个构造函数原型对象上的方法只能是去new这个构造函数时得到的对象去使用
+    我希望有一些方法 只用声明一次 通过不同的构造器去new都能去使用这个方法
+    */
+
+   function Fn(){
+    this.name = 'wc'
+   }
+   Fn.prototype.say = function(){
+    console.log('nb~');
+   }
+
+   new Fn().say()
+
+
+   function Gn(){
+    this.name = 'xq'
+   }
+   Gn.prototype.eat = function(){
+    console.log('eat....');
+   }
+</script>

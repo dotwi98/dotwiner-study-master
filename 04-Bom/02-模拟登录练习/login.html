@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    账号 <input type="text">
+    <br>
+    密码 <input type="password">
+    <br>
+    <button>登录</button>
+    <!-- 在登录页面中 用户输入账号和密码  当账号密码都正确时 可以跳转到首页 -->
+    <!-- 如果用户没有登录 不能直接访问index 如果访问了要将其放回到登录页面-->
+    <!-- 当用户登录成功时 会在本地存一个标识 有这个标识才算登录好-->
+
+    <script>
+        let inps = document.querySelectorAll('input')
+        let btn = document.querySelector('button')
+
+        btn.onclick = function () {
+            if (inps[0].value == '123465' && inps[1].value == '123456') {
+                sessionStorage.setItem('key', 'dui')
+                location.replace('./index.html')
+            } else {
+                alert('账号或密码错误')
+            }
+        }
+
+    </script>
+</body>
+
+</html>

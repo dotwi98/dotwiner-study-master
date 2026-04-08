@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        /* 
+        // 在多条件语句种 如果我们的条件满足了多个 只会走第一个满足的分支
+        // 其它就不再执行了...
+        if(条件1){
+          满足条件1时执行的代码
+        } else if(条件2){
+          满足条件2时执行的代码
+        }else if(条件3){
+          满足条件3时执行的代码  
+        }else if(条件4){
+          满足条件4时执行的代码
+        } else{
+          都不满足走的
+        }
+        */
+
+
+        // if(0){
+        //     console.log('条件1');
+        // }else if(1){
+        //     console.log('条件2');
+        // }else if(2){
+        //     console.log('条件3');
+        // }else if(3){
+        //     console.log('条件4');
+        // }
+
+
+        // 60-70 打印丙  70以上-80分打印乙  80以上-90打印甲  90分以上----打印甲+  
+        let num = +prompt('请输入分数')   //prompt 输入的值是一个字符串的类型 虽然下面使用比较运算符会隐式转换为数字类型
+       
+        if(num>90){
+               console.log('甲+');
+        }else if(num>80){
+              console.log('甲');
+        }else if(num>70){
+            console.log('乙');
+        }else if(num>60){
+            console.log('丙');
+        }else{
+            console.log('啥也不是...');
+        }
+
+    </script>
+</body>
+</html>

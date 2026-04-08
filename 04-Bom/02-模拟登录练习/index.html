@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    欢迎访问首页~
+    <script>
+        //   看一看本地有没有存登录成功的标识 如果有就留着首页
+        // 没有返回登录页
+        if (sessionStorage.getItem('key')) {
+            alert("登录成功")
+        } else {
+            location.replace('./login.html')
+        }
+    </script>
+</body>
+
+</html>

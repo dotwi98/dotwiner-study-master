@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <script>
+        /*
+        代码预解析  预编译
+        代码预解析发生在哪里？
+             在代码段中   一个script标签就是一个代码段
+             一个页面可以有很多个代码段
+        
+        如果在同一个页面 某一个代码段报错了 会影响下面的代码段吗？
+        不会，不同代码段之间的报错是不会相互影响的 前提是代码段之间的数据没有混用
+
+        下面代码段可以使用上面代码段中的数据 因为js代码是逐行执行
+
+
+        js代码执行分为两步 两个阶段
+        1.预解析    2.逐行执行....      先预解析 再执行代码
+        
+        预解析都干了什么？
+         1.变量提升  var   function声明的具名函数 都会提升到代码段的最上面
+         2.如果是在函数内部声明的局部变量 会提升到函数体的最前面  函数的{}就是一个小的代码段
+         3.预解析只会发生在各自的代码段中 只会提升到自己所在代码段的最上面
+
+        */
+
+        // console.log(a);
+        function gn() {
+
+        }
+    </script> -->
+    <!-- <script>
+        console.log(666);
+    </script> -->
+
+    <!-- 
+     代码预解析都做了什么？
+    会将具名函数提升到代码段的最前面
+    也会提升let声明的变量 但是没有初始化 不能使用  （let就不会提升）
+    在let变量初始化之前 不能访问 我们将之前的代码称之为暂时性死区
+
+    也会提升var声明的变量 并且会初始化默认值为und
+     -->
+    <!-- <script>
+        // function fn() {
+        //     console.log(111);
+        // }
+        // fn()
+
+        // console.log(a);
+        // let a = 100
+        // console.log(c);
+        // var c = 100
+
+
+        function gn() {
+            console.log(c);
+            var c = 100
+        }
+
+
+
+    </script> -->
+
+    <!-- <script>
+        // 在提升的过程中 只要有值了 提升上来的变量就不会再是und
+        // js中函数是一等公民 如果有一个具名函数提升了 后面提升的同名变量不能覆盖函数
+
+        console.log(fn);  //单纯打印一个函数 打印出来就是一个函数
+
+        function fn() {
+            console.log('fn...');
+        }
+
+        var fn = 123
+
+        console.log(fn); //123
+    </script> -->
+
+    <!-- <script>
+        function value() {
+            console.log('我是函数体');
+        }
+
+        console.log(value); //函数体
+        var value = 666
+        console.log(value); //666
+    </script> -->
+
+    <!-- <script>
+        // 不使用声明关键字声明的变量不会提升
+        // 不使用声明关键字声明的变量就是全局变量
+        // 会挂载到window这个对象身上 对于window上的属性 不需要使用window.访问
+        function fn() {
+            a = 10
+        }
+        fn()
+        console.log(window);
+    </script> -->
+
+    <!-- <script>
+        // 使用let声明的变量 不能提前使用
+        // 初始化： 赋值 
+        console.log(a);
+        let a = 10
+    </script> -->
+
+    <!-- <script>
+        // 用var声明的全局变量会挂载到window身上 
+        var c = 20
+        console.log(window.c);
+    </script> -->
+    <!-- <script>
+        // 使用let声明的变量不会挂载到window上
+        let a = 50
+        console.log(window.a);
+    </script> -->
+
+
+    <script>
+        function fn() {
+            var k = 123
+        }
+
+        fn()
+
+        console.log(k);  //报错
+        // console.log(window.k); // und
+    </script>
+</body>
+
+</html>

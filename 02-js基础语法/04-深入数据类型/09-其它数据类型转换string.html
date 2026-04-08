@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // 将其它数据转换为字符串
+
+        // 方式1. toString()
+        // 要转换的值.toString()
+        // let a = 10
+        // 这里的a被瞬间包装成了一个对象
+        // let b = a.toString()   //将a作为对象使用 去调用a里面的toString函数
+        // console.log(typeof b);
+
+        // 将布尔值转为字符串
+        // let flag = true
+        // console.log(typeof flag.toString());  //字符串的 true
+
+        // undefined null 转字符串不能使用toString 
+        // let num;
+        // num.toString()
+        // console.log(null.toString());
+        // -------------------------------------------
+        // 方式二：String(想要转换的值) 可以转换undefined 和 null
+        // console.log(String(undefined));
+        // console.log(String(null));
+
+        // -----------------------------------------
+        // 方式三：利用字符串拼接的特性进行转 + 隐式转换  都可以转
+        let a = 10
+        let b = a + ''   //给值加上一个空串即可转换为字符串
+        console.log(b);
+
+        let num = 110
+        console.log(num + '110');
+
+        console.log(true + '');
+
+        console.log(undefined+'');
+        console.log(null+'');
+
+
+
+    </script>
+</body>
+
+</html>

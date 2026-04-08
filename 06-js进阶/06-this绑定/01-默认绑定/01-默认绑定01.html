@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // this 本意就是这个的意思
+        // this是怎么产生的？  又是什么时候确定的？
+        // this是产生EC时产生的  this不是固定的 是动态绑定 和函数怎么样调用有关系
+
+        // function fn() {
+        //     console.log(this);
+        // }
+
+        // 默认绑定
+        // fn()  //函数的独立调用 this是window
+
+        // console.log(this); //ECG的this是window
+
+        // --------------------------------
+
+        // let obj = {
+        //     a:11111,
+        //     fn:function(){
+        //         console.log(this);
+        //     }
+        // }
+        // obj.fn()  //对于打点调用函数 this指向.前面的 隐式绑定
+
+        // let a = obj.fn
+        // a()
+    </script>
+
+    <script>
+        /* 
+        this绑定的规则：
+           1.默认绑定  函数的独立调用 或者 ECG中的this
+           2.隐式绑定
+           3.显示绑定
+           4.new绑定
+        */
+    </script>
+</body>
+
+</html>

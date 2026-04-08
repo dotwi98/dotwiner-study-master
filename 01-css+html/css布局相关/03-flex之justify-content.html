@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .father {
+            width: 500px;
+            height: 500px;
+            border: 3px solid red;
+            display: flex;
+            text-align: center;
+            color: red;
+
+            /* center 让项目居中排列 */
+
+            /* space-between 让项目从头排列 富裕空间作为间距平分 */
+
+            /* space-around 项目的两侧也会右间距 间距是项目之间的一半 */
+
+            /* space-evenly 将富裕空间完全平分 */
+            justify-content: space-evenly;
+
+        }
+
+        .father div {
+            width: 80px;
+            height: 80px;
+            background: blue;
+            border-radius: 50%;
+            line-height: 80px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="father">
+        <div>son1</div>
+        <div>son2</div>
+        <div>son3</div>
+        <div>son3</div>
+    </div>
+</body>
+
+</html>

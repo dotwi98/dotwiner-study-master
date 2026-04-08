@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            padding: 50px;
+            border-radius: 50px;
+            width: 500px;
+            height: 600px;
+            background-color: #ccc;
+            margin: 100px auto;
+        }
+
+        .header {
+            width: 500px;
+            height: 50px;
+            margin: 0px auto;
+            text-align: center;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .header input {
+            width: 380px;
+            height: 40px;
+            border: none;
+            outline-style: none;
+            border-radius: 40px;
+            padding-left: 20px;
+            font-size: 24px;
+        }
+
+        .header span {
+            display: inline-block;
+            background-color: #fff;
+            width: 80px;
+            height: 40px;
+            line-height: 40px;
+            border-radius: 30px;
+        }
+
+        .header span:hover {
+            background-color: #0782df;
+        }
+
+        .content {
+            width: 500px;
+            height: 500px;
+            background-color: #fff;
+            border-radius: 20px;
+            margin: 0 auto;
+            margin-top: 30px;
+            /* overflow: scroll; */
+            overflow-y: scroll
+        }
+
+        .one {
+            border-bottom: 1px solid #ccc;
+            height: 50px;
+            width: 80%;
+            margin: 10px auto;
+            line-height: 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .one button {
+            height: 30px;
+        }
+
+        .inp2 {
+            border: none;
+            outline-style: none;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="header"><input type="text" class="inp"> </div>
+
+        <div class="content">
+
+        </div>
+    </div>
+
+    <script>
+        // 哪些元素节点会被用到？
+        let inp = document.querySelector('.inp')
+        let content = document.querySelector('.content')
+
+        inp.onkeydown = function (e) {
+            if (e.key == 'Enter') {
+                let divEle = document.createElement('div')
+                divEle.innerHTML = `<span>${inp.value}</span>
+                                    <span>
+                                        <button class="sc">删除</button>
+                                        <button class="xg">修改</button>
+                                    </span>`
+                divEle.classList.add('one')
+                content.append(divEle)
+                inp.value = ''
+
+                // 可以再任意一个元素后面去使用 意思是在这个元素中获取某个元素 querySelector()    querySelectorAll()
+                let sc = divEle.querySelector('.sc')
+                sc.onclick = function () {
+                    divEle.remove()
+                }
+
+                let xg = divEle.querySelector('.xg')
+                xg.onclick = function () {
+                    if (xg.textContent == '修改') {
+                        let newInp = document.createElement('input')
+                        newInp.value = divEle.firstElementChild.textContent
+                        divEle.replaceChild(newInp, divEle.firstElementChild)
+                        xg.textContent = '确认'
+                    } else {
+                        let newSpan = document.createElement('span')
+                        newSpan.textContent = divEle.firstElementChild.value
+                        divEle.replaceChild(newSpan, divEle.firstElementChild)
+                        xg.textContent = '修改'
+                    }
+                }
+
+            }
+        }
+
+
+    </script>
+
+
+</body>
+
+</html>

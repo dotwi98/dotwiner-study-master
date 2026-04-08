@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    out....
+    <button class="back">back</button>
+    <button class="go">go</button>
+    <script>
+        let back = document.querySelector('.back')
+
+        back.onclick = function () {
+            // 返回上一页
+            history.back()
+        }
+
+
+        let goEle = document.querySelector('.go')
+
+        goEle.onclick = function () {
+            // 在当前页面的基础上 往前走几个
+            history.go(-1)
+        }
+
+    </script>
+</body>
+
+</html>

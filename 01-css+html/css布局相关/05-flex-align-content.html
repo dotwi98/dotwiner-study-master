@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+            }
+
+            .father {
+                width: 500px;
+                height: 500px;
+                border: 3px solid red;
+                display: flex;
+                text-align: center;
+                color: red;
+                flex-wrap: wrap;
+                /*  space-between将交叉轴的赋予空间作为元素行间距平分 */
+
+                /* space-around 将交叉轴的富裕空间平分 项目距离容器顶部和底部也有行间距的一般 */
+                align-content: space-around;
+            }
+
+            .father div {
+                width: 80px;
+                height: 80px;
+                background: blue;
+                border-radius: 50%;
+                line-height: 80px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="father">
+            <div>son1</div>
+            <div>son2</div>
+            <div>son3</div>
+            <div>son3</div>
+            <div>son1</div>
+            <div>son2</div>
+            <div>son3</div>
+            <div>son3</div>
+            <div>son1</div>
+            <div>son2</div>
+            <div>son3</div>
+            <div>son3</div>
+            <div>son1</div>
+            <div>son2</div>
+            <div>son3</div>
+            <div>son3</div>
+        </div>
+    </body>
+
+    </html>
+</body>
+
+</html>

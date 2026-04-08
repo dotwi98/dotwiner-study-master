@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            height: 50px;
+            background: black;
+            color: wheat;
+            line-height: 50px;
+            width: 50px;
+
+            /* 父级设置相对定位 给子元素的绝对定位提供参考点*/
+            position: relative;
+        }
+
+        .new {
+            color: white;
+            background-color: red;
+            width: 40px;
+            height: 30px;
+            line-height: 30px;
+            border-radius: 20px;
+            text-align: center;
+
+            /* 子级设置绝对定位 绝对定位需要一个参考元素 */
+            /* 参考元素：去找带有定位属性的父级元素 如果都没有最终以body为参考 */
+            position: absolute;
+            top: 1px;
+            left: 30px;
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+        课程
+        <div class="new">new</div>
+    </div>
+</body>
+</html>

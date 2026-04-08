@@ -1,0 +1,29 @@
+@font-face {
+  font-family: "iconfont"; /* Project id  */
+  src: url('iconfont.ttf?t=1696833840439') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-shoucangtianchong:before {
+  content: "\e601";
+}
+
+.icon-kejian:before {
+  content: "\e602";
+}
+
+.icon-a-dayin2:before {
+  content: "\e603";
+}
+
+.icon-a-dianhuabeifen5:before {
+  content: "\e604";
+}
+

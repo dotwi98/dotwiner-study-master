@@ -1,0 +1,23 @@
+<script>
+    function Father(name, age) {
+        this.a = name
+        this.b = age
+    }
+
+    Father.prototype.say = function () {
+        console.log('666');
+    }
+
+    function Son(name, age, address) {
+        Father.call(this, name, age)
+        this.address = address
+    }
+
+
+    // Object.create() 创建一个新的对象 可以传递实参
+    // 会让这个新创建的对象的__proto__ 指向传递的这个实参
+    Son.prototype = Object.create(Father.prototype)
+
+
+    new Son('wc', 18, 'zz')
+</script>

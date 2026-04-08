@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 选中有title属性的元素 */
+        [title] {
+            color: red;
+        }
+
+        /* 选中title属性值为haha的元素 */
+        /* [title='haha'] {
+            background-color: green;
+        } */
+
+        /* 选中type属性值为password的元素 */
+        /* [type='password'] {
+            width: 200px;
+            height: 40px;
+        } */
+
+        /* 选中title属性值包含a的元素 */
+        /* [title *='a'] {
+            background-color: green;
+        } */
+
+        /* 选中title属性值以h开头的元素 */
+        /* [title ^='h'] {
+            background-color: green;
+        } */
+
+        /* 选中title属性值以nnn结尾的元素  */
+        /* [title $='nnn'] {
+            background-color: green;
+        } */
+
+        /* 了解 */
+        [title |= '123'] {
+            background-color: rgb(0, 75, 128);
+
+        }
+
+        [title ~= 'mmm']{
+            background-color: rgb(111, 187, 140);
+        }
+    </style>
+</head>
+
+<body>
+    <div title="abcdef">我是一个div</div>
+    <h1 title="haha">我是一个h1标签</h1>
+    <ul>
+        <li title="123-456">我是一个li标签</li>
+        <li title="xixi">我是一个li标签</li>
+        <li title="mmm nnn">我是一个li标签</li>
+    </ul>
+    <p>我是一个p标签</p>
+    <div title="hehe">我是一个div</div>
+    <ul>
+        <li>
+            <div>我是li中的一个DIV</div>
+        </li>
+    </ul>
+    <hr>
+    <form action="">
+        <ul>
+            <li>用户名：<input type="text"></li>
+            <li>密码：<input type="password"></li>
+            <li>密码：<input type="submit"></li>
+        </ul>
+    </form>
+</body>
+
+</html>

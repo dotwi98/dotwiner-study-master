@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button>打开新的网页</button>
+    <button>替换当前页面</button>
+    <button>刷新当前页面</button>
+    <script>
+        // location 对象 用于表示当前window窗口上链接url的信息
+        // url一般指统一资源定位系统
+        // 因特网的万维网服务程序上用于指定页面信息位置的表示方法
+        // 利用url可以定位到互联网上的一个页面
+
+        console.log(location);
+
+        /*
+        https://www.baidu.com:443/admin?name="wang"#abc
+        https  协议    http
+        www.baidu.com  域名 host 主机的地址 根据域名会找到对应的ip ip是唯一的 ip有对应的主机
+        :443 端口号  不同的服务会有不同的端口  https:443    http:80
+        /admin  路径名 用于在主机中通过路径获取相应的信息
+        ?name="wang"  查询字符串 用于给服务端发送信息 服务端利用查询字符串找到想要的数据 返回给前端
+        #abc  hash  锚点
+
+        location
+        hostname  host 主机地址    host会带有端口号
+        port  端口号
+        protocol 协议
+        pathname 路径
+        */
+
+        // 获取查询字符串的查询字符
+        // let queryString = '?name="xq"&age=1'
+        // let searchParms = new URLSearchParams(queryString)  //得到一个查询字符串对象
+
+        // 通过查询字符串对象.get()  可以获取对应的查询信息
+        // console.log(searchParms.get("name"));
+
+        // 新增查询字符
+        // searchParms.append('address', 'zz')
+        // console.log(searchParms.get('address'));
+
+        // 修改查询字符
+        // searchParms.set('name', 'zs')
+        // console.log(searchParms.get("name"));
+
+
+        let btns = document.querySelectorAll('button')
+
+
+        btns[0].onclick = function () {
+            // assign 在当前窗口打开新的页面 会留下历史记录
+            location.assign('https://www.baidu.com')
+        }
+
+
+        btns[1].onclick = function () {
+            // replace 将当前页面替换为新页面 不会留下记录
+            location.replace('https://www.baidu.com')
+        }
+
+        btns[2].onclick = function () {
+            // 强制刷新 传入true 会清除缓存
+            location.reload(true)
+        }
+
+
+
+
+    </script>
+</body>
+
+</html>

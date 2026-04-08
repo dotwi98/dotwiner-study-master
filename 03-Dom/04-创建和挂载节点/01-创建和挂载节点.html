@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="father">
+        <div class="son">
+
+        </div>
+        <div class="son">
+
+        </div>
+        <div class="son">
+
+        </div>
+    </div>
+    <script>
+        // 获取father类名标签
+        let fatherEle = document.querySelector('.father')
+
+
+        // 创建节点  创建一个标签       createElement('要创建节点的标签名')
+        let h1Ele = document.createElement('h1')
+        h1Ele.textContent = '我是新创建的h1标签'
+        // console.log(h1Ele);
+
+
+        // 挂载节点 同一个节点只能挂载一次
+        fatherEle.append(h1Ele)  //将节点作为子节点挂载到前面节点最后一个子节点的位置
+        fatherEle.prepend(h1Ele) //将节点作为子节点挂载到前面节点最前面子节点的位置
+
+        fatherEle.before(h1Ele)  //将节点作为兄弟节点挂载到前面节点的上面 哥哥
+        fatherEle.after(h1Ele)   //将节点作为兄弟节点挂载到前面节点的下面 弟弟
+
+
+
+    </script>
+</body>
+
+</html>

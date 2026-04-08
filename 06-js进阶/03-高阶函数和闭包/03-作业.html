@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /*
+        一. 说一下JS代码执行流程，预解析做了什么？
+
+        二. 什么是执行上下文，执行上下文有什么作用？
+
+        三. 说一下，什么是作用域链，你是怎么理解作用域链的？
+
+        四. 说一下，你是如何理解闭包的？
+
+        */
+    </script>
+
+
+    <!-- <script>
+        // 除了函数的{} 会和具名函数形成一个完整的局部作用域以外
+        // 其它大部分花括号都会使具名函数提升到代码段的最前面
+        // 但是只提升声明 不提升函数体
+        // 进入花括号第一件事就是给函数赋值完整
+        // 出了花括号函数这个完整的函数
+        console.log(fn);  //und
+        if (1 == 1) {
+            console.log(fn);  //函数体
+
+            function fn() {
+                console.log("ok");
+            }
+
+            fn = 10
+        }
+        console.log(fn); //函数体
+    </script> -->
+
+
+    <!-- <script>
+        console.log(num); //und
+        console.log(fn);  //und
+        if ([]) {
+
+            fn()
+            var num = 100;
+
+            function fn() {
+                console.log("a")
+            }
+        }
+        console.log(fn);  //函数体
+    </script> -->
+
+
+    <!-- <script>
+        function fn(i) {
+            return function (n) {
+                console.log(n + (++i));
+            }
+        }
+        var f = fn(2);
+        f(3);
+        fn(5)(6);
+        fn(7)(8);
+        f(4)
+    </script> -->
+
+    <!-- <script>
+        let a = 9;
+
+        function fn() {
+            a = 0;
+            return function (b) {
+                return b + a++;
+            }
+        }
+        var f = fn();
+        console.log(f(5));
+        console.log(fn()(5));
+        console.log(f(5));
+        console.log(a);
+    </script> -->
+
+    <!-- <script>
+        // 选做 立即执行函数
+        var foo = "hello";
+        (function (foo) {  
+            console.log(foo); //hello
+            var foo = foo || "word";
+            console.log(foo);  //hello
+        })(foo);
+        console.log(foo); //hello
+    </script> -->
+
+
+
+
+
+    <script>
+        // 选做
+        let obj = {
+            x: 1,
+            y: [10, 20]
+        };
+        let obj2 = obj;
+
+        let obj3 = {
+            ...obj2
+        };
+        obj2.x = 100;
+        obj2.y[1] = 30;
+        obj3.x = 200;
+        obj3.y[2] = 40;
+
+        obj.y = 10
+
+        // 对于复杂数据类型 连续赋值 赋值的是地址
+        // obj = 地址
+        // obj3.y = 地址
+        obj = obj3.y = {
+            x: 0,
+            y: [1, 2],
+        };
+
+       
+        console.log(obj);
+        // obj.y[0] = 111
+
+
+        console.log(obj, obj2, obj3);
+    </script>
+
+
+    <!-- <script>
+        // a等于什么的时候可以打印出ok
+        // 如果一个对象和普通数据类型进行比较时 会发生转换 
+        // 会调用 valueOf()     toString()
+        // 调用完这两个函数后的返回值是什么那么这个对象就是什么
+        // 调用哪一个由 最先找到哪一个就用哪一个
+        let a = {
+            i: 1, //2   3
+            valueOf: function () {
+                return this.i++
+            }
+        }
+
+
+        // console.log(a == 10);
+        if (a == 1 && a == 2 && a == 3) {
+            console.log('OK');
+        }
+    </script> -->
+
+
+
+    <!-- <script>
+        let arr = [12.5, 100, 0013, '27px', 456];
+        arr = arr.map(parseInt);
+        //  parseInt(12.5,0)  12
+        // parseInt(100,1)  没有1进制 输出NaN
+        //  parseInt(0013,2)  0013  3 +8 11看作2进制 输出10进制  3
+        // parseInt('27px',3)  2
+        //  parseInt(456,4)  NaN
+
+        console.log(arr);
+    </script> -->
+
+    <!-- <script>
+        // 立即执行函数如果有函数名
+        // 那么这个函数名就是其内部的局部变量
+        // 并且这个变量不能被重新赋值(赋值不会生效)
+        // 如果有同名的形参 就正常使用
+        var b = 10;
+        (function b() {
+            b = 20;
+            console.log(b);
+        })();
+        console.log(b);
+    </script> -->
+
+</body>
+
+</html>

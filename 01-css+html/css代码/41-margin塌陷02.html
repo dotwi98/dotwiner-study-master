@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .father {
+            width: 500px;
+            height: 500px;
+            background-color: aqua;
+            /* margin: 50px; */
+            /* 解决方法1 给父盒子加上    overflow: hidden; 推荐·*/
+            /* overflow: hidden; */
+
+            /* 解决方法2 给父盒子加上边框 不推荐*/
+            /* border: 1px solid; */
+
+              /* 解决方法 给父盒子加上padding-top 不推荐 */
+            padding-top: 1px;
+
+        }
+
+        .son {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            /* 父子盒子的margin也会发生塌陷 默认是以父盒子外边距为准 */
+            /* 子盒子的margin 相当于写道了父子上 */
+            margin: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="father">
+        <div class="son"></div>
+    </div>
+</body>
+
+</html>

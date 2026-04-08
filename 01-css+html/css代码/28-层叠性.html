@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 行内样式的权重是最高的 */
+        div{
+            /* !important 就不再看权重了 写了这个就是权重最高的 比行内还高*/
+            color: blue !important;
+        }
+    </style>
+
+    <!-- 外引的权重和写在style标签中是一样的 -->
+    <link rel="stylesheet" href="./css/28-css.css">
+
+
+    <!-- 行内>内部 == 外引 -->
+</head>
+
+<body>
+    <div class="box" id="item" style="color: red;">
+        我是一个孤独的DIV
+    </div>
+
+    <!-- <div class="box" id="item">
+        我是一个孤独的DIV
+    </div> -->
+</body>
+
+</html>

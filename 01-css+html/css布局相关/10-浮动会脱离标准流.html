@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            height: 800px;
+            background-color: red;
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <!-- 使用浮动会导致元素脱离标准文档流 不再占有位置了 其它的元素会挤过去 -->
+        <div style="width: 100px;height: 100px; background-color: yellow;float: left;"></div>
+
+        <!-- 浮动以后文本会环绕展示 -->
+        <div style="width: 200px;height: 200px; background-color: blue; ">123456783</div>
+      
+        <div style="width: 300px;height: 300px; background-color: aqua;float: left;"></div>
+        
+       
+    </div>
+</body>
+
+</html>

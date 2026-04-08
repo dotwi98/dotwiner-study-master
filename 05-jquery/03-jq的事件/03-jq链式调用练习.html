@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            transition: all 1s;
+        }
+    </style>
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+    <div>
+
+    </div>
+
+    <script>
+        // 链式调用：每一次调用过一个jq方法后 这个方法的返回值都是我们经过jq包装元素
+        // 鼠标移入盒子 变大  移出盒子就变小
+        $('div').mouseover(function (e) {
+            // this  在dom事件中this指向触发事件的元素
+            // 使用$(this) 就是经过jq包装过以后的this可以使用jq的方法
+            // 在jq中$(this)  就是我们的事件源
+            $(this).css('width', '300px').css('height', '300px')
+
+            // 在jq中依然可以使用事件对象 和原来的没什么区别
+            console.log(e);
+        }).mouseout(function () {
+            $(this).css('width', '100px').css('height', '100px')
+        })
+    </script>
+</body>
+
+</html>

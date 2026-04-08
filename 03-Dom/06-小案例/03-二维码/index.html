@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 通配符选择器 会选中所有的标签 */
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .box {
+            position: fixed;
+            width: 50px;
+            height: 50px;
+            top: 300px;
+        }
+
+        .box .bigImg {
+            position: absolute;
+            left: 50px;
+            top: -100px;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <img src="./images/e_coder_normal.png" alt="" class="smallImg">
+        <img src="./images//xxx.png" alt="" class="bigImg">
+    </div>
+
+    <script>
+        let smallImg = document.querySelector('.smallImg')
+        let bigImg = document.querySelector('.bigImg')
+
+        smallImg.onmouseover = function () {
+            smallImg.src = './images/e_coder_selected.png'
+            bigImg.style.display = 'block'
+        }
+
+        smallImg.onmouseout = function () {
+            smallImg.src = './images/e_coder_normal.png'
+            bigImg.hidden = true
+            bigImg.style.display = 'none'
+
+        }
+    </script>
+
+</body>
+
+</html>

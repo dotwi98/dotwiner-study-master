@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        div {
+            /* 设置盒子模型 让padding和border不再扩大盒子的体积 */
+            box-sizing: border-box;
+            width: 100%;
+            background-color: #5f9ea0;
+            height: 100px;
+            text-align: center;
+            padding: 20px;
+            font-size: 28px;
+            font-weight: 600;
+        }
+
+        .dw {
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+
+        span {
+            display: block;
+            width: 100px;
+            height: 100px;
+            background: #7fffd4;
+            border-radius: 50%;
+            line-height: 100px;
+            text-align: center;
+            position: fixed;
+            bottom: 50px;
+            right: 50px;
+
+            /* 将元素隐藏 不在页面占有位置 */
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div>头部</div>
+    <div style="background:#7fffd4 ;">广告</div>
+    <div style="background: #521984;" class="dh">导航</div>
+    <span>
+        TOP
+    </span>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+    <p>1</p>
+
+    <script>
+        let dh = document.querySelector('.dh')
+        let top1 = dh.offsetTop
+
+        let span = document.querySelector('span')
+        // console.log(dh.offsetTop);
+        window.onscroll = function () {
+            // console.log(document.documentElement.scrollTop);
+            if (document.documentElement.scrollTop >= top1) {
+                dh.classList.add('dw')
+                span.style.display = 'block'
+            } else {
+                dh.classList.remove('dw')
+                span.style.display = ''
+
+            }
+        }
+
+        span.onclick = function () {
+            document.documentElement.scrollTop = 0
+        }
+    </script>
+</body>
+
+</html>

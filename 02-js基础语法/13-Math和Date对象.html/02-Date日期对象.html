@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // Date日期 是一个对象同时也是一个构造函数 说白了不仅可以访问里面的属性还可以 new Date()
+
+        // 使用 new Date() 可以得到当前最新的时间
+        // let date = new Date()
+        // console.log(date);
+
+        // for(let i = 0;i<999999999;i++){
+
+        // }
+
+        // let date1 = new Date()
+        // console.log(date1);
+
+        // Date.now() 时间戳 从1970.01.01 8点整开始 每过1毫秒 时间戳就会+1
+        // 时间戳就从从1970.01.01 8点整开始 截至目前过了多少毫秒
+        // console.log(Date.now());
+        // 以毫秒为单位 
+        // 1000ms    1s
+
+
+        // Date.now()  将时间戳转为日期格式
+        // let tiemr = Date.now()
+        // console.log(tiemr);
+        // for (let i = 0; i < 999999999; i++) {
+
+        // }
+        let tiemr1 = Date.now()
+
+        // console.log(Math.round((tiemr1 - tiemr) / 1000) + '秒');
+
+        // 传入大概时间转为标准的时间格式
+        // console.log( new Date('2023-02-09'));
+
+        // 
+        // let date2 = new Date(2023, 1, 20, 16, 5, 20).getTime()
+        // console.log(date2);
+
+
+        // getTime() 可以将时间转为时间戳
+        // let date1 = new Date().getTime()
+        // console.log(date1);
+
+        // 获取月份 js月份是0-11  获取的值+1才是当前月
+        // let date1 = new Date().getMonth()
+        // console.log(date1);
+
+
+        // 将时间戳转为标准的日期格式
+        console.log(new Date(tiemr1));
+
+
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+<script>
+    // new  只要new就可以得到一个对象
+    // 函数类   构造函数 构造器
+    // 对一个函数使用new 那么就是把这个函数作为一个类去使用
+    // 通常情况下如果你想声明一个函数作为类去使用 建议这个函数名的首字母大写
+
+    // 定义一个类 叫Person
+    function Person(name, age, address) {
+        /* 
+        只要new就可以得到一个新的对象
+        new 做了什么
+        1.创建了一个新的对象
+        2.将函数的this指向这个对象
+        3.让函数执行
+        4.返回这个对象
+        */
+        this.name = name
+        this.age = age
+        this.address = address
+        // this.aaaa = name
+        // this.bbb = age
+        // this.bbbccc = address
+        // console.log(this);
+
+
+    }
+
+    console.log(new Person('xq', 18, 'zz'));
+</script>
+
+<!-- <script>
+    function Fn(name, age) {
+        this.name = name
+        this.age = age
+    }
+
+    console.log(new Fn('xq', 18));
+    console.log(new Fn('wc', 20));
+</script> -->

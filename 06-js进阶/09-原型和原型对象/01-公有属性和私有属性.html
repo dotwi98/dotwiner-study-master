@@ -1,0 +1,93 @@
+<!-- <script>
+    // 一切都是对象  对象是属性无序集合 
+    // 属性： 公有属性 私有属性
+</script> -->
+
+
+<!-- <script>
+    let obj = {
+        name: 'wc'
+    }
+
+    console.log(obj.valueOf()); //valueOf 可以使用 说明是公有的属性 方法
+
+    /* 
+    只要是一个对象，它身上就会有一个__proto__属性，这个属性是一个对象的形式
+    我们将这个属性称之为隐式原型  那么这个隐式原型对象中就有很多的公有属性
+     */
+
+    console.log(obj.__proto__.valueOf());  //对象查找属性 先找私有的  再去顺着__proto__找 ....
+</script> -->
+
+<!-- <script>
+    // 对象属性： 公有  私有
+    // 公有：就是沿着__proto__ 去找 可以找到就说明是公有   最终找不到und
+
+    let obj = {
+        name: 'wc'
+    }
+
+    // console.log(obj);
+
+    // hasOwnProperty 可以判断一个属性 是对象私有还是公有 
+    // 私有 true     公有 false
+    console.log(obj.hasOwnProperty('name'));
+    console.log(obj.hasOwnProperty('valueOf'));
+</script> -->
+
+<!-- <script>
+    let obj = {
+        name: 'wc',
+        hasOwnProperty: function (str) {
+            return true
+        }
+    }
+    //  如果我们将公有的方式写作了对象的私有属性 就不会再去找公有的了
+    // 先找私有   私有有 就直接用
+    //           私有没有 去找公有的
+    // 对象查找属性 先找私有  私有没有再去__proto__里面找
+    console.log(obj.hasOwnProperty('valueOf'));
+</script> -->
+
+<!-- <script>
+    // 只要是打点去找的 都是走原型链
+    let a = 10
+    function fn() {
+        console.log(a);  //10  作用域链
+        console.log(window.a);  //对于window而言是作用域链 对于.a走的是原型链
+    }
+
+    fn()
+</script> -->
+
+<!-- <script>
+    let obj = {
+        name: 'wc'
+    }
+    console.log(obj);
+    /*
+    obj要查找属性,先找私有的 私有没有再去__proto__里面找
+    __proto__本质也是一个对象 如果我们在第一层__proto__找不到
+    再去这一层的__proto__里面找
+
+    一个对象找属性 先私有 任何一直顺着__proto__去找 直到找到 或者找不到返回und...
+    直到找到null为止 返回und
+    
+    */
+
+    console.log(obj.__proto__.__proto__);
+</script> -->
+
+<!-- <script>
+    let arr = [1, 2, 3, 4]
+    console.log(arr);
+
+    console.log(arr.__proto__.__proto__);
+    // arr一直在顺着__proto__找valueOf
+
+    console.log(arr.valueOf());
+
+
+    // 作用域链：去EC中找数据
+    // 原型链:在对象中查找属性
+</script> -->

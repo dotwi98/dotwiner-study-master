@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        let data = [
+            { sp: '飞机1', jg: 199, pj: '3', id: '1' },
+            { sp: '飞机2', jg: 109, pj: '3.5', id: '2' },
+            { sp: '飞机3', jg: 100, pj: '4.1', id: '3' },
+            { sp: '飞机4', jg: 220, pj: '5', id: '4' },
+            { sp: '飞机4', jg: 179, pj: '4.9', id: '5' },
+        ]
+
+        // 买玩具飞机  用户可以根据价格jg或评价分数pj 进行商品排序
+        // 封装一个函数 当用户输入 jg，按价格从低到高进行排序
+        //                  输入  pj 按最高分-最低分进行排序
+        // function fn(jz) {
+        //     if (jz == 'jg') {
+        //         return data.sort(function (a, b) {
+        //             return a.jg - b.jg
+        //         })
+        //     }
+        //     if (jz == 'pj') {
+        //         return data.sort(function (a, b) {
+        //             return +a.pj - +b.pj
+        //         })
+        //     }
+        // }
+
+        // console.log(fn('jg'));
+        // console.log(fn('pj'));
+
+
+
+
+
+        // 封装一个函数  用户输入两个数值及价格区间 列如100，200 就展示100---200价位的商品
+
+        // function fn(a, b) {
+        //     return data.filter(function (item) {
+        //         return item.jg >= a && item.jg <= b
+        //     })
+        // }
+        // console.log(fn(100, 200));
+        // 用户可以根据id来查找对应的商品
+        // function fn(id) {
+        //     return data.find(function (item) {
+        //         return item.id === id
+        //     })
+        // }
+
+        // console.log(fn('4'));
+
+
+
+
+
+        // ------------------------函数题---------------------------
+        // 请定义一个函数，用于计算一个字符串中字符a出现的次数并通过return返回。
+        // 字符串可以使用indexOf查找相应字符或字段索引位置
+        // function fn(a) {
+        //     let count = 0
+        //     for (let item of a) {
+        //         if (item == 'a') {
+        //             count++
+        //         }
+        //     }
+
+        //     return count
+        // }
+
+        // console.log(fn('aaaaa123aaa456saaa'));
+
+
+        // console.log('abcd'.indexOf('abc'));
+
+        // 写函数，判断用户传入的一个值（字符串或数组）长度是否大于5，并返回是否是真数组。
+        // function fn(data) {
+        //     if (data.length > 5) {
+        //         console.log('长度大于5');
+        //     }else{
+        //         console.log('长度小于5');
+        //     }
+
+        //     return Array.isArray(data)
+        // }
+        // console.log(fn('123456'));
+        // console.log(fn([1,2,3,4,5,6]));
+
+
+        // 写函数，接收两个数字参数，返回比较大的那个数字（等于时返回两个中的任意一个都可以）。
+        // function fn(a,b){
+        //     return a>b?a:b
+        // }
+
+        // console.log(fn(1,2));
+        // console.log(fn(3,2));
+        // console.log(fn(2,2));
+
+
+
+        // --------------------------思考题
+        // 利用filter实现数组去重
+        // let arr = [50, 48, 50, 99, 50, 13, 99, 31, 2, 57, 31]
+        // let newArr = arr.filter(function (item, index) {
+
+        //     // arr.indexOf(50) ==  index 
+        //     // arr.indexOf(item) ---> 0    index 2
+        //     // arr.indexOf(item) ---> 0    index 4
+        //     //  arr.indexOf(50)
+        //     // item ---50      2
+
+        //     // filter 内部return 那一个元素要或者不要 由这个表达式转为布尔值决定
+        //     return arr.indexOf(item) == index
+        // })
+        // console.log(newArr);
+
+        // 编写一个自己的filter函数 ，实现filter的过滤功能
+        // function myFilter(fn, arr) {  //fn = function (item, index) { return item % 2 == 0 }
+        //     let newArr = []
+
+        //     for (let i = 0; i < arr.length; i++) {
+        //         if (fn(arr[i], i)) {
+        //             newArr.push(arr[i])
+        //         }
+        //     }
+        //     return newArr
+        // }
+        // myFilter(function (item, index) {
+        //     return item % 2 == 0
+        // }, [1, 1, 2, 2, 3, 3, 4, 5, 64])
+
+
+        // 将下面的价格转为 不足10的补零  如下格式 例如：05 01 02 09
+        // let nums = [0.5, 10, 20, 9, 7, 7.3, 1.2]
+        // let nums = [5, 1, 2, 9, 7, 7, 1]
+        // let arr = nums.map(function (item, index) {
+        //     if (item < 10) {
+        //         return '0' + item
+        //     }
+        //     return item
+
+        // })
+        // console.log(arr);
+
+
+
+
+
+
+
+        // 高级函数
+
+
+
+        // function myFilter(hs, sz) {
+        //     let arr = []
+        //     for (let i = 0; i < sz.length; i++) {
+        //         // console.log(sz[i], i);
+        //         // console.log(hs(sz[i], i));
+        //         if (hs(sz[i], i)) {
+        //             arr.push(sz[i])
+        //         }
+        //     }
+
+
+
+        //     return arr
+
+        // }
+
+        // // 对数组进行过滤 能整除3的
+        // let arr = [15, 20, 11, 33, 77, 12]
+        // let newArr = myFilter(function (item, index) {
+        //     return item % 3 == 0
+        // }, arr)
+        // console.log(newArr);
+
+
+
+    </script>
+</body>
+
+</html>

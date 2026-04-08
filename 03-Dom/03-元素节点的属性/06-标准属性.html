@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div title="123" class="box" id="001" style="width: 50px;"></div>
+
+    <select name="" id="">
+        <option value="123">123</option>
+        <option value="456">456</option>
+        <option value="789">789</option>
+    </select>
+    <button>按钮</button>
+
+    <input type="radio">
+    <script>
+        let divEle = document.querySelector('div')
+        console.log(divEle.title);
+        console.log(divEle.className);
+        console.log(divEle.id);
+        console.log(divEle.style);
+        console.log(divEle.style.width);
+
+
+        let s = document.querySelector('select')
+
+
+        let btn = document.querySelector('button')
+        btn.onclick = function () {
+            console.log(s.value);
+        }
+
+        let a = document.querySelector('input')
+        console.dir(a);
+        a.checked = true
+
+        // 标准属性：可以通过元素.属性名访问到 直接赋值即可修改
+        // 怎么样查看需要操作属性？将元素打印成对象的格式去找，如果有这个属性就可以直接打点操作....
+
+    </script>
+</body>
+
+</html>

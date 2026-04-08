@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        /*
+        高阶函数：
+              一个函数的形参接收了一个函数(我们在写形参时就已经设计好了，某一个形参就是用来接收一个函数的)
+              这个函数调用后的返回值是一个函数
+        */
+
+        // function fn(func) {
+        //     func()
+        // }
+
+        // fn(function () {
+        //     console.log('666');
+        // })
+
+
+        // function fn() {
+        //     return function () {
+        //         console.log('123');
+        //     }
+        // }
+
+        // // fn()()
+        // fn() 整体值是一个地址 指向了一个函数
+        // fn()()  //函数柯里化
+
+    </script>
+
+    <script>
+        /*
+       需求：封装一个高阶函数，接收三个参数
+   前两个是两个普通数据，第三个参数是一个函数
+   传递的函数决定了前两个普通数据怎么去计算（+ - * /）
+   将计算结果return出来
+       */
+
+        /*    function fn(num1, num2, gn) {
+               return gn(num1, num2)
+           }
+   
+           let sum = fn(1, 2, function (a, b) {
+               return a + b
+           })
+   
+           let a = fn(5, 8, function (a, b) {
+               return a * b
+           })
+   
+           console.log(a); */
+
+    </script>
+
+    <!-- <script>
+       function fn(){
+        function gn(){
+            console.log('gn...');
+        }
+
+        return gn
+       }
+
+       fn()()
+    </script> -->
+
+    <script>
+        /* 
+        闭包：
+            从形式上看：
+                闭包实际上就是两个嵌套的函数  内部的函数使用了外部函数的局部变量 
+            从执行上下文来看：
+                就是一个不能立即释放的栈空间
+        
+        作用：
+           1.保存 延长了函数内部的局部变量的生命周期
+           2.保护 闭包中的局部变量只能在函数内部使用 外界不能使用
+
+           有了闭包我们可以让一个局部变量像全局变量一样去使用
+        */
+        function fn(num) {
+            return function (a) {
+                return num + a
+            }
+        }
+
+        // 全局变量gn是fn(5)返回的一个地址 指向了一个匿名函数
+        // gn中使用了fn(5) 这个执行上下文中的一个局部变量  那么fn(5)就不能立即出栈
+        // gn和fn(5) 就是闭包关系
+        let gn = fn(5)
+        console.log(gn(6));
+        console.log(gn(8));
+    
+
+
+
+    </script>
+</body>
+
+</html>

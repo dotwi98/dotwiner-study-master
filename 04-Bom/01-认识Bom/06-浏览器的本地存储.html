@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button>存储信息</button>
+    <button>读取信息</button>
+    <button>修改信息</button>
+    <button>删除信息</button>
+    <button>清除信息</button>
+
+    <script>
+        // sessionStorage  浏览器的会话存储 是一个对象  当浏览器对应的窗口关闭了信息就会清空
+        // 不能跨窗口访问
+
+        let btns = document.querySelectorAll('button')
+
+        // setItem(存储信息的key，信息的value)
+        // btns[0].onclick = function () {
+        //     sessionStorage.setItem('name', 'xiaoqiang')
+        // }
+
+        // btns[1].onclick = function () {
+        //     // 取数据时 需要按照存入的时名字获取  取一个不存在的数据值为null
+        //     let str = sessionStorage.getItem('name')
+        //     console.log(str);
+        // }
+
+        // btns[2].onclick = function () {
+        //     // setItem 如果传入的不存在的key就是新增  如果已经存在的就是修改
+        //     sessionStorage.setItem('name', 'wangcai')
+        // }
+
+
+        // btns[3].onclick = function () {
+        //     // removeItem 根据key来删除某一条数据
+        //     sessionStorage.removeItem('name')
+        // }
+
+
+        // btns[4].onclick = function () {
+        //     //   将存储的信息全部清空
+        //     sessionStorage.clear()
+        // }
+
+
+        // --------------------------------------------------------
+        // localStorage 本地存储 只要没有主动删除就持久存在 可以跨页面访问
+
+        btns[0].onclick = function () {
+            localStorage.setItem('name', 'xiaoqiang1')
+        }
+        btns[1].onclick = function () {
+            console.log(localStorage.getItem('name'));
+        }
+        btns[2].onclick = function () {
+            localStorage.setItem('name', 'wangcai')
+        }
+        btns[3].onclick = function () {
+            localStorage.removeItem('name')
+        }
+        btns[4].onclick = function () {
+            localStorage.clear()
+        }
+    </script>
+</body>
+
+</html>

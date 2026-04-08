@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            width: 100px;
+            height: 100px;
+        }
+
+        .bg {
+            background-color: red;
+        }
+
+        .br {
+            border: 5px solid green;
+        }
+    </style>
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+    <div>
+        我是一个div
+    </div>
+
+    <script>
+        // addClass(新增类名)  可以写多个 使用空格隔开
+        $('div').addClass('bg br')
+
+        $('div').removeClass("bg")
+
+        // 切换类名 有就加 没有就删除
+        $('div').toggleClass("bg br")
+
+    </script>
+</body>
+
+</html>

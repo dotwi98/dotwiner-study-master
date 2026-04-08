@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 同步代码 -->
+    <!--  异步代码 -->
+    <button>开始定时器</button>
+    <button>结束定时器</button>
+
+
+    <script>
+
+        let btns = document.querySelectorAll('button')
+
+        let timer = null
+        btns[0].onclick = function () {
+            // 设置一次性定时器 将其赋值给一个变量
+            timer = setTimeout(function () {
+                console.log('222222222222');
+            }, 2000)
+        }
+
+
+        // 
+        btns[1].onclick = function () {
+
+            // 清除一次性定时器  clearTimeout(定时器的名)
+            clearTimeout(timer)
+        }
+
+    </script>
+</body>
+
+</html>

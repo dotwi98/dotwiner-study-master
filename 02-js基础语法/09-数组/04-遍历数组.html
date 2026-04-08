@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // 遍历数组:将数组中的每一个元素都访问一次
+        // let arr = ['A', 'b', '1', 222]
+        /*
+        利用for循环
+        */
+        //    for(let i = 0;i<arr.length;i++){
+        //     console.log(arr[i]);
+        //    }
+
+        // for in    直接遍历索引
+        /* 
+        index
+          for (一个变量表示索引 in 数组名) {  //
+            console.log(变量);  //也是索引
+            console.log(数组名[变量]);
+        }
+        */
+        // for (let i in arr) {  
+        //     console.log(i);
+        //     console.log(arr[i]);
+        // }
+
+
+        // for of  直接遍历元素
+        /* 
+          for (一个变量表示元素 of 数组名) {
+            console.log(变量);  //这个变量就是每一个元素
+        }
+        */
+        // for (let item of arr) {
+        //     console.log(item);
+        // }
+
+
+        // 遍历数组 找出数组最大和最小的两个元素
+        // let arr = [10, 5, 7, 13, 22, 88, 30, 76]
+
+        // let max = arr[0]   //假设arr[0]是最大的 以后遇见比这个大 就将其赋给max
+        // let min = arr[0]   //假设arr[0]是最小的 以后遇见比这个小 就将其赋给min
+
+        // for (let item of arr) {
+        //     if (item > max) {
+        //         max = item
+        //     }
+
+        //     if (item < min) {
+        //         min = item
+        //     }
+        // }
+
+        // console.log(max, min);
+
+
+        // 求数组所有元素的平均值
+        // let arr = [10, 5, 7, 13, 22, 88, 30, 76]
+        // let sum = 0
+        // for(let i= 0;i<arr.length;i++){
+        //     sum += arr[i]
+        // }
+        // console.log(sum/arr.length);
+
+        // 问:数组中有 元素值为20吗?
+        let arr = [10, 5, 7, 13, 22, 88, 30, 76]
+        let flag = false  //表示没有   true表示有
+        for(let i = 0;i<arr.length;i++){
+            if(arr[i] === 10){
+                console.log('有');
+                flag = true
+                break
+            }
+        }
+
+
+        // 如果你想让结果为false时进if 就取反
+        if(!flag){
+            console.log('没有');
+        }
+
+    </script>
+</body>
+
+</html>

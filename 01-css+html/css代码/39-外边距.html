@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+        }
+
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+
+            /* margin 设置盒子的外边距 */
+            /* margin-bottom: 30px; */
+            /* margin 属性值设置参考padding */
+            margin: 100px 30px 40px 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+
+    </div>
+    <!-- 算出来上面div有下外边距 下面的div有上外边距 但是margin会塌陷 -->
+    <!-- 对于兄弟元素 那么margin值取较大的哪一个 -->
+    <div>
+
+    </div>
+    <span>123456</span>
+</body>
+
+</html>

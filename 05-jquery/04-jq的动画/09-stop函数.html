@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            width: 200px;
+            height: 200px;
+            background: aqua;
+        }
+    </style>
+
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+    <div>
+
+    </div>
+    <button>向上滑</button>
+    <button>向下滑</button>
+
+    <script>
+        // jq中动画是一个队列 会按照触发顺序去一个一个执行
+        // 当新的动画被触发时会等待上一个执行完毕才会执行新动画
+
+
+        // stop()  写在动画的前面  停止之前的动画立即执行stop后面的动画
+        $('button:eq(0)').click(function () {
+            $('div').stop().slideUp(2000)
+        })
+
+
+        $('button:eq(1)').click(function () {
+            $('div').stop().slideDown(2000)
+        })
+    </script>
+</body>
+
+</html>

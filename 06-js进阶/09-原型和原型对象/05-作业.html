@@ -1,0 +1,71 @@
+<!-- <script>
+    // 手写一个函数 实现new的功能
+    /* 
+    1.创建一个对象
+    2.会让new出来的对象__proto__ 指向new 函数的prototype
+    3.让这个函数的this绑定给新创建的对象
+    4.让函数执行...
+    */
+
+    // 将myNew补充完整
+    function myNew(Fn) {
+        // 1.创建一个对象
+        let obj = {}
+        // 2.会让new出来的对象__proto__ 指向new 函数的prototype
+        obj.__proto__ = Fn.prototype
+        // 3.让这个函数的this绑定给新创建的对象 让函数执行
+        Fn.call(obj)
+        // 4.返回这个对象
+        return obj
+    }
+
+
+    function fn() {
+        this.a = 1
+        this.b = 2
+    }
+    console.log(new fn().__proto__ == myNew(fn).__proto__);
+    console.log(new fn());
+    console.log(myNew(fn));
+
+
+</script> -->
+
+<!-- <script>
+    function Fn() {
+        this.x = 10;
+        this.y = 20;
+    }
+    Fn.n = 1000;
+    Fn.say = function () {
+        console.log("hello")
+    }
+    Fn.prototype.sum = function () {
+        return this.x + this.y;
+    }
+    let f1 = new Fn();
+    f1.sum();
+    console.log(f1.sum());
+    console.log(Fn.prototype == Fn.__proto__);
+    Fn.sum();
+</script> -->
+
+<!-- <script>
+    function C1(name) {
+        if (name) {
+            this.name = name;
+        }
+    }
+
+    function C2(name) {
+        this.name = name;
+    }
+
+    function C3(name) {
+        this.name = name || "Hello";
+    }
+    C1.prototype.name = "Tom"
+    C2.prototype.name = "Tom"
+    C3.prototype.name = "Tom"
+    console.log((new C1().name) + (new C2().name) + (new C3().name))
+</script> -->

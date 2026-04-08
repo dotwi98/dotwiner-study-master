@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            width: 200px;
+            height: 200px;
+            background: red;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 将事件写在行内 onclick="点击后要调用的函数 写上一个函数调用"   -->
+    <!-- <div onclick="fn()">
+        我是一个div
+    </div> -->
+
+    <div>
+        我是一个div
+    </div>
+
+
+    <script>
+        // function fn(){
+        //     console.log('我被点击了....');
+        // }
+
+        let divEle = document.querySelector('div')
+        let imgEle = document.querySelector('img')
+
+        // on 前缀 click点击事件  鼠标单击
+        // divEle.onclick = function () {
+        //     console.log('666');
+        // }
+
+        // 鼠标双击 dblclick
+        // divEle.ondblclick = function () {
+        //     console.log('双击666');
+        // }
+
+
+        // 鼠标按下 mousedown
+        // divEle.onmousedown = function () {
+        //     console.log('鼠标按下');
+        // }
+
+        // 鼠标抬起  mouseup
+        // divEle.onmouseup = function(){
+        //     console.log('鼠标抬起');
+        // }
+
+        // 鼠标移入 mouseover
+        // divEle.onmouseover = function () {
+        //     console.log('鼠标进来了..');
+        // }
+
+        // 鼠标移出 mouseout
+        // divEle.onmouseout = function () {
+        //     console.log('鼠标出去了..');
+        // }
+
+        // 鼠标在元素上移动 mousemove
+        // divEle.onmousemove = function(){
+        //     console.log('鼠标在元素上动来动去');
+        // }
+
+        // 鼠标右击 contextmenu
+        // divEle.oncontextmenu = function () {
+        //     console.log('鼠标右击...');
+        // }
+
+
+
+    </script>
+</body>
+
+</html>

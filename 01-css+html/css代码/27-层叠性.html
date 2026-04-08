@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* id > class > 标签名 */
+        /* 可以通过组合选择器的方式去增加权重 */
+        /* 如果权重一样 那么后面的样式会覆盖前面的
+           不一样就以权重高的为准
+        */
+        #item {
+            color: red;
+        }
+
+        .box {
+            color: aqua;
+        }
+
+        /* div + item */
+        div#item {
+            color: blueviolet;
+        }
+
+
+        .box .son {
+            color: aqua;
+        }
+
+        .son {
+            color: blueviolet;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box" id="item">
+        我是一个孤独的DIV
+    </div>
+
+    <div class="box">
+        我是父盒子
+        <div class="son">
+            我是子盒子
+        </div>
+    </div>
+</body>
+
+</html>

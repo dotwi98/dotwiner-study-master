@@ -1,0 +1,146 @@
+<script>
+    // 一. 说一下，JS中都有哪些继承方案？
+
+    // 二. JSON数据都有哪些格
+
+    // 三. LocalStorage和SessionStorage有什么区别？
+
+    // 四.封装工具类Cache.js，可以对LocalStorage和SessionStorage操作  使用ES6语法
+</script>
+
+
+<!-- <script>
+    function Dog(name) {
+        this.name = name;
+    }
+    Dog.prototype.bark = function () {
+        console.log('wangwang');
+    }
+    Dog.prototype.sayName = function () {
+        console.log('my name is ' + this.name);
+    }
+    /*
+    let sanmao = new Dog('三⽑');
+    sanmao.sayName();
+    sanmao.bark();
+    */
+    function _new(Fn, ...args) {
+        //=>完成你的代码 
+        // let obj = {}
+        // if(typeof Fn != 'function'){
+        //     throw new TypeError('Fn is not a constructor')
+        // }
+
+        if (!Fn.hasOwnProperty('prototype')) {
+            throw new TypeError('Fn is not a constructor')
+        }
+
+        // obj.__proto__ = Fn.prototype
+
+        let obj = Object.create(Fn.prototype)
+        let res = Fn.apply(obj, args)
+        if (typeof res == 'object' && res != null) {
+            return res
+        }
+        return obj
+    }
+    let sanmao = _new(Dog, '三⽑');
+    sanmao.bark(); //=>"wangwang"
+
+    sanmao.sayName(); //=>"my name is 三⽑"
+    console.log(sanmao instanceof Dog); //=>true
+</script> -->
+
+
+<!-- <script>
+    function fn() {
+        this.uname = 'xq'
+        return 1
+    }
+
+    console.log(new fn());
+</script> -->
+
+<!-- <script>
+    function Foo() {
+        getName = function () {
+            console.log(1);
+        };
+        return this;
+    }
+    Foo.getName = function () {
+        console.log(2);
+    };
+    Foo.prototype.getName = function () {
+        console.log(3);
+    };
+    var getName = function () {
+        console.log(4);
+    };
+    function getName() {
+        console.log(5);
+    }
+    Foo.getName();  //2
+    getName(); //4
+    Foo().getName();  //1    window.getName()
+    getName(); //1
+    new Foo.getName(); //2
+    new Foo().getName();//3
+    new new Foo().getName();  //3
+</script> -->
+
+
+
+<script>
+    // 七.使用原生JS模拟call的实现原理(选做)
+
+    function gn() {
+        console.log(this);
+        return 123
+    }
+
+    Function.prototype.myCall = function (context) {
+
+        //this指向 myCall前面的函数
+
+        // call接收的第一个实参用于显示绑定this  需要确保其是一个对象
+        // 如果不是就转为对象  如果没有传递实参就默认是window
+        context = context ? Object(context) : window
+        // console.log(arguments);  
+
+        // arguments 是一个伪数组 里面是传递的所有实参
+        // 我们将第一个实参给删除 剩下的都是要传递给前面打点的函数
+        let arr = Array.from(arguments)
+        arr.shift()
+        console.log(arr);
+        // this(arr)
+
+        // 为了让函数执行时的this绑定正确 利用了隐式绑定
+        // 将这个函数作为对象的一个属性写进去
+        context.fn = this
+
+        // 
+        // 利用对象打点调用 来进行绑定this
+        // 函数执行后的返回值也是call的返回值
+        let value = context.fn(...arr)
+
+        // 函数执行完毕了 就要还原对象 将函数删掉
+        delete context.fn
+
+        // 将函数的返回值return出去
+        return value
+
+    }
+
+    gn.myCall('123', 1, 2, 3, 4, 5, 6, 7, 8, 9)
+
+
+
+    gn.call('123', 1, 2, 34, 5, 6)
+
+
+
+
+
+    // 八. 使用原生JS模拟apply的实现原理(选做)
+</script>

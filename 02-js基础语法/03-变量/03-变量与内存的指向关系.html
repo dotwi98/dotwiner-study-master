@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // js中根据数据类型的不同 会存储在内存不同的位置
+        // 位置：栈区 堆区
+
+        // 只要分配的内存空间就会有一个空间地址 0x111
+        // 变量实际上去找的是内存中对应的地址
+        // let name = 'xiaoqiang'
+        // console.log(name);
+
+        // 下面的代码我们将name重新赋值了
+        // 那么我们之前的malu这片空间就没有变量再去找它了
+        // 当一片内存空间无法被找到时(没有用了) 就会被回收
+        // let name ='malu'
+        //     name = 'wangcai'
+
+
+     /*    // 下面的代码我们将name赋值给了name1
+        // 让name1也去指向wc这片内存空间
+        let name = 'wc'
+        let name1 = name
+
+        // 这里改变的name的指向 但是和name1没有关系
+        name = 'xq'
+        console.log(name1); */
+
+
+        // 下面的代码 表示在内存中有两片空间 各自有各自的名字
+        let name = 'malu'
+        let name1 = 'malu'
+
+        
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!-- <script>
+    // 显示绑定
+    /* 
+    js中的函数有多种角色
+    1.普通的函数
+    2.对象中的一个属性 方法
+    3.对象  对象是属性的无序集合 
+
+    // call  apply bind 用于显示绑定this
+    */
+
+
+    function fn() {
+        console.log(this);
+    }
+
+
+    // 函数作为对象时 可以找到call  apply bind 三个属性 都是一个函数
+    console.dir(fn)
+</script> -->
+
+
+<script>
+    // function fn() {
+    //     console.log(this);
+
+    // }
+
+    // let obj = {
+    //     name: 'wc'
+    // }
+
+    // call显示绑定
+    /* 
+    1.显示绑定this 绑定给call传递的第一个实参
+    2.让前面的函数执行
+
+    */
+
+
+    // fn.call(obj) //让fn的this指向obj  让fn执行
+
+    //    call的第一个实参用于显示绑定this
+    //  除了第一个后面的所有实参都会传递给前面函数
+
+    // let obj = {
+    //     name: 'wc'
+    // }
+
+    // function fn(num1, num2) {
+    //     console.log(this);
+    //     console.log(num1, num2);
+    // }
+
+    // fn.call(obj,10,20)
+</script>
+
+<!-- <script>
+    // apply  显示绑定this
+    // 作用和call一样
+    // 但是给函数传递实参时 要传递成数组的形式
+
+     let obj = {
+        name: 'wc'
+    }
+
+    function fn(num1, num2) {
+        console.log(this);
+        console.log(num1, num2);
+    }
+
+    fn.apply(obj,[10,20])
+</script> -->
+
+<!-- <script>
+    // bind 显示绑定this 也可以传参 不会让函数执行 会返回一个绑定好this的函数
+    let obj = {
+        name: 'wc'
+    }
+
+    function fn(num1, num2) {
+        console.log(this);
+        console.log(num1, num2);
+    }
+
+    // fn.bind(obj,10,20) 返回了一个绑定好this的函数 这个函数的this指向了obj
+   let gn= fn.bind('666',10,20)
+
+   console.log(gn);
+   gn()  //this是经过bind绑定过的 是obj
+
+</script> -->

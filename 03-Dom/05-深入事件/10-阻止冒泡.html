@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .father {
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+        }
+
+        .son {
+            width: 100px;
+            height: 100px;
+            background-color: brown;
+        }
+
+        .sz {
+            width: 50px;
+            height: 50px;
+            background-color: #598c37;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="father">
+        <div class="son">
+            <div class="sz">
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let father = document.querySelector('.father')
+        let son = document.querySelector('.son')
+        let sz = document.querySelector('.sz')
+
+
+        //    阻止冒泡 需要借助事件对象中的  e.stopPropagation()
+        // father.onclick = function () {
+        //     console.log('father....');
+        // }
+
+        // son.onclick = function (e) {
+        //     console.log('son....');
+        //     e.stopPropagation()
+        // }
+
+        // sz.onclick = function (e) {
+        //     console.log('sz....');
+        //     e.stopPropagation()
+        // }
+
+
+    </script>
+</body>
+
+</html>

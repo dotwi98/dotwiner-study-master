@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <td>姓名</td>
+                <td>年龄</td>
+                <td>id</td>
+                <td>操作</td>
+            </tr>
+        <tbody>
+            <!-- <tr>
+                <td>张三</td>
+                <td>18</td>
+                <td>001</td>
+                <td><button>删除</button><button>编辑</button></td>
+            </tr> -->
+        </tbody>
+        </thead>
+    </table>
+    <button class="add">添加</button>
+    <script>
+        // 将json格式转为js代码能识别的数据格式
+        // 在序列化和反序列化中 对数据格式没有固定要求 对象...数组...
+        // 将数据转为json 序列化
+        // 将json转为正常数据 反序列化
+        // console.log(sessionStorage.getItem('user'));
+        // console.log(JSON.parse(sessionStorage.getItem('user')));
+
+        let add = document.querySelector('button')
+        add.onclick = function () {
+            location.replace('./add.html')
+        }
+
+        //  要在tbody标签中渲染内容 所以需要获取
+        let tbody = document.querySelector('tbody')
+
+        // 获取存储用户信息的数组 如果没有取到就赋值为空数组
+        let userArr = JSON.parse(sessionStorage.getItem('userArr')) || []
+
+
+        // 添加新数据
+        function addUser() {
+            // 如果本地存的有新添加的user数据 就将其取出转换 push到我们的大数组中
+            if (sessionStorage.getItem('user')) {
+                let user = JSON.parse(sessionStorage.getItem('user'))
+                userArr.push(user)   //存储用户信息的大数组改变了 就要同步到本队
+
+                // 新添加的信息存入到大数组以后要删掉防止重复添加
+                sessionStorage.removeItem('user')
+            }
+            // 这里的目的是同步本地数据 和我们当前的userArr是一样的
+            sessionStorage.setItem('userArr', JSON.stringify(userArr))
+
+            // 当数据发生改变时 就要重新渲染 调用渲染函数
+            render()
+        }
+
+        // 调用添加函数
+        addUser()
+
+        //   渲染数据函数
+        function render() {
+            // 声明一个空串 用于准备拼接
+            let str = ''
+
+            // 遍历大数组 利用拼接将str拼接为一片标签 同时带上我们的数据
+            userArr.forEach(function (item) {
+                str += `
+                <tr>
+                <td>${item.name}</td>
+                <td>${item.age}</td>
+                <td>${item.id}</td>
+                <td><button class='sc'>删除</button><button class='edit'>编辑</button></td>
+            </tr>
+                `
+            })
+            // console.log(str);
+
+            // 将拼接好的标签放到tbody里
+            tbody.innerHTML = str
+
+            //给新渲染的标签添加删除事件
+            del()
+
+            // 给新渲染的标签添加修改事件
+            edit()
+        }
+
+
+        // 给页面的删除按钮添加功能
+        function del() {
+            let scs = document.querySelectorAll('.sc')
+            scs.forEach(function (item, index) {
+                item.onclick = function () {
+                    // 数组中少了一条 使用splice直接将需要删除的数据删掉
+                    userArr.splice(index, 1)
+
+                    // 数据发生改变
+                    // 同步本地的数据
+                    sessionStorage.setItem('userArr', JSON.stringify(userArr))
+
+                    // 重新渲染页面
+                    render()
+                }
+            })
+        }
+
+
+        // 给页面的编辑按钮添加功能
+        function edit() {
+            let edits = document.querySelectorAll('.edit')
+            edits.forEach(function (item, index) {
+                item.onclick = function () {
+                    // 在本地存储需要修改信息的索引
+                    sessionStorage.setItem('index', index)
+
+                    // 跳转到修改页面
+                    location.replace('./edit.html')
+                }
+            })
+        }
+
+    </script>
+</body>
+
+</html>

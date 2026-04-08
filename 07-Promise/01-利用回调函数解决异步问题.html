@@ -1,0 +1,25 @@
+<script>
+    function exeCode(counter, cg, sb) {
+        // 我写一个定时器 假装它是一个网络请求 我们这个请求再3秒以后有了结果
+        setTimeout(function () {
+            if (counter > 0) {
+                let num = 0
+                for (let i = 0; i <= counter; i++) {
+                    num += i
+                }
+                cg(num)
+            } else {
+                sb(counter + '不符合要求')
+            }
+        }, 3000)
+    }
+
+    exeCode(0, function (value) {
+        console.log('成功le' + value);
+    }, function (err) {
+        console.log('失败了le' + err);
+    })
+
+
+    // 在没有Promise之前，解决异步的问题靠回调函数
+</script>

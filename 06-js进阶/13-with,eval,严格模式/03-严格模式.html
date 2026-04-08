@@ -1,0 +1,48 @@
+<script>
+    /*
+    在js设计之初 有很多漏洞（灵活） 有很多的不足
+    在ES5中提出了严格模式  在默认情况下的代码不会在严格模式下执行
+    需要我们手动开启严格模式
+    "use strict" 
+
+    可以写在一个script标签内的最上面 
+    可以写在一个js文件的最上面
+    可以写在一个函数代码段的最上面
+    */
+</script>
+
+<script>
+    "use strict"
+
+    // 1.严格模式下声明变量必须使用声明关键字
+    //  a = 10
+
+    // 2.函数的形参不能重名
+    // function fn(a,a,a){
+
+    // }
+
+    // 3.不能使用老的8进制写法
+    // let a = 0013
+
+    // 4.不能使用with语句...
+
+
+    // 5.在严格模式下函数的独立调用 默认绑定的this 是und
+    // function fn() {
+    //     console.log(this);
+    // }
+    // fn()
+    //ECG的this不受影响
+    // console.log(this);
+
+
+    // 6.在严格模式下 js串 使用var或者不使用声明关键字的变量 不能被外界使用
+    // let age = 10
+    // let str = 'var msg = "haha"  ;console.log(msg);console.log(age)'
+
+    // eval(str)
+
+    // console.log(msg);
+
+</script>

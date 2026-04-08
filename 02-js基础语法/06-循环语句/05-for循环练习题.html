@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // 尽量使用for循环
+        // 1.操场上跑圈，一圈500米，跑5圈，计算跑了多少米
+        // let m = 0
+        // for (let i = 1; i <= 5; i = i + 1) {
+        //     m = m + 500
+        // }
+        // console.log(m);
+
+        // 2.打印九九乘法表 //休息一会回来再做
+
+        // let str = ''
+        // for (let i = 1; i <= 9; i = i + 1) {  //i--3  
+        //     for (let j = 1; j <= i; j = j + 1) {   //j--1
+        //         str = str + `${j}*${i}=${j * i}  `
+        //     }
+
+        //     str = str + '\n'
+        // }
+        //  
+
+        // for (let i = 1; i <= 9; i = i + 1) {  //i--3  
+        //     let str = ''
+        //     for (let j = 1; j <= i; j = j + 1) {   //j--1
+        //         str = str + `${j}*${i}=${j * i}  &nbsp;`
+        //     }
+
+        //     document.write(str)
+        //     document.write('<br>')
+
+        // }
+
+        // for (let i = 1; i <= 9; i = i + 1) {  //i--3  
+
+        //     for (let j = 1; j <= i; j = j + 1) {   //j--1
+        //        document.write(`${j}*${i}=${j * i}  &nbsp;`) 
+        //     }
+
+
+        //     document.write('<br>')
+
+        // }
+
+        // -----------------------------------
+        // 3.打印如下的图形（document.write(" * ")）
+
+        // for (let i = 1; i <= 5; i = i + 1) {
+        //     for (let j = 1; j <= i; j = j + 1) {
+        //         document.write(' * ')
+        //     }
+        //     document.write('<br>')
+        // }
+
+        // 4.打印如下的图形
+
+        // 五行五列星星
+        // for(let i = 1;i<=5;i = i+1){
+        //     for(let j = 1;j<=5;j = j+1){
+        //         document.write('*')
+        //     }
+        //     document.write('<br>')
+        // }
+
+
+        // for (let i = 1; i <= 5; i = i + 1) {
+        //     for (let j = i; j <= 5; j = j + 1) {
+        //         document.write('*')
+        //     }
+        //     document.write('<br>')
+        // }
+
+
+        // -------------------------
+        // 5.判断一个数字是不是质数(素数)
+        // 什么是质数？5  1*5 = 5   
+        // 一个数字的整数因数 只有1和它本身
+        // 这个数只有两个因数就是一个质数
+
+
+        // let num = +prompt('数')  //10
+        //    let sum = 0  //每有一个因数我就 +1
+
+        //    for(let i = 1;i<=num;i = i+1){
+        //            if(num % i ==0){
+        //             sum = sum+1
+        //            }
+        //    }
+
+        //    if(sum >2){
+        //     console.log(`${num}不是质数`);
+        //    }else{
+        //     console.log(`${num}是质数`);
+        //    }
+
+        // 一个数字如果 除了 1 和它本身 还有第三个因数 就说明不是一个质数
+        //     let wc = '是质数' //如果flag值变了 就说明这个数不是质数  如果flag没变说明就是质数
+        //    for(let i = 2;i<num;i = i+1){
+        //       if(num % i ==0){
+        //         alert(`${num}不是质数`)
+        //         wc = '不是质数'
+        //         break
+        //       }
+        //    }
+
+        //   if(wc == '是质数'){
+        //     alert(`${num}是质数`)
+        //   }
+
+        // ---------------------------------------------------------
+        // 6.百钱买鸡（鸡翁一，值钱五；鸡母一，值钱三；鸡雏三，值钱一；百钱买百鸡，则翁、母、雏各几何？）
+        //  公鸡+母鸡+小鸡 == 100 只    公鸡*5 + 母鸡*3 + 小鸡/3 ==100元
+        //  100元  买公鸡20     买母鸡33   买小鸡100
+
+        // for(let gj = 0;gj<=20;gj = gj+1){
+        //     for(let mj = 0;mj<=33;mj = mj+1){
+        //         for(let xj = 0;xj<=100;xj = xj+1){
+        //             if(gj+mj+xj == 100){
+        //                 if(gj*5 + mj*3 + xj/3 ==100){
+        //                      console.log(`公鸡${gj} 母鸡${mj} 小鸡${xj}`);
+
+        //                 }
+        //             }
+        //         }
+        //     }
+        // }
+
+
+        // ----------------------------------------------------
+        // 7.斐波那契数列，输入斐波那契数列的个数，打印斐波那契数列，
+        // 如输入了10，求斐波那契数列前10个数字，则输出：0,1,1,2,3,5,8,13,21,34,55,89....
+        /* 
+                                                     x y z
+                                                       x y z
+                                                         x y z
+                                              
+        */
+        // let num = +prompt('shu')  //5
+        // let x = 0
+        // let y = 1
+        // let z = x + y
+        // for (let i = 1; i <= num; i++) {
+        //     if (i == 1) {
+        //         console.log(x);
+        //     } else if (i == 2) {
+        //         console.log(y);
+        //     } else {
+        //         z = x + y
+        //         x = y
+        //         y = z
+        //         console.log(z);
+        //     }
+        // }
+
+
+
+
+        // ---------------------------------------------------
+        // 8.输入一批整数，使用循环求出最大值和最小值，输入0的时就结束
+        // 让用户一直输   一边输一边比大小 一直将最大和最小进行更新
+        //  当用户输入0时 就停止 输出最大和最小的值
+
+        // 
+        // let max = -Infinity   //只要比max大就 将其赋值给max
+        // let min = Infinity    //只要比min小就 将其赋值个min
+
+        // let num = null
+        // do {
+        //     num = +prompt('')
+        //     // ......
+        //     if (max < num && num != 0) {
+        //         max = num
+        //     }
+        //     if (min > num && num != 0) {
+        //         min = num
+        //     }
+
+        // } while (num !== 0)
+
+        // console.log('最大值是', max);
+        // console.log('最小值是', min);
+
+
+
+        // ---------------------------------------------------
+        // 9.给20块钱买可乐，每瓶可乐3块钱，喝完之后退瓶子可以换回1块钱，问最多可以喝到多少瓶可乐。
+        // 
+        // let count = 0
+        // let money = 20
+        // while (money >= 3) {
+        //     count++
+        //     money = money-3+1
+        // }
+        // console.log(count);
+
+    </script>
+</body>
+
+</html>

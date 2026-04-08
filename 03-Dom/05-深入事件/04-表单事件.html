@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form>
+        <input type="text" class="inp">
+
+        <!-- form表单的button按钮默认是submit事件 会刷新页面 -->
+        <!-- <button>按钮</button> -->
+
+        <!-- form表单的 reset按钮有重置事件 会时表单初始化 -->
+        <!-- <input type="reset" value="重置"> -->
+        <!-- form表单的 submit按钮有提交事件 会提交数据 刷新了页面 -->
+        <!-- <input type="submit" value="提交"> -->
+    </form>
+
+    <script>
+        // 获取输入框 文本框
+        let inp = document.querySelector('.inp')
+
+
+        // focus 获取焦点时触发
+        // inp.addEventListener('focus', function () {
+        //     console.log('焦点....');
+        // })
+
+        // blur  失去焦点时触发
+        // inp.addEventListener('blur', function () {
+        //     console.log('失去焦点...');
+        // })
+
+
+        // input 文本框的内容发送变化时触发
+        // inp.addEventListener('input', function () {
+        //     console.log('123....');
+        // })
+
+        // change 当文本框内容发生改变并且失去了焦点时触发
+        // inp.addEventListener('change', function () {
+        //     console.log('触发了change....');
+        // })
+    </script>
+</body>
+
+</html>

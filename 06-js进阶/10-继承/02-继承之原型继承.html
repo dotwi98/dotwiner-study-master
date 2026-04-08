@@ -1,0 +1,26 @@
+<script>
+    function Father(name, age) {
+        this.name = name
+        this.age = age
+        this.arr = [1,2,3]
+    }
+
+    Father.prototype.say = function () {
+        console.log('好好学习...');
+    }
+
+    function Son(name, age) {
+        this.name = name
+        this.age = age
+    }
+
+    // 原型继承的核心代码
+    Son.prototype = new Father()
+    new Father('wc','xq')
+    Son.prototype.a = 10
+
+    // 让Son新的原型对象中新增一个constructor 指向Son函数
+    Son.prototype.constructor = Son
+
+    // console.log(new Father().a);
+</script>

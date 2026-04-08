@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="box1" id="box">我是div一!!</div>
+    <div id="box">我是div二!!</div>
+
+
+    <p class="box1">我是一个p标签</p>
+
+    <ul>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+    </ul>
+    <script>
+        //        通过id获取元素 id是唯一的 只能获取第一个
+        // let box = document.getElementById('box')
+        // console.log(box);
+
+
+        // 通过标签名获取类名获取是所有符合条件元素组成的伪数组
+        //        通过标签名获取元素 能获取所有符合标签名的元素
+        // let divs = document.getElementsByTagName('div')
+        // console.log(divs);
+
+
+        //          通过类名获取元素 能获取所有符合类名的元素
+        // let box1s = document.getElementsByClassName('box1')
+        // console.log(box1s);
+
+
+        // -----------------------------------------------------
+        // 通过css选择器获取元素
+        // querySelector 获取符合选择器的第一个元素
+        // let box1 = document.querySelector('.box1')
+        // console.log(box1);
+
+        // querySelectorAll 获取符合选择器的所有元素  会组成一个伪数组
+        // let box1s = document.querySelectorAll('.box1')
+        // console.log(box1s);
+
+        // console.log(document.querySelector('p.box1'));
+
+
+        // 对于querySelectorAll 哪怕使用id也会获取所有符合的元素
+        // 如果想用id获取元素推荐使用querySelector  id是唯一的
+        console.log(document.querySelectorAll('#box'));
+    </script>
+</body>
+
+</html>

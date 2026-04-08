@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 
+        对于不同的属性会叠加 
+        相同的属性前面的会被后面的覆盖
+        */
+        div {
+            font-size: 20px;
+        }
+
+        .box {
+            color: red;
+            font-size: 36px;
+        }
+
+        #item {
+            font-weight: 700;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box" id="item">
+        我是一个孤独的DIV
+    </div>
+</body>
+
+</html>

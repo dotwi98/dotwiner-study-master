@@ -1,0 +1,159 @@
+.box {
+    background-color: #fff;
+    margin: 0 auto;
+    width: 800px;
+}
+
+.header {
+    display: flex;
+    text-align: center;
+    height: 50px;
+    line-height: 50px;
+
+}
+
+
+.header div:nth-child(1) {
+    flex: 1;
+}
+
+.header div:nth-child(2) {
+    flex: 3;
+}
+
+.header div:nth-child(3) {
+    flex: 1;
+}
+
+.header div:nth-child(4) {
+    flex: 1.5;
+}
+
+.header div:nth-child(5) {
+    flex: 1;
+}
+
+.header div:nth-child(6) {
+    flex: 1;
+}
+
+
+.content {
+    display: flex;
+    text-align: center;
+    height: 100px;
+    align-items: center;
+
+}
+
+.content div:nth-child(1) {
+    flex: 1;
+}
+
+.content div:nth-child(2) {
+    flex: 3;
+
+}
+
+.content div:nth-child(2) img {
+    vertical-align: middle;
+}
+
+.content div:nth-child(3) {
+    flex: 1;
+}
+
+.content div:nth-child(4) {
+    flex: 1.5;
+}
+
+.content div:nth-child(5) {
+    flex: 1;
+}
+
+.content div:nth-child(6) {
+    flex: 1;
+}
+
+.shuliang {
+    border: 1px solid #ccc;
+    width: 80px;
+    height: 20px;
+    line-height: 20px;
+    text-align: center;
+    margin: auto;
+}
+
+.sub {
+    border: none;
+    background-color: #fff;
+    width: 20px;
+}
+
+.num {
+    width: 27px;
+    border: none;
+    outline: none;
+    text-align: center;
+    padding-left: 13px;
+}
+
+.add {
+    border: none;
+    background-color: #fff;
+    width: 20px;
+
+}
+
+.xj {
+    color: aqua;
+}
+
+.footer {
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer_left {
+    width: 200px;
+    text-align: center;
+}
+
+.footer_right {
+    display: flex;
+    width: 400px;
+    justify-content: space-around;
+}
+
+.total {
+    color: aqua;
+    margin: 0 10px;
+}
+
+.addUpTo {
+    color: aqua;
+    margin: 0 10px;
+}
+
+.footer_right div:nth-child(1) {
+    width: 150px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+
+
+
+}
+
+.footer_right div:nth-child(2) {
+    width: 150px;
+    background-color: red;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 700;
+}

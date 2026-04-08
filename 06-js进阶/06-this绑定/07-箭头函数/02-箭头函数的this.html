@@ -1,0 +1,89 @@
+<script>
+    // 箭头函数没有自己的this
+    // 去ECS中找 找父级的this 就像顺着作用域链一样去找this
+
+    // let gn = () => {
+    //     // 去父级的执行上下文中找
+    //     // 找到ECG this是window
+    //     console.log(this);
+    // }
+    // gn()
+
+    // let obj = {
+    //     gn:()=>{
+    //         console.log(this);
+    //     }
+    // }
+
+    // obj.gn()
+</script>
+
+
+<!-- <script>
+    let gn = () => {
+        console.log(this);
+    }
+
+    let obj = { name: 'qj' }
+    gn.call(obj)
+</script> -->
+
+
+<!-- <script>
+    let fn = () => {
+        console.log(this);
+    }
+
+    fn.call('hello')
+    fn.apply('hello')
+
+    let gn = fn.bind('666')
+    gn()
+</script> -->
+
+<!-- <script>
+    var obj = {
+        name: "wc",
+        fn: () => {
+            console.log(this);
+        }
+    }
+    obj.fn();
+</script> -->
+
+
+<!-- <script>
+    function fn() {
+        console.log(this);
+        return () => {
+            console.log(this);
+        }
+    }
+
+    let obj = {
+        name: 'wc',
+        fn: fn
+    }
+
+    // 这里fn的this隐式绑定为了obj
+    // 那么匿名的箭头函数的this去找父级的EC
+    // 发现this 就是obj
+    obj.fn()()
+</script> -->
+
+<!-- <script>
+// 我们箭头函数没有this 有时候找的又不是我们想要的
+// 通常会手动传递一个实参 假装是想要的this
+    let fn = _this => {
+        console.log(_this);
+        console.log(this);
+    }
+
+    let obj = {
+        gn: function () {
+            console.log(this);
+            fn(this)
+        }
+    }
+    obj.gn()
+</script> -->

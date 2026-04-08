@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="father">
+        <h1>我是标题</h1>
+        <p>我是段落</p>
+    </div>
+    <script>
+        let fatherEle = document.querySelector('.father')
+        // textContent 只能或内部的文本 不能识别标签
+        console.log(fatherEle.textContent);
+
+        // 不能识别标签 赋值时会将标签内的内容给覆盖掉
+        // 注意：如果想修改某个元素的文本 一定要精确找到他 
+        // fatherEle.textContent = '<h1>新文本</h1>'
+    </script>
+</body>
+
+</html>

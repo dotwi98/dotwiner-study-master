@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button>开始循环定时器</button>
+    <button>停止循环定时器</button>
+    <script>
+        // console.log(3);
+        // // 循环定时器会一直循环执行里面的代码段
+        // setInterval(function () {
+        //     console.log(1);
+        // }, 0)
+        // console.log(2);
+        let btns = document.querySelectorAll('button')
+
+        let timer = null
+
+        // dom时间本质上也是一个异步代码 当同步代码执行完毕
+        // 才会等待我们去触发相应的事件
+        btns[0].onclick = function () {
+            console.log(123);
+            // 设置一个循环定时器 会重复执行我们的代码段
+            // timer = setInterval(function () {
+            //     console.log('循环执行...');
+            // }, 500)
+        }
+
+        btns[1].onclick = function () {
+            // 清除循环定时器
+            // clearInterval(timer)
+        }
+
+
+        // for (let i = 0; i < 9999999999; i++) {
+
+        // }
+    </script>
+</body>
+
+</html>

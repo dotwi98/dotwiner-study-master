@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        div {
+            width: 200px;
+            height: 200px;
+            border: 1px solid red;
+            margin: 100px auto;
+            overflow: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+        <p>+666</p>
+    </div>
+    <script>
+        var div = document.querySelector('div')
+        // srcollHeight  获取盒子里面的内容的高度
+        // 内容溢出部分也算上
+        console.log(div.scrollHeight);
+
+        // 使用scrollHeight - clientHeight 可以得出内容溢出的部分高度
+        // console.log(div.scrollHeight - div.clientHeight);  //133
+
+        // scrollWidth  获取盒子内容的宽度
+        //  内容溢出部分也算上
+        // console.log(div.scrollWidth);
+
+        // scrollTop  获取滚动上去的高度
+        div.onscroll = function () {
+            console.log('内容卷上去的高度', div.scrollTop);
+
+        }
+
+        // scrollTop  scrollLeft 可以被赋值
+        div.onclick = function () {
+            div.scrollTop = 0
+        }
+
+
+    </script>
+</body>
+
+</html>

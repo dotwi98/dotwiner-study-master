@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>歌曲排行榜</h1>
+    <hr>
+    <label><input type="checkbox" name="" id="">1.时间都去哪了</label><br>
+    <label><input type="checkbox" name="" id="">2.时间都去哪了</label><br>
+    <label><input type="checkbox" name="" id="">3.时间都去哪了</label><br>
+    <label><input type="checkbox" name="" id="">4.时间都去哪了</label><br>
+    <label><input type="checkbox" name="" id="">5.时间都去哪了</label><br>
+    <label><input type="checkbox" name="" id="">6.时间都去哪了</label><br>
+    <label><input type="checkbox" name="" id="">7.时间都去哪了</label><br>
+    <label><input type="checkbox" name="" id="">8.时间都去哪了</label><br>
+    <label><input type="checkbox" name="" id="">9.时间都去哪了</label><br>
+    <label><input type="checkbox" name="" id="">10.时间都去哪了</label><br>
+    <label><input type="checkbox" name="" id="">11.时间都去哪了</label><br>
+    <label><input type="checkbox" name="" id="">12.时间都去哪了</label><br>
+    <label><input type="checkbox" name="" id="">13.时间都去哪了</label><br>
+    <hr>
+    <button class="allSelect">全选</button>
+    <button class="canceSelect">取消选中</button>
+    <button class="reverseSelect">反选</button>
+
+    <script>
+        // 1.想.....
+        let inps = document.querySelectorAll('input')
+        let allSelect = document.querySelector('.allSelect')
+        let canceSelect = document.querySelector('.canceSelect')
+        let reverseSelect = document.querySelector('.reverseSelect')
+
+        allSelect.onclick = function () {
+            for (let i = 0; i < inps.length; i++) {
+                inps[i].checked = true
+            }
+        }
+
+        canceSelect.onclick = function () {
+            for (let i = 0; i < inps.length; i++) {
+                inps[i].checked = false
+            }
+        }
+
+
+        reverseSelect.onclick = function () {
+            for (let i = 0; i < inps.length; i++) {
+                inps[i].checked = !inps[i].checked
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        /* 
+        函数的参数：
+        形参：在函数声明处的小括号() 写的是形参 用于接收实参传递的数据
+               形参就相当于在函数内部声明的变量 多个形参使用逗号隔开
+
+        实参：在函数调用处的小括号() 写的是实参 用于向形参传递数据  多个实参使用逗号隔开                             
+
+        一般情况下实参个数不会超过形参的个数
+        实参可以传递的个数比形参少
+        当一个形参没有对应的实参进行传递时 默认值是und
+        实参会按照形参的顺序一个一个的赋值给形参
+
+        每次调用函数都看作一个独立的代码段去执行
+        */
+        function fn(a, b, c) {
+            console.log(a);
+            console.log(b);
+            console.log(c);
+        }
+
+
+        fn(10, true)
+        fn()
+        fn(1, 2, 3)
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <a href="http://www.baidu.com">百度</a>
+    <form action="">
+        <input type="text">
+        <button>提交</button>
+        <input type="submit" name="" class="tj" value="提交">
+        <input type="reset" name="" class="cz" value="重置">
+    </form>
+
+    <script>
+        // 阻止默认事件
+        let a = document.querySelector('a')
+
+        // 通过事件对象中的preventDefault()方法 阻止默认事件
+        a.addEventListener('click', function (e) {
+            e.preventDefault()
+        })
+
+
+        // 阻止表单的默认事件 提交事件 和 重置事件
+        let form = document.querySelector('form')
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault()
+        })
+
+        form.addEventListener('reset', function (e) {
+            e.preventDefault()
+        })
+    </script>
+</body>
+
+</html>

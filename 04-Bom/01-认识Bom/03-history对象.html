@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button class="out">去其它页面</button>
+    <button class="go">go</button>
+    <button class="forward">forward</button>
+    <script>
+        // history 对象 历史   对象中会记载我们浏览器当前窗口的历史记录 还有用于访问不同历史页面的方法
+        console.log(history.length);  //记录当前窗口有几条历史记录 访问过几个页面
+
+        let out = document.querySelector('.out')
+        out.onclick = function () {
+            location.href = './03-out页面.html'
+        }
+
+
+        let goEle = document.querySelector('.go')
+        console.log(goEle);
+        goEle.onclick = function () {
+            // 在当前页面的基础上 往前走几个
+            history.go(1)
+        }
+
+
+        let forward = document.querySelector('.forward')
+        forward.onclick = function () {
+            // 和go(1)  往前走一个页面
+            history.forward()
+        }
+
+
+    </script>
+</body>
+
+</html>

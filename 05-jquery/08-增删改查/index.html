@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .box {
+            background-color: rgb(203, 203, 203);
+            width: 500px;
+            height: 500px;
+            border-radius: 30px;
+            margin: 0 auto;
+            padding-top: 30px;
+        }
+
+        .inp {
+            width: 400px;
+            height: 30px;
+            background-color: #fff;
+            border-radius: 20px;
+            margin: 0 auto;
+            padding: 5px 20px;
+            box-sizing: border-box;
+        }
+
+        input {
+            outline-style: none;
+            height: 20px;
+            border: none;
+            width: 360px;
+        }
+
+        .jilu {
+            width: 400px;
+            height: 400px;
+            background-color: #fff;
+            border-radius: 20px;
+            margin: 0 auto;
+            margin-top: 30px;
+            /* overflow: scroll; */
+            overflow-y: scroll
+        }
+
+        .plist {
+            width: 360px;
+            height: 40px;
+            border-bottom: 1px solid rgb(203, 203, 203);
+            margin: 0 auto;
+            line-height: 40px;
+            box-sizing: border-box;
+            padding: 5px 20px;
+            position: relative;
+        }
+
+        .cz {
+            float: right;
+            position: absolute;
+            right: 10px;
+            top: 12px;
+            width: 80px;
+            height: 20px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="inp">
+            <input type="text" id="inp">
+        </div>
+        <div class="jilu">
+
+        </div>
+
+
+
+
+
+    </div>
+
+    <script>
+        $('#inp').keyup(function (e) {
+            if (e.key == 'Enter') {
+                if ($('#inp').val().trim() == '') {
+                    $('#inp').val('')
+                    alert('请输入有效内容')
+                } else {
+                    let p = $(`<p class='plist'></p>`)
+                    p.html(`<span>${$(this).val()}</span>
+                           <div class='cz'>
+                            <button class="sc">删除</button>
+                            <button class="xg">修改</button>
+                            </div>`)
+                    $(".jilu").prepend(p)
+                    $('#inp').val('')
+
+                    $('.sc').click(function () {
+                        $(this).parents('.plist').remove()
+                        // p.remove()
+                    })
+
+                    $('.xg').off('click').click(function () {
+                        if ($(this).text() == '修改') {
+                            let value = $(this).parent().prev().text()
+                            let inp = $(`<input type="text" value='${value}'>`)
+                            // $(this).parent().prev().replaceWith(inp)
+                            inp.replaceAll($(this).parent().prev())
+                            $(this).text('确定')
+                        } else {
+                            let text = $(this).parent().prev().val()
+                            let span = $(`<span>${text}</span>`)
+                            span.replaceAll($(this).parent().prev())
+                            $(this).text('修改')
+                        }
+                    })
+                }
+            }
+        })
+
+
+
+        // 如果是委托旧不用写在keyup事件里面 因为做委托的父元素已经在页面存在了
+        // $('.jilu').on('click', '.sc', function () {
+        //     $(this).parents('.plist').remove()
+        // })
+
+
+
+        // $('.jilu').on('click', '.xg', function () {
+        //     if ($(this).text() == '修改') {
+        //         let value = $(this).parent().prev().text()
+        //         let inp = $(`<input type="text" value='${value}'>`)
+        //         // $(this).parent().prev().replaceWith(inp)
+        //         inp.replaceAll($(this).parent().prev())
+        //         $(this).text('确定')
+        //     } else {
+        //         let text = $(this).parent().prev().val()
+        //         let span = $(`<span>${text}</span>`)
+        //         span.replaceAll($(this).parent().prev())
+        //         $(this).text('修改')
+        //     }
+        // })
+
+
+        
+
+    </script>
+</body>
+
+</html>

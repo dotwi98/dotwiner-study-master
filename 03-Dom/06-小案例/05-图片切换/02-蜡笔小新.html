@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            width: 600px;
+            height: 300px;
+            display: flex;
+            margin: 100px auto;
+        }
+
+        .box img {
+            width: 500px;
+            height: 300px;
+        }
+
+        .box div {
+            width: 100px;
+            height: 300px;
+            font-size: 0;
+        }
+
+        .box div img {
+            width: 100px;
+            height: 50px;
+        }
+
+        .tm {
+            opacity: 0.2;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <img class="big" src="./img/1.jpg" alt="">
+        <div>
+            <img src="./img/1.jpg" alt="">
+            <img class="tm" src="./img/2.jpg" alt="">
+            <img class="tm" src="./img/3.jpg" alt="">
+            <img class="tm" src="./img/4.jpg" alt="">
+            <img class="tm" src="./img/5.jpg" alt="">
+            <img class="tm" src="./img/6.jpg" alt="">
+        </div>
+    </div>
+    <script>
+        let big = document.querySelector('.big')
+        let imgs = document.querySelectorAll('.box div img')
+        imgs.forEach(function (item) {
+            item.onmouseover = function () {
+                imgs.forEach(function (item1) {
+                    item1.classList.add('tm')
+                })
+                item.classList.remove('tm')
+                big.src = item.src
+            }
+        })
+    </script>
+</body>
+
+</html>

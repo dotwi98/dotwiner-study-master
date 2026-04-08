@@ -1,0 +1,61 @@
+<!-- <script>
+    // 01 题
+    function Fn() {
+        this.x = 10;
+        this.y = 20;
+        // this.getz = function () {
+        //     console.log(this.x)
+        // }
+    }
+    Fn.prototype.getX = function () {
+        console.log(this.x)
+    }
+    Fn.prototype.getY = function () {
+        console.log(this.y)
+    }
+    let f1 = new Fn();
+    f1.getX();
+    f1.getY();  //
+</script> -->
+
+
+<!-- <script>
+    function Fn(num) {
+        this.x = this.y = num;
+    }
+    Fn.prototype = {
+        x: 20,
+        sum: function () {
+            console.log(this.x + this.y)
+        }
+    }
+    Fn.prototype.constructor = Fn;
+    let f1 = new Fn(10)
+    console.log(f1.sum === Fn.prototype.sum)
+    f1.sum();
+    Fn.prototype.sum();
+    console.log(f1.constructor)
+
+    console.log(f1);
+</script> -->
+
+
+<!-- <script>
+    function Fn() {
+        let a = 1;
+        this.a = a;
+    }
+    Fn.prototype.say = function () {
+        this.a = 2;
+    }
+    Fn.prototype = new Fn();
+    let f1 = new Fn();
+    Fn.prototype.b = function () {
+        this.a = 3;
+    }
+    console.log(f1.a)
+    f1.say();
+    console.log(f1.a)
+    f1.b();
+    console.log(f1.a)
+</script> -->

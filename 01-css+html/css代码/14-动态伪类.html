@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 
+        伪类: 
+            不存在这个类 我们使用:来表示 我们先学习一个 :hover
+            hover这个类 就是一个伪类
+            展示在网页中就是鼠标移入时会触发的样式
+        */
+        .box {
+            color: red;
+        }
+
+        /* :hover hover伪类选择器中的样式 当鼠标移入时会触发 */
+        .box:hover {
+            background-color: black;
+            color: yellowgreen;
+            width: 200px;
+            height: 200px;
+        }
+
+        a {
+            color: black;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: orange;
+
+        }
+
+
+        .box1:hover span {
+            color: blue;
+        }
+
+
+        /* 伪类选择器  :nth-child(2) */
+        /* 选中ul中第几个li  第一个li */
+        /* 需要确保父盒子中的直接子元素是一样的 */
+        /* 选中ul直接子元素 li中的第二个 */
+        ul li:nth-child(2){
+            background: red;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <!-- 输入移入div 让div中的span字体颜色改变 -->
+    <div class="box">我是一个孤独的div</div>
+    <div class="box1">我是一个 <span>孤独</span> 的div</div>
+
+    <a href="#">百度一下~</a>
+
+
+   <ul>
+    
+    <li>123</li>
+    
+    <li>456</li>
+    <li>789</li>
+   </ul>
+</body>
+
+</html>

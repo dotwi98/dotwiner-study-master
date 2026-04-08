@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            width: 450px;
+            height: 287px;
+
+            position: relative;
+            overflow: hidden;
+            margin: 100px auto;
+        }
+
+        .son {
+            position: absolute;
+            top: 0;
+
+            width: 450px;
+            height: 287px;
+            display: flex;
+        }
+
+        .son img {
+            width: 450px;
+            height: 287px;
+
+        }
+
+        .btn {
+            margin: 0px auto;
+            width: 150px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="son" style="left: 0px;">
+            <img src="./img-集原美/img1.jpg" alt="">
+            <img src="./img-集原美/img2.jpg" alt="">
+            <img src="./img-集原美/img3.jpg" alt="">
+            <img src="./img-集原美/img4.jpg" alt="">
+            <img src="./img-集原美/img5.jpg" alt="">
+            <img src="./img-集原美/img1.jpg" alt="">
+        </div>
+    </div>
+    <div class="btn">
+        <button>上一张</button>
+        <button>下一张</button>
+    </div>
+
+    <script>
+        // 轮播图滚动实际上是修改son的left
+        let son = document.querySelector('.son')
+
+        let btns = document.querySelectorAll('button')
+
+        // 每点击一次按钮一个移动一个图片的宽度
+        let imgWidth = document.querySelector('img').clientWidth
+
+        let index = 0
+
+
+
+        btns[0].onclick = function () {
+            index--
+            console.log(index);
+            if (index == -1) {   //如果index为-1 说明跑过了 需要进行判断
+
+                // 利用同步代码将其置为最后一张  和第一张一模一样 关闭过渡动画 这样就看不出移动效果没有破绽
+                index = 5
+                son.style.transition = ''
+                son.style.left = -(index * imgWidth) + 'px'
+                index = 4
+                // son.style.left = -(index * imgWidth) + 'px'
+
+                // 利用异步代码 在图片经过同步代码的移动以后才会执行 加上动画 移动到真正的最后一张
+                setTimeout(function () {
+                    son.style.transition = 'all .5s'
+                    son.style.left = -(index * imgWidth) + 'px'
+                }, 0)
+            } else {
+                son.style.transition = 'all .5s'
+                son.style.left = -(index * imgWidth) + 'px'
+            }
+
+        }
+
+
+        btns[1].onclick = function () {
+            index++
+            son.style.transition = 'all .5s'
+            son.style.left = -(index * imgWidth) + 'px'
+
+            // 如果index为5时说明到了和第一张一样的最后一张上面了
+            if (index == 5) {
+                // 我们将index置为0
+                index = 0
+                // 通过异步代码 在0.5秒也就是过渡动画执行完毕以后 将图片位置置为真正的第一张上面 取消过渡 这样就看不出来破绽
+                setTimeout(function () {
+                    son.style.transition = ''
+                    son.style.left = -(index * imgWidth) + 'px'
+                }, 500)
+            }
+        }
+
+
+
+    </script>
+</body>
+
+</html>

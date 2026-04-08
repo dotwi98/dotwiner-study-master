@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            width: 80px;
+            height: 30px;
+            margin: 20px auto;
+            /* overflow: hidden; */
+
+            /*利用定位来实现 */
+            position: relative;
+        }
+
+        .tanchu {
+            width: 0px;
+            height: 0px;
+            background-color: red;
+            position: absolute;
+            top: 30px;
+            left: -100px;
+            /* display: none; */
+
+            /* 利用过渡动画实现展示隐藏 */
+
+            transition: all 0.5s linear;
+
+        }
+
+        /* div:hover {
+            通过溢出展示和溢出隐藏可以实现弹出功能
+            overflow: visible;
+        } */
+
+        div:hover .tanchu {
+            /* display: block; */
+            width: 250px;
+            height: 350px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        小米手机
+
+        <!-- z-index: 5; 如果两个元素重叠 哪一个z-index值较大 哪一个就在最上面 -->
+        <div class="tanchu" style="z-index: 5;"></div>
+        <div class="tanchu" style="background: blue;"></div>
+    </div>
+    <p>1234561111111111111111111111111111111111111111111111111111111111111111</p>
+</body>
+
+</html>

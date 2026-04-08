@@ -1,0 +1,38 @@
+<!-- <script>
+    // ES6中提供了一个新的类 Promise 承诺
+    // 当你去new promise时需要传递一个实参 ==》函数  称之为执行器 执行器会立即执行
+    // 执行器有两个形参 resolve, reject
+    // resolve 一个函数 调用此函数会把等待的promise变为成功的
+    // reject 一个函数 调用此函数会把等待的promise变为失败的
+
+    let p = new Promise((resolve, reject) => {
+        console.log('123456');
+    })
+
+    console.log(p);  //刚刚创建好的Promise是处于等待状态 pending
+</script> -->
+
+<!-- <script>
+    // 在执行器中 我们通常写异步的代码
+    let p = new Promise((resolve, reject) => {
+       setTimeout(function(){
+        resolve('4090ti~')
+        console.log(p);  //fulfilled 完成 成功了
+       },3000)
+    })
+
+    console.log(p);
+</script> -->
+
+
+<!-- <script>
+    // 在执行器中 我们通常写异步的代码
+    let p = new Promise((resolve, reject) => {
+        setTimeout(function () {
+            reject('想得美')
+            console.log(p);  //rejected 拒绝 失败了
+        }, 3000)
+    })
+
+    console.log(p);
+</script> -->

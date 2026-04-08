@@ -1,0 +1,43 @@
+<!-- <script>
+    // Immediately Invoked Function Expression（立即调用函数表达式）
+    // 立即执行函数表达式  不会提升
+    // 当代码走到那个位置时就会直接执行函数
+</script> -->
+
+
+<!-- <script>
+    // 不能这样写 语法不对
+    // 目的：声明以后直接调用
+    function fn(){
+
+    }()
+</script> -->
+
+
+<script>
+    // 注意点 写立即执行函数时 前面记得加;
+    let a = 105
+    ; (function fn(a, b) {
+        console.log(a + b);
+    }(10, 20))
+
+    // 写法二
+    // ;(function fn(a,b){
+    //     console.log(a*b);
+    // })(10,12)
+
+    // ----------------------------------------------
+
+    // 写法3
+    // + function (a, b) {
+    //     console.log(a, b);
+    // }(1, 2);
+
+    // - function () {
+
+    // }();
+
+    // !function () {
+
+    // }();
+</script>

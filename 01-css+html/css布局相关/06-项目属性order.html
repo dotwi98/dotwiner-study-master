@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+            }
+
+            .father {
+                width: 500px;
+                height: 500px;
+                border: 3px solid red;
+                display: flex;
+                text-align: center;
+                color: red;
+                flex-wrap: wrap;
+             
+            }
+
+            .father div {
+                width: 80px;
+                height: 80px;
+                background: blue;
+                border-radius: 50%;
+                line-height: 80px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="father">
+            <!-- order 的值决定了项目的排列顺序 值越小越靠前 -->
+            <div style="order: 5;">son1</div>
+            <div style="order: 4;">son2</div>
+            <div style="order: 3;">son3</div>
+        </div>
+    </body>
+
+    </html>
+</body>
+
+</html>

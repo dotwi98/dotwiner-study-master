@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 在没有模块化之前 大家为了使js文件之间得到数据不会混淆 使用IIFE 去模拟实现模块化 -->
+    <!-- 将js文件模块化以后可以做到提高复用性和更容易维护 -->
+    <script src="./a.js"></script>
+    <script src="./b.js"></script>
+</head>
+
+<body>
+
+    <script>
+        console.log(a.a);
+        console.log(b.a);
+    </script>
+</body>
+
+</html>

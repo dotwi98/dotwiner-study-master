@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html {
+            height: 100%;
+        }
+
+        body {
+            height: 300%;
+        }
+
+        div {
+            height: 200px;
+            width: 200px;
+            border: 2px solid red;
+            overflow: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+        <p>1</p>
+    </div>
+
+    <script>
+        // scroll 当页面或元素发生滚动时就会触发
+        window.addEventListener('scroll', function () {
+            console.log('页面滚动了');
+
+
+            // 获取页面滚动的高度 
+            // scrollTop  如果监听的时window的滚动事件 需要获取html的scrollTop
+            // scrollLeft
+            console.log(document.documentElement.scrollTop);
+        })
+
+
+        //监听div的滚动事件
+        // 监听的是某一个元素的话 直接获取这个元素的scrolltop即可
+        let div = document.querySelector('div')
+
+        div.onscroll = function () {
+            console.log(div.scrollTop);
+        }
+    </script>
+</body>
+
+</html>

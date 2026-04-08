@@ -1,0 +1,40 @@
+<!-- <script>
+    let p = new Promise(function (resolve, reject) {
+        setTimeout(function () {
+            // resolve 传递普通数据类型和复杂数据类型都会成功
+            // resolve([1,2,3,4])
+
+            // 我给resolve 传递了一个成功的promise 结果 p也会成功
+            // 我给resolve 传递了一个失败的promise 结果 p也会失败
+            // let a = new Promise((resolve, reject) => {
+            //     //   resolve('666')
+            //     reject('nononono')
+            // })
+            // resolve(a)
+
+
+            // thenable：一个有then的对象
+            // 我给resolve 传递一个thenable thenable成功了 p也会成功
+            // 我给resolve 传递一个thenable thenable失败了 p也会失败
+            resolve({
+                then(resolve, reject) {
+                    // resolve('干得好')
+                    reject('不太行')
+                }
+            })
+
+        }, 2000)
+    })
+
+    p.then(res => {
+        console.log('对', res);
+    }, err => {
+        console.log('不对', err);
+
+    })
+</script> -->
+
+<script>
+    // reject 不管你传什么 都会失败
+    // 不会去处理失败的信息 会原封不动的返回给你
+</script>

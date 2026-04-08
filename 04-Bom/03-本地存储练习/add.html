@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    姓名 <input type="text" class="userName">
+    年龄 <input type="text" class="userAge">
+    id <input type="text" class="userId">
+    <button class="add">添加</button>
+
+    <script>
+        let userName = document.querySelector('.userName')
+        let userAge = document.querySelector('.userAge')
+        let userId = document.querySelector('.userId')
+        let add = document.querySelector('.add')
+
+        add.addEventListener('click', function () {
+            // 如果信息没有问题 就将其放到一个新对象中
+            if (userName.value.trim() && userAge.value.trim() && userId.value.trim()) {
+                let obj = {
+                    name: userName.value.trim(),
+                    age: userAge.value.trim(),
+                    id: userId.value.trim()
+                }
+
+
+                // 在浏览器存储信息时 只能存储json格式(字符串)
+                // JSON.stringify(数据)  将数据转为json格式
+                // console.log(JSON.stringify(obj));
+                sessionStorage.setItem('user', JSON.stringify(obj))  //将这个对象存到本地
+                location.replace('./show.html')  //跳转到展示页面
+            }
+        })       
+
+    </script>
+</body>
+
+</html>

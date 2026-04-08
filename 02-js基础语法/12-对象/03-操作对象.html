@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // 对象中所有的键通通是字符串格式
+        // let obj = {
+        //     name: 'wc',
+        //     age: 18,
+        //     hobby: 'eat',
+        //     true: 10,
+        //     1: 1111
+        // }
+
+        // console.log(obj.name);
+        // 查看对象属性的方式   可以使用[]  对象名[具体的值]
+        // let a = 'name'
+        // console.log(obj[a]);
+        // console.log(obj['name']);  //如果[]里面直接写属性名需要加''
+        // console.log(obj['true']);
+        // console.log(obj['1']);
+
+
+        // 查看对象中是否存在某个属性  in
+        // console.log('name' in obj);   //true
+        // console.log('like' in obj);  //false
+
+        // 对象新增一个属性 对一个对象不存在的属性名直接赋值即可
+        // 对象.新的属性 = 值
+        // obj.like = 'drink'
+        // console.log(obj);
+
+        // 改 对象.要修改的属性 = 新值
+        // obj.name = 'xq'
+        // console.log(obj);
+
+        // 删 删除一个属性  delete 对象.要删除的属性
+        // delete obj.name
+        // console.log(obj);
+
+        // 输入一个字符串，统计该字符串中每个字符出现的次数
+        /* 
+        {
+            g:2,
+            f:3
+            .....
+            g:1
+        }
+        */
+        // let str = 'gggzzzhhhwasdwzzz'
+        // let obj = {
+
+        // }
+        // for (let i = 0; i < str.length; i++) {
+        //     if (str[i] in obj) {
+        //         obj[str[i]]++   //存在这个字符了 那么我们就去它对于的值+1 ++
+        //     } else {
+        //         // 对于属性访问运算符后面的东西 通通看作字符串
+        //         // obj.str[i] = 1  //不可以
+        //         obj[str[i]] = 1   //如果不存在这个字符 我们就在对象中新增一个属性 赋值1 代表第一次出现
+
+        //     }
+
+        // }
+        // console.log(obj);
+
+        // 如果你要访问的属性 是一个变量 就使用[]
+        // 如果你要新增的属性也是一个 变量 使用[]
+        // let obj = {
+
+        // }
+        // // obj.a = 10
+        // let b = 'name'
+        // // obj.b = 'wc'
+        // obj[b] = 20
+        // console.log(obj);
+
+
+        // let arr = [['admin', 123, '男'], ['adimn2', 456]]
+        // let arr1 = [
+        //     {
+        //         user: "admin",
+        //         pw: 123,
+        //         fd: {
+        //             zh: 'xq',
+        //             ts: 'wc'
+        //         }
+
+        //     },
+        //     {
+        //         user: 'admin2',
+        //         pw: 456
+        //     }
+        // ]
+
+        // 去数组中访问其中某一个对象的属性
+        // arr[0].user
+
+        // console.log(arr1[0].fd.ts);
+
+
+        // 访问对象中不存在的属性
+        // let obj = {
+        //     name: 'wc'
+        // }
+
+        // 访问对象中不存在的属性结果是undefined
+        // console.log(obj.age);
+
+        //   可以利用访问对象中不存在的属性为und来判断对象是否存在某个属性
+        // 如果对象中没有age那么就新增age值为18
+        // if (!obj.age) {
+        //     obj.age = 18
+        // }
+
+        //访问数组中不存在的索引 元素也是 undefined 
+        // let arr = [1,2,3]
+        // console.log(arr[3]);
+
+
+        /* 
+        用户可以注册 注册成功用户将信息作为对象存到所有的用户信息中   用户名不能重复
+        用户实现登录 只要账号和密码正确即可登录
+        */
+
+        // let users = [
+        //     {
+        //         user: '123',
+        //         pw: '789'
+        //     },
+        //     {
+        //         user: '1234',
+        //         pw: '789'
+        //     },
+        //     {
+        //         user: '123456',
+        //         pw: '789'
+        //     }
+        // ]
+
+        // let userName = prompt('用户名')
+
+        // for (let i = 0; i < users.length; i++) {
+        //     if (users[i].user == userName) {
+        //         console.log('已经存在，换一个');
+        //         break
+        //     } else {
+
+        //         let pw = prompt('请输入密码')
+        //         let cun = prompt('存吗？')
+        //             users.push({ user: userName, pw: pw })
+        //         break
+        //     }
+        // }
+
+        // let yhm = prompt('登录用户名')
+        // let yhpw = prompt('登录密码')
+
+        // for (let i = 0; i < users.length; i++) {
+        //     if (users[i].user == yhm && users[i].pw == yhpw) {
+        //         console.log('登陆成功');
+        //         break
+        //     }
+        // }
+
+
+        /* 
+        用户可以注册 注册成功用户将信息作为对象存到所有的用户信息中   用户名不能重复
+        用户实现登录 只要账号和密码正确即可登录
+        */
+
+
+        // let users = [
+        //     {
+        //         user: '123',
+        //         pw: '789'
+        //     },
+        //     {
+        //         user: '1234',
+        //         pw: '789'
+        //     },
+        //     {
+        //         user: '123456',
+        //         pw: '789'
+        //     }
+        // ]
+
+        // let name = prompt('用户名')
+        // let zc = '能'
+        // for (let item of users) {
+        //     if (item.user == name) {
+        //         alert('已经存在了,请直接登录');
+        //         zc = '不能'
+        //         break
+        //     }
+        // }
+
+        // let namePw = null
+        // if (zc == '能') {
+        //     namePw = prompt('密码')
+        //     users.push({ user: name, pw: namePw })
+        // }
+
+        // let userNmae = prompt('登录')
+        // let userPW = prompt('登录密码')
+
+        // for (let item of users) {
+
+        //     if (item.user == userNmae && item.pw == userPW) {
+        //         alert('登录成功...');
+        //     }
+        // }
+
+        // 遍历对象只能使用 for  in    本质遍历的是key 数组的key是有序的自动生成的
+        // 对象的key是我们自己设置的 
+        // let arr = [1, 2, 3]
+        // let obj = {
+        //     name: 'wc',
+        //     age: '18'
+        // }
+        // console.log(arr);
+        // console.log(obj);
+
+        // for (let key in arr) {
+        //     console.log(arr[key]);
+        // }
+
+        // for (let key in obj) {
+        //     console.log(obj[key]);
+        // }
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

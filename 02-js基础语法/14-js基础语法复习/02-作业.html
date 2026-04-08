@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 数组排序 升序 从小到大
+        // let arr = [50, 48, 99, 13, 2, 57, 31]  //  [小.....大]
+
+        //     function mySort(arr){
+        //          for(let i =0;i<arr.length;i++){
+        //              for(let j = i+1;j<arr.length;j++){
+        //                   if(arr[j]<arr[i]){
+        //                      let temp = arr[j]
+        //                      arr[j] = arr[i]
+        //                      arr[i] = temp
+        //                   }
+        //              }
+        //          }
+
+        //        return arr
+        //     }
+
+        //    console.log( mySort(arr));
+
+
+        //   -------------------------------------------------
+        let componyUser = [
+            { name: '张三', age: '18', department: '研发部', id: '001' },
+            { name: '王雪', age: '21', department: '产品部', id: '002' },
+            { name: '张翰', age: '33', department: '产品部', id: '003' },
+            { name: '白河', age: '27', department: '研发部', id: '004' },
+            { name: '晓飞', age: '24', department: '研发部', id: '005' },
+            { name: '刘通', age: '20', department: '设计部', id: '006' },
+            { name: '一鸣', age: '18', department: '设计部', id: '007' },
+            { name: '张亮', age: '19', department: '研发部', id: '008' },
+            { name: '吴燕', age: '17', department: '宣传部', id: '009' },
+            { name: '胡玉', age: '25', department: '产品部', id: '010' },
+        ]
+
+        // 1.不改变原数组 筛选出年龄大于20岁的员工 组成一个新数组
+        // function fn(data) {
+        //     return data.filter(function (item) {
+        //         return item.age > 20
+        //     })
+        // }
+
+        // console.log(fn(componyUser));
+
+
+        // 2.让用户输入一个部门 将这个部门的人组成一个数组打印出来
+
+        // function fn1(bm, data) {
+        //     return data.filter(function (a, b) {
+        //         return a.department == bm
+        //     })
+        // }
+
+        // let bm = prompt('什么部')
+        // console.log(fn1(bm, componyUser));
+
+
+        // 3.输出一个数组  数组中只有部门信息  [研发部，产品部，宣传部，设计部]
+        // let arr1 = []
+
+        // function fn2(data) {
+        //     let arr = []
+        //     for (let item of data) {
+        //         if (arr.indexOf(item.department) == -1) {
+        //             arr.push(item.department)
+        //         }
+        //     }
+        //     return arr
+        // }
+
+        // console.log(fn2(componyUser));
+
+        // 4.输出一个数组 数组中是年龄大于王雪年龄并且id也要大于王雪id 的缘故组成的数组
+        // function fn3(data) {
+        //     let userWx = data.find(function (item) {
+        //         return item.name == '王雪'
+        //     })
+
+        //     return data.filter(function (item) {
+        //         return +item.age > +userWx.age && +item.id > +userWx.id
+        //     })
+        // }
+
+        // console.log(fn3(componyUser));
+
+    </script>
+</body>
+
+</html>

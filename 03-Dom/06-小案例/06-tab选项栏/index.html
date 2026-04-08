@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            width: 500px;
+            height: 200px;
+            border: 1px solid black;
+            margin: 100px auto;
+        }
+
+        .box ul {
+            /* 清除ul中li前面的小圆点 */
+            list-style: none;
+        }
+
+        .box ul a {
+            color: black;
+
+            /* 清除下划线 */
+            text-decoration: none;
+        }
+
+        .box .head {
+            /* 讲容器内的元素排成一列 同时可以像块级元素一样去操作属性 */
+            display: flex;
+        }
+
+        .box .head li {
+            width: 100px;
+            text-align: center;
+            background-color: #999;
+        }
+
+        .box .head .active {
+            background-color: #fff;
+            color: red;
+        }
+
+        .box .content {
+            /* relative 相对定位 参考自己原理的位置进行定位 */
+            position: relative;
+        }
+
+        .box .content li {
+            /* absolute 绝对定位 参考离我最近且带有定位元素的父元素进行定位 如果都没有最后参考body */
+            position: absolute;
+            height: 175px;
+            display: flex;
+
+            /* flex 换行 当元素沾满一行时 自动换行 */
+            flex-wrap: wrap;
+
+            /* 设置交叉轴的富裕空间 一般都是y轴 */
+            align-content: space-around;
+            background-color: #fff;
+        }
+
+        .box .content li a {
+            width: 250px;
+            text-align: center;
+        }
+
+        .on {
+            /* 设置元素的层级 层级越高就会再更上层 */
+            z-index: 99;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <ul class="head">
+            <li>公告</li>
+            <li>规则</li>
+            <li>论坛</li>
+            <li>安全</li>
+            <li>公益</li>
+        </ul>
+
+        <ul class="content">
+            <li>
+                <a href="#">
+                    公告1
+                </a>
+                <a href="#">
+                    公告2
+                </a>
+                <a href="#">
+                    公告3
+                </a>
+                <a href="#">
+                    公告4
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    规则1
+                </a>
+                <a href="#">
+                    规则2
+                </a>
+                <a href="#">
+                    规则3
+                </a>
+                <a href="#">
+                    规则4
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    论坛1
+                </a>
+                <a href="#">
+                    论坛2
+                </a>
+                <a href="#">
+                    论坛3
+                </a>
+                <a href="#">
+                    论坛4
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    安全1
+                </a>
+                <a href="#">
+                    安全2
+                </a>
+                <a href="#">
+                    安全3
+                </a>
+                <a href="#">
+                    安全4
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    公益1
+                </a>
+                <a href="#">
+                    公益2
+                </a>
+                <a href="#">
+                    公益3
+                </a>
+                <a href="#">
+                    公益4
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <script>
+        let headLis = document.querySelectorAll('.head li')
+        let contentLis = document.querySelectorAll('.content li')
+        headLis.forEach(function (item, index) {
+            item.onmouseover = function () {
+                headLis.forEach(function (item1, index1) {
+                    item1.classList.remove('active')
+                    contentLis[index1].classList.remove('on')
+                })
+                item.classList.add('active')
+                contentLis[index].classList.add('on')
+            }
+        })
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // 用户输入一个用户名，存储到数组中，用户再输入一个用户名，再存储到数组中，最后打印出数组
+        // let users = []
+        // let user1 = prompt('名')
+        // users.push(user1)
+
+        // let user2 = prompt('名')
+        // users.push(user2)
+        // console.log(users);
+
+        // 用户可以输入N个用户名，存储到数组中，不想输入了，按Q键可以退出，最后打印出数组
+        // let users = []
+        // while(true){
+        //     let user = prompt('名')
+        //     if(user == 'q'){
+        //         break
+        //     }
+        //     users.push(user)
+        // }
+        // console.log(users);
+
+        /* 
+        先打印出，欢迎玩XXX游戏
+        提示用户输入游戏的人数，如果输入的不是数字，一直提示请输入游戏的人数。
+        人数输入完毕后，提示，有xx人参加XXX游戏。
+        再提示输入玩家的性名，
+        存储到数组中，最后打印出哪些人参加了游戏。
+        */
+
+        // console.log('欢迎玩play');
+        // let num = null
+        // while (true) {
+        //     num = +prompt('数')
+
+        //     //-10  NaN  123
+        //     if (num > 0) {
+        //         console.log(`有${num}人参加XXX游戏。`);
+        //         break
+        //     }
+        // }
+
+        // let users = []
+        // for (let i = 0; i < num; i++) {
+        //     let user = prompt('谁玩')
+        //     users.push(user)
+        // }
+
+        // console.log(users);
+
+
+        /* 
+        排队买票，一堆人买票，先把一堆人存储到数组中，按Q退出。
+        票数是固定的，先录入姓名的先买，买到票了，就恭喜XXX购票成功。
+        没有买到票的，就提示这些人选择其它的出行方式。
+        */
+
+        // let users = []
+        // while (true) {
+        //     let user = prompt('谁')
+        //     if (user === 'q') {
+        //         break
+        //     }
+        //     users.push(user)
+        // }
+
+        // let piao = 3  //3张票   
+
+        // for (let i = 0; i < users.length; i++) {
+        //     if (piao > 0) {
+        //         console.log(`${users[i]}买到了`);
+        //         piao--
+        //     } else {
+        //         console.log(`${users[i]}买不到了`);
+        //     }
+        // }
+
+        // 生在如下格式的用户列表 [ [用户名1, 密码1], [用户名2, 密码2], [用户名3, 密码3]..... ]
+        // let arr = [[1,2],[3,4]]   //数组嵌套数组 根据嵌套的层数 2层 二维数组..
+        // let users = []
+        // while (true) {
+        //     let user = prompt('谁')
+        //     if (user === 'q') {
+        //         break
+        //     }
+        //     let pw = prompt('密码')
+
+        //     users.push([user, pw])
+        // }
+        // console.log(users);
+
+
+        // 有数组user_list = ["王宝强", "陈羽凡", "root", "贾乃亮", "root"]，删除里面所有的root。
+        // let user_list = ["王宝强", "陈羽凡", "root", "贾乃亮", "root"]
+
+        // for (let i = 0; i < user_list.length; i++) {
+        //     if (user_list[i] == 'root') {
+        //         user_list.splice(i, 1)
+        //     }
+        // }
+        // console.log(user_list);
+
+        // 如有变量 goods = ['汽车', '飞机', '火箭'] 提示用户可供选择的商品：
+        /* 
+        0汽车
+        1飞机
+        2火箭
+        
+        */
+
+        let goods = ['汽车', '飞机', '火箭']
+
+        for (let i = 0; i < goods.length; i++) {
+            console.log(i + goods[i]);
+        }
+
+        let id = prompt('写id号')
+        console.log(goods[id]);
+
+
+
+
+
+    </script>
+</body>
+
+</html>

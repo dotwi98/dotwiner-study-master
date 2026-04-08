@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+
+        //    先看条件 满足 执行{}代码
+        //    改变起始值 
+        //    再看新的起始值是否满足条件 满足 执行{}代码
+        //    不满足 结束循环
+        // break：结束循环
+        // continue:结束本次循环 之间开始下一次
+        /* 
+        for(起始值;循环条件;改变起始值){
+         循环条件满足(转为布尔值为true)时执行的代码....
+        }
+        */
+
+        //    依次打印 0---9
+
+        // for (let i = 0; i <= 9; i = i + 1) {
+        //     console.log(i);
+        // }
+
+
+        // 计算 1--100 之间整数和
+        // let sum = 0 //用来累计和
+        // for (let i = 1; i <= 100; i = i + 1) {
+        //     sum = sum + i
+
+        // }
+        // console.log(sum);
+
+
+        //  for (let i = 1; i <= 100; i = i + 1) {
+        //    if(i % 2 ==0){
+        //     console.log(i,'是偶数');
+        //     break
+        //    }
+        // }
+
+
+        // 求 1~100 的所有整数这样的结果： 1 - 2 + 3 - 4 + 5 - 6 = ?
+        let sum = 0
+        for (let i = 1; i <= 100; i = i + 1) {
+            if (i % 2 == 0) {
+                sum = sum - i
+            } else {
+                sum = sum + i
+            }
+        }
+        console.log(sum);
+        // 输出 10 ~ 1 所有整数。
+        for (let i = 10; i >= 1; i = i - 1) {
+            console.log(i);
+        }
+    </script>
+</body>
+
+</html>

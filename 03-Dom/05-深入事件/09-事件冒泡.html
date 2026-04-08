@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .father {
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+        }
+
+        .son {
+            width: 100px;
+            height: 100px;
+            background-color: brown;
+        }
+
+        .sz {
+            width: 50px;
+            height: 50px;
+            background-color: #598c37;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="father">
+        <div class="son">
+            <div class="sz">
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let father = document.querySelector('.father')
+        let son = document.querySelector('.son')
+        let sz = document.querySelector('.sz')
+
+
+        // 给三个嵌套关系的元素 都添加一个点击事件
+
+        // 事件冒泡 由内向外部触发
+        // 当嵌套的元素有相同的事件 触发子级时也会触发父级
+        father.onclick = function () {
+            console.log('father....');
+        }
+
+        son.onclick = function () {
+            console.log('son....');
+        }
+
+        sz.onclick = function () {
+            console.log('sz....');
+        }
+
+
+        // 事件捕获  从外向内传递
+        // 给addEventListener 第三个实参传递true即可将冒泡改为捕获
+        // father.addEventListener('click', function () {
+        //     console.log('father...');
+        // }, true)
+
+        // son.addEventListener('click', function () {
+        //     console.log('son...');
+        // }, true)
+
+        // sz.addEventListener('click', function () {
+        //     console.log('sz...');
+        // }, true)
+
+
+        // 如果冒泡和捕获同时存在 先捕获再冒泡
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button onclick="console.log(2);">零取优惠券</button>
+    <script>
+        let btn = document.querySelector('button')
+
+        // dom0级别的事件优先级高于html级别
+        // dom0事件的本质: 给属性赋值
+        //意味着同一个事件不能重复添加 
+        // 新添加的会覆盖原来的
+        btn.onclick = function () {
+            console.log(1);
+        }
+
+
+        btn.onclick = function () {
+            console.log(3);
+
+            // 给事件赋值为null即可取消事件
+            btn.onclick = null
+        }
+    </script>
+</body>
+
+</html>

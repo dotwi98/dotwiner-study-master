@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text">
+    <button>按钮</button>
+
+
+    <script>
+        /* 
+        点击按钮 获取输入框的内容
+        将内容放在一个p标签中
+        将p标签挂载到btn的下面
+
+        在创建p标签时 按钮1.有一个其对应的按钮 按下这个按钮可以删除刚刚新创建的内容
+                     按钮2.有一个其对应的按钮 按下这个按钮可以将span替换为文本框
+                           再次按下这个按钮会将文本框的内容获取到 再替换回span 里面是修改过的新内容
+        // 对于修改功能：业务逻辑分为两个1.点击修改 将inp替换上去
+                                      2.再次点击 将span替换上去
+                                      通过对修改按钮里面的文本进行判断 来决定我们走哪一个逻辑
+
+
+        */
+        let inp = document.querySelector('input')
+        let btn = document.querySelector('button')
+
+
+        btn.onclick = function () {
+            // console.dir(inp.value);
+            let p = document.createElement('p')
+            p.innerHTML = `<span>${inp.value}</span><button class='sc'>删除</button><button class='xg'>修改</button>`
+            btn.after(p)
+
+            inp.value = ''
+
+            // 删除功能
+            let scs = document.querySelectorAll('.sc')
+            scs.forEach(function (item) {
+                item.onclick = function () {
+                    item.parentNode.remove()
+                }
+            })
+
+
+
+            let xgs = document.querySelectorAll('.xg')
+            xgs.forEach(function (item) {
+                item.onclick = function () {
+                    if (item.textContent == '修改') {
+                        let newInp = document.createElement('input')
+                        newInp.value = item.parentNode.firstChild.textContent
+                        item.parentNode.replaceChild(newInp, item.parentNode.firstChild)
+                        item.textContent = '确认'
+                    } else {
+                        let span = document.createElement('span')
+                        span.textContent = item.parentNode.firstChild.value
+                        item.parentNode.replaceChild(span, item.parentNode.firstChild)
+                        item.textContent = '修改'
+                    }
+
+                }
+            })
+
+
+        }
+
+
+
+    </script>
+</body>
+
+</html>

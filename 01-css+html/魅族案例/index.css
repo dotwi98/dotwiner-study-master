@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    list-style: none;
+}
+
+.header {
+    height: 80px;
+    background-color: #c21923;
+    color: #fff;
+}
+
+.header ul {
+    width: 750px;
+    display: flex;
+    line-height: 80px;
+    justify-content: space-around;
+}
+
+.header ul li:hover {
+    color: blue;
+}
+
+
+.banner {
+    height: 670px;
+    background-color: aqua;
+    background-image: url('./images/王者荣耀城市赛.jpg');
+    background-position: center;
+}
+
+
+.nav {
+    display: flex;
+    width: 1230px;
+    margin: 0 auto;
+    justify-content: space-around;
+    padding-top: 45px;
+    text-align: center;
+}
+
+
+.nav img {
+    width: 140px;
+}
+
+.nav .lyj p {
+    font-size: 20px;
+}
+
+.nav .lyj span {
+    font-size: 14px;
+    color: #999;
+}
+
+.content {
+    background-color: #f4f4f4;
+    padding-top: 50px;
+}
+
+.content h1 {
+    text-align: center;
+    font-weight: normal;
+}
+
+
+.content .kj {
+    background: url('./images/这艺术，科技棒极了.jpg') center no-repeat;
+    height: 450px;
+}
+
+.mz17_top {
+    display: flex;
+    width: 1250px;
+    height: 610px;
+    margin: 0 auto;
+    justify-content: space-around;
+    margin-top: 10px;
+    text-align: center;
+
+}
+
+.mz17_top div {
+    width: 615px;
+    background-color: #fff;
+    padding-top: 30px;
+}
+
+.mz17_top img {
+    width: 460px;
+    height: 460px;
+}
+
+.mz17_top .mony {
+    font-size: 22px;
+    color: red;
+
+}
+
+
+.mz17_foot {
+    display: flex;
+    width: 1250px;
+    height: 375px;
+
+    margin: 0 auto;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+    justify-content: space-around;
+}
+
+.mz17_foot div {
+    padding-top: 35px;
+    background-color: #fff;
+    width: 302px;
+}
+
+.mz17_foot img {
+    width: 230px;
+}
+
+.mz17_foot .desc {
+    font-size: 14px;
+    color: #999;
+}
+
+.mz17_foot .mony {
+    font-size: 22px;
+    color: red;
+
+}
+
+
+.mz_music {
+    background: url('./images/魅族声学.jpg') center;
+    height: 450px;
+
+}
+
+.mz_ej {
+    display: flex;
+    width: 1250px;
+    height: 375px;
+
+    margin: 0 auto;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+    justify-content: space-around;
+
+}
+
+.mz_ej_1 {
+    width: 303px;
+    height: 375px;
+    background: url('./images/魅族背包.jpg') center;
+    background-size: 303px 375px;
+}
+
+.mz_ej_2 {
+    width: 303px;
+    height: 375px;
+    background-color: red;
+}

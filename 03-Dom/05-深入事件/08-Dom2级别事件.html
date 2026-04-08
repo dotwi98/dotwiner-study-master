@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button>按钮</button>
+    <script>
+        let btn = document.querySelector('button')
+
+        btn.onclick = function () {
+            console.log(0);
+        }
+
+
+        // 相同的事件 不会覆盖  不是属性赋值是基于事件池的...
+        function fn() {
+            console.log(1);
+        }
+        btn.addEventListener('click', fn)
+
+
+        btn.addEventListener('click', function () {
+            console.log(2);
+        })
+
+
+        // Dom2级别的事件解绑
+        // removeEventListener('事件名',事件触发的函数名)  解绑事件
+        btn.removeEventListener('click', fn)
+    </script>
+</body>
+
+</html>

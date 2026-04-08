@@ -1,0 +1,35 @@
+<script>
+    function fn(...args) {
+
+        console.log(...args);
+    }
+
+    fn(1, 2, 3, 4, 5, 6, 7, 8, 9)
+</script>
+
+<!-- <script>
+    // ...在赋值运算符的左侧是就是rest参数
+    // 什么时候是rest参数
+    let arr = [1, 2, 3]
+    let [...a] = arr
+    console.log(a);
+</script> -->
+
+<!-- <script>
+    // 在赋值运算符的右侧时是展开运算符
+    let arr = [1, 2, 3]
+
+    let arr1 = [...arr]
+    console.log(arr1);
+</script> -->
+
+<script>
+    function fn(arr, ...args) {
+        console.log(arr);
+        console.log(args);
+        let arr1 = [...arr]
+        let [...a] = args
+    }
+
+    fn([1, 2, 3], 4, 5, 6, 7, 8, 9)
+</script>

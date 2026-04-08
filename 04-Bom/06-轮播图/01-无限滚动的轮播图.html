@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            width: 450px;
+            height: 287px;
+
+            position: relative;
+            overflow: hidden;
+        }
+
+        .son {
+            position: absolute;
+            top: 0;
+
+            width: 450px;
+            height: 287px;
+            display: flex;
+        }
+
+        .son img {
+            width: 450px;
+            height: 287px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="son" style="left: 0px;">
+            <img src="./img-集原美/img1.jpg" alt="">
+            <img src="./img-集原美/img2.jpg" alt="">
+            <img src="./img-集原美/img3.jpg" alt="">
+            <img src="./img-集原美/img4.jpg" alt="">
+            <img src="./img-集原美/img5.jpg" alt="">
+            <img src="./img-集原美/img1.jpg" alt="">
+        </div>
+    </div>
+
+    <script>
+        let son = document.querySelector('.son')
+
+        setInterval(function () {
+            son.style.left = parseInt(son.style.left) - 1 + 'px'
+            if (parseInt(son.style.left) < -2250) {
+                son.style.left = 0 + 'px'
+            }
+        }, 1)
+    </script>
+</body>
+
+</html>

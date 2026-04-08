@@ -1,0 +1,75 @@
+<script>
+    // 1.大量的重复代码
+    // 2.占用更多的内存空间
+    // let wc = {
+    //     name: 'wc',
+    //     age: '19',
+    //     address: 'zz',
+    //     height: 185,
+    //     eat: function () {
+    //         console.log('eat....');
+    //     }
+    // }
+
+    // let xq = {
+    //     name: 'xq',
+    //     age: '19',
+    //     address: 'zz',
+    //     height: 185,
+    //     eat: function () {
+    //         console.log('eat....');
+    //     }
+    // }
+
+
+    // let fg = {
+    //     name: 'fg',
+    //     age: '19',
+    //     address: 'zz',
+    //     height: 185,
+    //     eat: function () {
+    //         console.log('eat....');
+    //     }
+    // }
+
+    // 工厂函数  批量产出对象
+    // 代码量减少了
+    // 一样会浪费内存空间
+    // function craetObj(name, age, address, height) {
+    //     let obj = {}
+    //     obj.name = name
+    //     obj.age = age
+    //     obj.address = address
+    //     obj.height = height
+    //     obj.eat = function () {
+    //         console.log('eat....');
+    //     }
+
+    //     return obj
+    // }
+
+
+    // craetObj('xq', 18, 'zz', 183)
+    // craetObj('xq', 18, 'zz', 183)
+    // craetObj('xq', 18, 'zz', 183)
+    // craetObj('xq', 18, 'zz', 183)
+
+
+    // 使用类创建对象
+    // 代码量更少了 但是依然浪费内存空间
+    function Fn(name, age, address, height) {
+        this.name = name
+        this.age = age
+        this.address = address
+        this.height = height
+        this.eat = function () {
+            console.log('eat....');
+        }
+    }
+
+    new Fn('xq', 18, 'zz', 183)
+
+
+    // 使用构造函数+原型对象的形式 可以代码量很少 更少占有内存空间
+
+</script>

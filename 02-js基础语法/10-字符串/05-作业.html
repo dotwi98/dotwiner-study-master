@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // 查找列表li中的元素，移除每个元素的空格，并找出以"a"开头，并其添加到一个新数组中,
+        //  最后将新数组中的每一项打印出来。
+        // let li = ["rootC", "abC ", "egon", " riTiAn", "wc", "  aqc"]
+        // let arr = []
+        // for (let i = 0; i < li.length; i++) {
+        //     let str = li[i].trim()
+        //     if (str.startsWith('a')) {
+        //         arr.push(str)
+        //     }
+        // }
+
+        // for (let item of arr) {
+        //     console.log(item);
+        // }
+
+
+        /* 
+        写代码实现一个整数加法计算器(两个数相加)，
+        需求：提示用户输入：5 +9或5+ 9或5 + 9，
+        计算出两个值的和（提示：先分割再去除空白、再转换为数字，再相加）
+        */
+
+
+
+
+        // 使用for循环实现对字符串 message = "伤情最是晚凉天，憔悴厮人不堪言" 中每个字符进行输出。
+        // let message = "伤情最是晚凉天，憔悴厮人不堪言"
+        // for (let i = 0; i < message.length; i++) {
+        //     console.log(message[i]);
+        // }
+
+
+        // 将以下车牌中所有 京的车牌搞到一个数组中，并输出京牌车辆的数量。
+        // let data = ["京1231", "冀8899", "京166631", "晋989"]
+        // let newArr = []
+        // for (let item of data) {
+        //     if (item[0] == '京') {
+        //         newArr.push(item)
+        //     }
+        // }
+        // console.log(newArr.length);
+
+
+        // 生成一个数组，里面有0~50的元素，利用for循环遍历这个数组，找出能被3整除的数，并放到一个新列表中。
+        //数组例如:  [0,2,3,4,5.....50]    筛选出能整除3的 放到新数组中
+        // let arr = []
+        // for (let i = 0; i <= 50; i++) {
+        //     arr.push(i)
+        // }
+
+        // let newArr = []
+        // for (let item of arr) {
+        //     if (!(item % 3)) {
+        //         newArr.push(item)
+        //     }
+        // }
+        // console.log(newArr);
+
+        // 遍历数组[10, 1, 19, 22, 73], 将其中的偶数找出, 保存到一个新的数组中
+
+        // let arr = [10, 1, 19, 22, 73]
+        // let newArr = []
+        // for (let item of arr) {
+        //     if (!(item % 2)) {
+        //         newArr.push(item)
+        //     }
+        // }
+        // console.log(newArr);
+
+
+        // 要求用户输入3个0~9的数，输出0~9中哪些数字用户没有输入过
+        // let num1 = +prompt('0-9')
+        // let num2 = +prompt('0-9')
+        // let num3 = +prompt('0-9')
+
+        // // 1 2 3
+        // for (let i = 0; i <= 9; i++) {
+        //     if (i != num1 && i != num2 && i != num3) {
+        //         console.log(i);
+        //     }
+        // }
+
+
+        // 让用户输入一段文本，请计算文本中 "码" 字出现的次数，并输入结果。
+        // let str = prompt('说')
+
+        // let count = 0
+        // for (let i = 0; i < str.length; i++) {
+        //     if (str[i] == '码') {
+        //         count++
+        //     }
+        // }
+        // console.log(count);
+
+
+        // 根据如下规则创建一副扑克牌（排除大小王）。
+        // let color_list = ["红桃", "黑桃", "方片", "梅花"]; // # 花色列表
+
+        // let num_list = [] // 牌值，需要自己生成
+
+        // 请根据以上的花色和牌值创建一副扑克牌（排除大小王）
+        // 最终result的结果格式为： [ ["红桃",1], ["红桃",2] ... ]
+
+        // let result = []
+        // for (let i = 1; i <= 13; i++) {   //1
+        //     for (let j = 0; j < color_list.length; j++) {
+        //         result.push([color_list[j], i])
+        //     }
+        // }
+        // console.log(result);
+
+
+
+        // 自动抽奖，一堆奖品存储到数组中，输入自己的姓名，开始抽奖，直到奖品抽完。
+        let jp = ['i15', '4090', 'y9000p', '14900ks', '7900xtx', '汉dmi']
+
+        while (jp.length) {
+            let name = prompt('你是谁')
+            let index = Math.floor(Math.random() * jp.length)
+            alert(`恭喜${name}抽中了${jp[index]}`)
+            jp.splice(index, 1)
+        }
+
+        
+        if (!jp.length) {
+            alert('抽完了...')
+        }
+
+
+
+
+
+    </script>
+</body>
+
+</html>

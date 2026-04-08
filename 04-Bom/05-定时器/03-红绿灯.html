@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div style="width: 100px;height: 100px;border-radius: 50%;background: green;"></div>
+
+    <script>
+        // 一开始是绿灯 绿灯过去15秒 变为黄灯
+        //             黄灯过去3秒  变为红灯
+        //             红灯过去15秒 变为绿灯
+
+
+        // 一次性定时器
+        // setTimeout()
+
+        // // 循环定时器
+        // setInterval()
+
+        let div = document.querySelector('div')
+
+        let a = 0
+        setInterval(function () {
+            a++
+            if (a == 15 && div.style.background == 'green') {
+                div.style.background = 'yellow'
+                a = 0
+            }
+
+            if (a == 3 && div.style.background == 'yellow') {
+                div.style.background = 'red'
+                a = 0
+            }
+
+            if (a == 15 && div.style.background == 'red') {
+                div.style.background = 'green'
+                a = 0
+            }
+        },1000)
+    </script>
+</body>
+
+</html>

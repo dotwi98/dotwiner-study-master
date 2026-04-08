@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <script>
+        // 接收用户输入的数据，判断这个数据是偶数还是奇数，如果是偶数，输出yes，如果是奇数，输出no
+
+        // 5 %2  1    num % 2 == 0
+
+        // let num = +prompt('请输入一个数')
+        // if (num % 2) {
+        //     // 在``模板字符串中使用 ${变量..表达式..有值就行..}
+        //     console.log(`${num} 是一个奇数`);
+        // } else {
+        //     console.log(`${num} 是一个偶数`);
+        // }
+
+        // 如果分支语句后面的代码段中只要一条语句 那么就可以省略{} 不建议 看起来不舒服
+        // if (num % 2)
+        //     // 在``模板字符串中使用 ${变量..表达式..有值就行..}
+        //     console.log(`${num} 是一个奇数`);
+        // else
+        //     console.log(`${num} 是一个偶数`);
+
+        // --------------------------------------------------------
+        // 接收用户输入的1~7数据，判断是星期几后，打印出来
+        // 通过if和else if判读这个值是几 然后输出对应的星期几
+
+        // --------------------------------------------------------
+        // 收用户输入的1~12的数据，判断是什么季节后输出
+
+        // --------------------------------
+        // 有三个变量：a, b, c 将变量升序排序后输出
+
+        // let a = 8
+        // let b = 6
+        // let c = 10
+        // console.log(a,b,c);  //6 8 10
+        // 如果  a>b  将b的值给a  a的值给b
+        // 如果  a>c  将c的值给a   那么此时这三个数中 a就是最小的了...
+        // 如果  b>c  将c的值给b   b是第二小的   c就不用管了
+
+        // 变量交换...
+        // let d = null
+        // if (a > b) {
+        //     d = a
+        //     a = b
+        //     b = d
+        // }
+
+        // if (a > c) {
+        //     d = a
+        //     a = c
+        //     c = d
+        // }
+
+        // if (b > c) {
+        //     d = b
+        //     b = c
+        //     c = d
+        // }
+
+        // console.log(a, b, c);
+
+
+
+        // ------------------------------
+        // 输入一个0到50的数，如果数小于10，需要在它前面补0。
+
+        // let num = +prompt('输入一个数')
+
+        // if (num < 10) {
+        //     console.log(`0${num}`);
+        // } else {
+        //     console.log(num);
+        // }
+
+
+        // 输入一个数 判断这个数能否整除7  如果能就打印这个数  如果不能就打印这个数加多少可以整除7
+
+        // let num = +prompt('输入一个数')
+
+        // if (num % 7 == 0) {
+        //     console.log(num);
+        // } else {
+        //     // 打印的是这个数加几能整除7
+        //     let yu = num % 7
+        //     console.log(7-yu);
+        // }
+
+        // 用户输入是否是会员  会员输入y 否则输入n  然后再输入购物金额  会员购物8折 满200 7.5折
+        //                                                         非会员满100 9折 不满不打折
+
+        let vip = prompt('是vip输入y 不是输入n')
+        // 在不同的{} 里面可以声明同一个变量名 那么在各自的{}中有各自那个变量
+        if (vip == 'y') {
+            let money = +prompt('总额')
+            if (money < 200) {
+                console.log(money * 0.8);
+            } else {
+                console.log(money * 0.75);
+            }
+
+        } else {
+            let money = +prompt('总额')
+            if (money < 100) {
+                console.log(money);
+            } else {
+                console.log(money * 0.9);
+            }
+        }
+
+
+
+
+
+    </script>
+</body>
+
+</html>

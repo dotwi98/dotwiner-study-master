@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 选中ul里面嵌套的li 不管嵌套多深 */
+        /* 只要是后代就可以被选中  后代选择器*/
+        /* ul li {
+            color: purple;
+
+        } */
+
+        /* 子代选择器 只选亲儿子 只向里面找一层 */
+        /* ul>li {
+            border: 1px solid red;
+        } */
+
+        /* 选中div中的span */
+        div span {
+            color: violet;
+        }
+
+        /* 选中div中的ul ul的亲儿子li */
+        div ul>li {
+            border: 1px solid red;
+        }
+    </style>
+</head>
+
+<body>
+    <ul class="lb">
+        <li>我是一个li标签</li>
+        <li>
+            <ol>
+                <li>我是最面的li</li>
+            </ol>
+        </li>
+        <li>我是一个li标签</li>
+    </ul>
+
+
+    <div>123456<span>666</span></div>
+
+    <div>
+        <ul>
+            <li>我是一个在div中嵌套的li</li>
+        </ul>
+    </div>
+</body>
+
+</html>

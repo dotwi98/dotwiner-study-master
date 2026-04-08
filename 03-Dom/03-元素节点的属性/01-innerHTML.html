@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="father">
+        <h1>我是标题</h1>
+        <p>我是段落</p>
+    </div>
+
+    <script>
+        let fatherEle = document.querySelector('.father')
+
+        // innerHTML 是元素节点的一个属性 可以获取元素内部的所有内容 包括标签
+        console.log(fatherEle.innerHTML);
+
+        // 通过修改innerHTML属性可以修改元素内部的内容 可以识别标签  会将旧内容全部覆盖
+        fatherEle.innerHTML = `<h1>我是新的h1</h1>`
+    </script>
+</body>
+
+</html>

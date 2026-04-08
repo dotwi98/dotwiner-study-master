@@ -1,0 +1,33 @@
+<!-- <script>
+    function exeCode(a) {
+        let p = new Promise((resolve, reject) => {
+            setTimeout(function () {
+                if (a > 0) {
+                    // 当执行器里面调用resolve 那么会去then调用第一个函数
+                    // resolve的实参会传递给 res
+                    resolve('干得好')
+                } else {
+
+                    reject('你还年轻')
+                }
+            }, 1000)
+        })
+
+        return p
+    }
+
+    // new Promise() 本质上就是一个对象 这个对象中有一个方法 叫then
+    //    then方法  调用then就可以查看这个promise对象的结果
+    // then 里面传递两个实参 都是函数
+    // 当promise成功时会调用第一个函数
+    // 失败时调用第二个函数
+
+    let p = exeCode(0)
+    console.log(p);
+    p.then(res => {
+        console.log(res, '成功的结果');
+    }, err => {
+        console.log(err, '失败的原因');
+
+    })
+</script> -->

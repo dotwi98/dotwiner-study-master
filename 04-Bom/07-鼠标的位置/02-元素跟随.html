@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        div {
+            width: 100px;
+            height: 100px;
+            background: red;
+            position: absolute;
+        }
+    </style>
+</head>
+
+<body>
+    <div style="left: 0;top: 0;"></div>
+
+    <script>
+        let div = document.querySelector('div')
+        div.onmousedown = function (e) {
+            //  获取盒子当前的位置
+            let divLeft = parseInt(div.style.left)
+            let divTop = parseInt(div.style.top)
+
+            // 获取鼠标按下时的位置
+            let xOld = e.clientX
+            let yOld = e.clientY
+       
+            document.documentElement.onmousemove = function (e) {
+
+                // 获取新的鼠标位置
+                let xNew = e.clientX
+                let yNew = e.clientY
+                // console.log(xNew, yNew);
+
+                // 通过计算得到鼠标移动多少
+                let newLeft = xNew - xOld
+                let newTop = yNew - yOld
+
+                // 鼠标移动多少 盒子就也要在原来的位置移动多少
+                div.style.left = newLeft + divLeft + 'px'
+                div.style.top = newTop + divTop + 'px'
+            }
+        }
+
+        // 鼠标抬起时将鼠标移动事件清除
+        div.onmouseup = function () {
+            document.documentElement.onmousemove = null
+        }
+
+    </script>
+</body>
+
+</html>

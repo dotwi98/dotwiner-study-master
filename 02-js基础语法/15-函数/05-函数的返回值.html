@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /*
+        函数的返回值：
+            当函数被调用时 那么在调用处就会有一个返回值(函数调用后的整体值)   这个值有函数体里面的return来决定
+        */
+
+        /*
+        return ：
+               1.立即结束函数的执行
+               2.return会决定返回值 return后面写什么那么函数调用处的整体值就说什么
+               3.如果没有return return后面没有写任何值 函数默认的返回值就是und
+        */
+
+
+        // function fn(a, b) {
+        //     let c = a + b
+        //     // return c
+        // }
+
+        // console.log(fn(10, 20));
+        // console.log(fn(11, 22));
+
+        // let wc = 'wc'
+        // let age = '18'
+
+
+        // let gn = function (a, b) {
+        //     return a + b
+        // }
+
+        // // console.log(gn(1, 2));
+        // console.log(gn(wc, age));
+
+
+        function fn(a, b) {
+            if (a < b) {
+                return a   //return 会结束函数的执行
+            }
+            return b
+        }
+
+        console.log(fn(20, 15));
+
+
+
+    </script>
+</body>
+
+</html>

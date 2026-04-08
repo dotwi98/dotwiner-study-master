@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+    <div class="father">
+        <div class="son">
+            <p class="pEle">
+                <span class="spanEle"></span>
+            </p>
+        </div>
+        <div class="newSon">
+
+        </div>
+    </div>
+
+    <script>
+        //  获取直接子元素 
+        // console.log($('.father').children());
+
+        // 可以传递选择器 选中某个具体的亲儿子
+        // console.log($('.father').children('.newSon'));
+
+
+        // 根据传入的选择器查找父节点内的子元素  
+        console.log($('.father').find('.pEle'));
+    </script>
+</body>
+
+</html>

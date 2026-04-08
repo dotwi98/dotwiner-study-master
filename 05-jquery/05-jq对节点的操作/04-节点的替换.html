@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+    <ul>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+    </ul>
+
+    <script>
+        let li = $(`<li>newli</li>`)
+
+        // 旧节点.replaceWith(新节点)
+        // $('li:eq(1)').replaceWith(li)
+
+        // 新节点..replaceAll(旧节点的选择器)
+        // li.replaceAll('li:eq(1)')
+    </script>
+</body>
+
+</html>

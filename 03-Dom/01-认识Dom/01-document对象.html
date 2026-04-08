@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<body class="666">
+    <button style="background-color: red;">按钮</button>
+    <script>
+        // Dom  Doucument  object  model
+        // console.log(document);   //document 是html文档 本质上也是一个对象
+        // console.dir(document)   //将document 打印成对象的格式
+
+        // console.log(document.body)
+        // console.dir(document.body)
+
+        // 通过找到body中的style对象里面的backgroundColor属性 赋值即可改变背景色
+        // document.body.style.backgroundColor = 'red'
+
+        /* 
+        js是以事件驱动为核心的一门语言 
+        Dom的三要素：事件源   事件  事件驱动程序(当事件源 触发了事件 事件驱动程序就会执行....)
+        document对象  这个对象是挂载在window对象上 window上的直接属性 大部分可以不用window.去访问
+        */
+
+        // 节点 node 一个节点就是一个对象 
+        // 每一个标签 每一段文本 注释 换行 都是节点
+        // 标签上的属性也是一个对象 也是一个节点
+        // 学习Dom实际上就是在学习节点上的属性和方法
+        // console.dir(document.body);
+
+
+
+    </script>
+</body>
+
+</html>

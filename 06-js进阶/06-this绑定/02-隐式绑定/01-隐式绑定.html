@@ -1,0 +1,50 @@
+<!-- <script>
+    function fn() {
+        console.log(this);
+    }
+
+    let obj = {
+        name: 'xq',
+        fn: fn
+    }
+    obj.fn()  //obj
+</script> -->
+
+
+<!-- <script>
+    let obj = {
+        name: 'wc',
+        running: function () {
+            console.log(this.name + '在跑步');
+        },
+        coding: function () {
+            console.log(this.name + '在敲代码');
+        }
+    }
+
+    obj.running()  //
+    obj.coding()
+
+    let name = 'xiaoqiang'
+    let fn = obj.running
+
+    // window.name + '在跑步'
+   
+    fn()  //window中有默认的name是空 
+</script> -->
+
+<script>
+    let obj = {
+        name: 'wc',
+        fn: function () {
+            console.log(this);
+        }
+    }
+
+    let obj2 = {
+        name: 'xq',
+        gn: obj.fn
+    }
+
+    obj2.gn()
+</script>

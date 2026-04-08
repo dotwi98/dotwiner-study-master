@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 在谷歌浏览器中字体大小默认是是16px */
+        /* 一个网页中字体最小12px  最常用的字体大小 12 14 16 */
+
+        div {
+            font-size: 14px;
+        }
+
+
+        /* 继承: 子继承父级的东西 */
+        /* 子级会继承父级字体相关的样式 */
+
+
+       p span {
+        /* 可以讲单位写为 % 表示继承父级的百分之多少 */
+        /* 相对于父级字体大小的百分之多少 */
+         font-size: 50%;
+       }
+
+    </style>
+</head>
+
+<body>
+    <div>
+        我是一个div
+        <span>
+            我是一个span
+        </span>
+    </div>
+
+    <p>
+        我是p标签
+        <span>我是p标签中的span</span>
+    </p>
+</body>
+
+</html>

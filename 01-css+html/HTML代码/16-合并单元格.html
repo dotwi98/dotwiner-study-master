@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 小技巧 如果要合并单元格时 先将完整的表格写好 然后合并哪一个就给它注释上 -->
+    <table border="1" width="300px">
+        <tr>
+            <td>2</td>
+            <td>2</td>
+            <td>3</td>
+            <td>6</td>
+            <td>5</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <!-- 1-1 表示第一行的第一格 -->
+            <!-- rowspan上下合并 属性值 表示从当前这一格开始向下合并几个 -->
+            <!-- <td rowspan="2" colspan="2">1-1</td> -->
+            <td rowspan="3" colspan="3">1-2</td>
+            <!-- <td>1-2</td> -->
+            <td>1-2</td>
+            <td>1-2</td>
+            <td>1-2</td>
+    
+        </tr>
+        <tr>
+            <!-- <td>2-1</td> -->
+            <!-- <td>2-1</td> -->
+            <td>1-2</td>
+            <td>1-2</td>
+            <td>1-2</td>
+          
+     
+        </tr>
+        <tr>
+            <!-- <td>1-2</td>
+            <td>1-2</td> -->
+            <!-- <td>1-2</td> -->
+            <td>1-2</td>
+            <td>1-2</td>
+            <td>3-2</td>
+        </tr>
+    </table>
+
+
+    <hr>
+
+    <table border="1" width="200px">
+        <tr>
+            <!--colspan 左右合并 属性值 表示从当前这一格开始向右合并几个 -->
+            <td colspan="2">1-1</td>
+            <!-- <td>2-1</td> -->
+        </tr>
+    </table>
+</body>
+
+</html>

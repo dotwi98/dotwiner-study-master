@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 我是一个注释 -->
+    我是一个文本
+    <div>
+        <div class="son" title="son">
+            son
+        </div>
+    </div>
+    <ul>
+        <li>one</li>
+        <li>two</li>
+        <li>three</li>
+    </ul>
+    <script>
+        let ulEle = document.body.firstElementChild.nextElementSibling
+        console.log(ulEle);
+        // console.dir(ulEle)
+        console.log(ulEle.children);  //伪数组 但是也可以使用索引
+
+        console.log(ulEle.children[0]);
+        console.log(ulEle.children[1]);
+        console.log(ulEle.children[2]);
+
+        for (let i = 0; i < ulEle.children.length; i++) {
+            console.log(ulEle.children[i]);
+        }
+
+
+    </script>
+</body>
+
+</html>

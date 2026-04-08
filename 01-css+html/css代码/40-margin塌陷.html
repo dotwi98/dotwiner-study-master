@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        div {
+            width: 100px;
+            height: 100px;
+            display: inline-block;
+        }
+
+        /* 兄弟元素垂直关系之间的margin值以较大的为准 */
+        /* 兄弟元素水平关系之间的margin值以和为准 */
+        .gege {
+            background-color: red;
+            margin: 40px;
+        }
+
+        .didi {
+            background-color: blue;
+            margin: 80px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="gege"></div>
+    <div class="didi"></div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 元素 对象  本身就有的属性是标准属性  -->
+    <!-- 元素本身没有的属性 是我们自己添加的 叫做自定义属性  非标准属性 -->
+    <div class="father" score="100"></div>
+
+    <script>
+        let fatherEle = document.querySelector('.father')
+
+        // 自定义属性不会添加到元素对象上 不能直接.访问
+        // console.dir(fatherEle.score)   //undefined
+
+
+        // console.dir(fatherEle);
+        // hasAttribute(属性名) 判断元素身上有没有某个属性 对于标准和非标准属性都有效
+        // 如果有写 就是true  没有 false
+        // console.log(fatherEle.hasAttribute('class'));
+        // console.log(fatherEle.hasAttribute('score'));
+        // console.log(fatherEle.hasAttribute('title'));
+
+        // getAttribute(属性名)   通过属性名获取属性值
+        // 属性存在 返回属性值  不存在返回null
+        // console.log(fatherEle.getAttribute('score'));
+        // console.log(fatherEle.getAttribute('title'));
+
+        // setAttribute(属性名,属性值) 设置属性值
+        // 属性存在就是修改 不存在就是新增
+        // fatherEle.setAttribute('score','haha')
+        // fatherEle.setAttribute('title','jiejiejie')
+
+        // removeAttribute(属性名) 删除属性
+        // fatherEle.removeAttribute('score')
+
+        // attributes  通过这个属性 可以获取元素上写的所有属性 是一个伪数组
+        // console.log(fatherEle.attributes);
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <img src="./images/icon_01.png" alt="">
+    <br>
+    <button class="prve">上一张</button>
+    <button class="next">下一张</button>
+
+    <script>
+        // 1.想：实现相关功能我们需要用到哪些元素？
+        let imgEle = document.querySelector('img')
+        let prve = document.querySelector('.prve')
+        let next = document.querySelector('.next')
+
+        let i = 1
+        prve.onclick = function () {
+            i--
+            if (i < 1) {
+                i = 9
+            }
+            imgEle.src = `./images/icon_0${i}.png`
+        }
+
+        next.onclick = function () {
+            i++
+            if (i > 9) {
+                i = 1
+            }
+            imgEle.src = `./images/icon_0${i}.png`
+        }
+
+    </script>
+</body>
+
+</html>

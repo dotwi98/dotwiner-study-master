@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            border: 3px solid black;
+        }
+
+        .active {
+            width: 50px;
+            height: 50px;
+            background-color: red ;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 选择器：id class 标签名 *  权重由高到低 权重相同时新写的在后面写属性生效   !important将当前属性权重提到最高-->
+    <!-- 行内 内嵌 外引     -->
+    <div class="box active" style="background: aqua;">
+
+    </div>
+
+    <script>
+        // 操作class 类名
+        let box = document.querySelector('.box')
+
+        // 直接修改className属性 会将原来已经有的类名覆盖掉
+        // box.className = 'box active'
+        // console.dir(box)
+
+        // 修改类名的标准方法 
+
+        //  元素.classList.add('新增的类名')
+        // box.classList.add('active')
+
+        // 元素.classList.remove('要删除的类名')
+        // box.classList.remove('box')
+
+        // 元素.classList.toggle('要切换的类名')  没有就增加 有就删除
+
+        // box.classList.toggle('active')
+
+        // --------------------------------------------------------
+        // 操作style 行内样式
+        // console.log(box.style);
+        // box.style.background = 'green'
+
+        // 直接修改的是style的属性值 相当于写的是行内样式 会覆盖原来的行内样式
+        box.style.cssText = 'height:100px;width:100px'  //不建议使用 会覆盖原来的行内样式
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            height: 200px;
+            width: 200px;
+            border: 1px solid red;
+            margin: 100px auto;
+            background-color: red;
+
+            /* 通过display:none 隐藏盒子 客观上就是盒子直接不存在在页面上了 */
+            /* 当布局和这个盒子没什么关系时使用 只要不是none盒子都会展示 */
+            /* display: block; */
+
+            /* opacity 透明度 0-1 值越大越不透明 */
+            /* 盒子只是透明看不见 还占有原来的位置 */
+            /* opacity 可以使用过渡 */
+            /* opacity:1 ; */
+            transition: all 0.5s linear;
+        }
+
+        div:hover {
+            /* opacity:0.5 ; */
+
+            /* display: none; 尽量不要用在动画过渡中 */
+            /* display: none; */
+            height: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        
+    </div>
+</body>
+</html>

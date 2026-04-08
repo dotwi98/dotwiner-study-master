@@ -1,0 +1,148 @@
+<!-- <script>
+    //  Promise.resolve() 可以直接得到一个成功的promise对象
+
+    let p = Promise.resolve('ok')
+    p.then(res => {
+        console.log(res);
+    }).catch(err => {
+
+    })
+
+    // Promise.reject() 直接得到一个失败的promise对象
+</script> -->
+
+
+<!-- <script>
+    const p1 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            // resolve('p1 resolve')
+
+            reject('p1 reject')
+        }, 3000)
+    })
+
+
+    const p2 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve('p2 resolve')
+            // reject('p2 reject')
+
+        }, 2000)
+    })
+
+    const p3 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve('p3 resolve')
+        }, 5000)
+    })
+
+    // Promise.all 可以同时处理多个promise
+    // 处理时 直到最后一个promise有结果
+    // 如果遇见一个失败的promise 就不再去处理剩下的promise 直接返回失败的结果
+    Promise.all([p1, p2, p3]).then(res => {
+        console.log(res);
+    }).catch(err => {
+        console.log(err,'有一个失败了...');
+    })
+</script> -->
+
+<!-- <script>
+    const p1 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            // resolve('p1 resolve')
+
+            reject('p1 reject')
+        }, 3000)
+    })
+
+
+    const p2 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve('p2 resolve')
+            // reject('p2 reject')
+
+        }, 2000)
+    })
+
+    const p3 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve('p3 resolve')
+        }, 5000)
+    })
+
+    // allSettled 永远都会返回一个数组
+    // 数组中记录了每一个promise对象的状态和结果
+    // allSettled的结果永远是成功的 不会因为有失败而停止
+    Promise.allSettled([p1, p2, p3]).then(res => {
+        console.log(res,'666');
+    }).catch(err => {
+        console.log(err);
+    })
+</script> -->
+
+<!-- <script>
+    const p1 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            // resolve('p1 resolve')
+
+            reject('p1 reject')
+        }, 3000)
+    })
+
+
+    const p2 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            // resolve('p2 resolve')
+            reject('p2 reject')
+
+        }, 2000)
+    })
+
+    const p3 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve('p3 resolve')
+        }, 5000)
+    })
+
+    // race 之后等第一个有结果的promise对象 以第一个promise的结果为准
+    // 无论成功还是失败都不会再处理下一个
+    Promise.race([p1, p2, p3]).then(res => {
+        console.log(res, '666');
+    }).catch(err => {
+        console.log(err);
+    })
+</script> -->
+
+<!-- <script>
+    const p1 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            // resolve('p1 resolve')
+
+            reject('p1 reject')
+        }, 3000)
+    })
+
+
+    const p2 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            // resolve('p2 resolve')
+            reject('p2 reject')
+
+        }, 2000)
+    })
+
+    const p3 = new Promise((resolve, reject) => {
+        setTimeout(() => {
+            // resolve('p3 resolve')
+            reject('p3 reject')
+        }, 5000)
+    })
+
+    // any 会得到第一个成功的promise
+    // 或全部失败
+    Promise.any([p1, p2, p3]).then(res => {
+        console.log(res);
+    }).catch(err => {
+        console.log(err);
+    })
+</script> -->

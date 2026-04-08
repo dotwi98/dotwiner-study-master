@@ -1,0 +1,37 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "37543219",
+      "name": "收藏填充",
+      "font_class": "shoucangtianchong",
+      "unicode": "e601",
+      "unicode_decimal": 58881
+    },
+    {
+      "icon_id": "37543220",
+      "name": "可见",
+      "font_class": "kejian",
+      "unicode": "e602",
+      "unicode_decimal": 58882
+    },
+    {
+      "icon_id": "37543221",
+      "name": "打印 2",
+      "font_class": "a-dayin2",
+      "unicode": "e603",
+      "unicode_decimal": 58883
+    },
+    {
+      "icon_id": "37543222",
+      "name": "电话备份 5",
+      "font_class": "a-dianhuabeifen5",
+      "unicode": "e604",
+      "unicode_decimal": 58884
+    }
+  ]
+}

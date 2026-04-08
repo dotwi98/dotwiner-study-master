@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <img src="https://res.vmallres.com/cmscdn/CN/2023-03/9804cc0349a343c488666dd083aa7195.jpg" alt="">
+
+    <script>
+        //当页面加载完毕以后回自动触发的事件 
+        // load 当页面加载完毕以后就会执行 会等待外部资源的加载
+        window.onload = function () {
+            console.log('加载完毕....');
+        }
+
+        // DOMContentLoaded 当元素加载完毕就会执行 不等待外部资源加载 
+        window.addEventListener('DOMContentLoaded',function(){
+            console.log('当元素加载完毕,不等待外部资源');
+        })
+
+
+        // addEventListener  事件监听器  基于事件池
+        // 事件源.addEventListener('事件类型不需要加on',事件驱动程序 当事件被触发时执行的函数)
+     
+    </script>
+</body>
+
+</html>

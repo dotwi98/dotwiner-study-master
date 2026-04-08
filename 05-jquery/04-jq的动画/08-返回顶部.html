@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .fire {
+            position: fixed;
+            bottom: 50px;
+            right: 50px;
+            display: none;
+        }
+    </style>
+
+    <script src="../jquery-3.5.1/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+    <img src="./image/aobama.jpg" alt="">
+    <img src="./image/xhj.jpg" alt="" class="fire">
+
+    <script>
+        $(window).scroll(function () {
+            // $('html').scrollTop() 获取滚动高度
+
+            // $(window).height()  当前窗口的高度 
+            if ($('html').scrollTop() > $(window).height()) {
+                $('.fire').css('bottom', '50px').fadeIn(500)
+            } else {
+                $('.fire').fadeOut(500)
+            }
+        })
+
+        $('.fire').click(function () {
+            $('html').animate({ scrollTop: '0' }, 1000)
+            $(this).animate({ bottom: '300px' }, 1000)
+        })
+    </script>
+</body>
+
+</html>
